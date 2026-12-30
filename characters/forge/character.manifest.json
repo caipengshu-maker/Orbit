@@ -1,0 +1,730 @@
+{
+  "schema_version": "pet.character.v3",
+  "asset_version": "3.1.0",
+  "id": "forge",
+  "display_name": "铸仔",
+  "role": "履带工程师",
+  "description": "拧紧最后一颗螺丝，才愿意碰爪收工。",
+  "materials": {
+    "slots": [
+      "primary",
+      "secondary",
+      "accent",
+      "eye"
+    ],
+    "presets": [
+      {
+        "name": "工坊黄",
+        "colors": [
+          "#ffb207",
+          "#fff1cf",
+          "#f64a1f",
+          "#58ffef"
+        ]
+      },
+      {
+        "name": "青铜矿",
+        "colors": [
+          "#147d78",
+          "#e5e3d1",
+          "#ef8438",
+          "#96ffff"
+        ]
+      },
+      {
+        "name": "救援红",
+        "colors": [
+          "#d53c31",
+          "#fff9e6",
+          "#283b54",
+          "#ffc263"
+        ]
+      },
+      {
+        "name": "重工蓝",
+        "colors": [
+          "#396ca8",
+          "#dce7f6",
+          "#ffb51f",
+          "#affffa"
+        ]
+      },
+      {
+        "name": "煤灰",
+        "colors": [
+          "#363b41",
+          "#c3cbd5",
+          "#ff6627",
+          "#ffdc78"
+        ]
+      }
+    ]
+  },
+  "personality": {
+    "activity": 0.46,
+    "curiosity": 0.56,
+    "affinity": 0.83,
+    "calm": 0.85
+  },
+  "stage": {
+    "framing": [
+      0.36,
+      0.215,
+      1.16,
+      1.25,
+      0.015
+    ],
+    "reaction": [
+      0.16,
+      0.1,
+      0.16,
+      0.06
+    ],
+    "zones": [
+      0.53,
+      0.3
+    ],
+    "shadow": [
+      1.19,
+      1.1,
+      0.94
+    ],
+    "secondary": [
+      "Forge_Aerial",
+      "Forge_Hand"
+    ],
+    "eyes": [
+      "Forge_LED_L",
+      "Forge_LED_R"
+    ],
+    "expression": {
+      "style": "treads",
+      "travel": [
+        0.051,
+        0.028,
+        0
+      ],
+      "gain": [
+        0.13,
+        1.17,
+        1.22
+      ],
+      "nodes": {
+        "brows": [
+          "Forge_Brow_L",
+          "Forge_Brow_R"
+        ],
+        "smiles": [],
+        "cheeks": [],
+        "detail": [
+          "Forge_Digit_D",
+          "Forge_Digit_U"
+        ]
+      },
+      "authoredEyes": [
+        "idle",
+        "working",
+        "thinking",
+        "tool_running",
+        "waiting",
+        "approval_enter",
+        "approval_hold",
+        "approved",
+        "success",
+        "failed",
+        "offline",
+        "sleep",
+        "working_1",
+        "working_2",
+        "thinking_1",
+        "thinking_2",
+        "thinking_3",
+        "tool_running_3",
+        "life_1",
+        "life_2",
+        "life_3",
+        "life_4",
+        "life_5",
+        "life_7",
+        "life_8",
+        "touch_head",
+        "touch_body",
+        "touch_side",
+        "touch_repeat",
+        "land",
+        "success_1",
+        "failed_1",
+        "failed_2",
+        "wake",
+        "settle",
+        "secret_1",
+        "secret_3"
+      ]
+    },
+    "finish": {
+      "contacts": [
+        {
+          "node": "Forge_Axles",
+          "offset": [
+            -0.83,
+            -0.3476,
+            -0.286
+          ],
+          "size": [
+            0.9,
+            1.42
+          ]
+        },
+        {
+          "node": "Forge_Axles",
+          "offset": [
+            -0.83,
+            -0.3476,
+            0.286
+          ],
+          "size": [
+            0.9,
+            1.42
+          ]
+        },
+        {
+          "node": "Forge_Axles",
+          "offset": [
+            0.83,
+            -0.3476,
+            -0.286
+          ],
+          "size": [
+            0.9,
+            1.42
+          ]
+        },
+        {
+          "node": "Forge_Axles",
+          "offset": [
+            0.83,
+            -0.3476,
+            0.286
+          ],
+          "size": [
+            0.9,
+            1.42
+          ]
+        }
+      ],
+      "hover": false
+    }
+  },
+  "motions": {
+    "idle": {
+      "label": "先看再歪头",
+      "seconds": 5.8,
+      "loop": true,
+      "group": "core",
+      "frame": 1,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "working": {
+      "label": "对位双推",
+      "seconds": 2.8,
+      "loop": true,
+      "group": "core",
+      "frame": 176,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "thinking": {
+      "label": "挑眉试夹",
+      "seconds": 3.6,
+      "loop": true,
+      "group": "core",
+      "frame": 261,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "tool_running": {
+      "label": "夹紧回拖",
+      "seconds": 2,
+      "loop": true,
+      "group": "core",
+      "frame": 370,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "waiting": {
+      "label": "举爪询问",
+      "seconds": 3.2,
+      "loop": true,
+      "group": "core",
+      "frame": 431,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "approval_enter": {
+      "label": "压簧抬爪",
+      "seconds": 0.7,
+      "loop": false,
+      "group": "core",
+      "frame": 528,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "approval_hold": {
+      "label": "稳稳托住",
+      "seconds": 2.4,
+      "loop": true,
+      "group": "core",
+      "frame": 550,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "approved": {
+      "label": "回执敬礼",
+      "seconds": 1.2,
+      "loop": false,
+      "group": "core",
+      "frame": 623,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "success": {
+      "label": "履带弹跳",
+      "seconds": 1.8,
+      "loop": false,
+      "group": "core",
+      "frame": 660,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "failed": {
+      "label": "松爪叹气",
+      "seconds": 1.9,
+      "loop": false,
+      "group": "core",
+      "frame": 715,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "offline": {
+      "label": "搜寻频道",
+      "seconds": 4.8,
+      "loop": true,
+      "group": "core",
+      "frame": 773,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "sleep": {
+      "label": "缩臂打盹",
+      "seconds": 6,
+      "loop": true,
+      "group": "core",
+      "frame": 918,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "working_1": {
+      "label": "测量上下缘",
+      "seconds": 3.6,
+      "loop": false,
+      "group": "work",
+      "frame": 1099,
+      "weight": 1,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "working_2": {
+      "label": "承重调平",
+      "seconds": 4.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1208,
+      "weight": 0.82,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "working_3": {
+      "label": "弧线描边",
+      "seconds": 3.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1335,
+      "weight": 0.68,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "thinking_1": {
+      "label": "低头读仪表",
+      "seconds": 3.6,
+      "loop": false,
+      "group": "work",
+      "frame": 1432,
+      "weight": 1,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "thinking_2": {
+      "label": "天线三角定位",
+      "seconds": 4.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1541,
+      "weight": 0.82,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "thinking_3": {
+      "label": "掂量零件",
+      "seconds": 3.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1668,
+      "weight": 0.68,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "tool_running_1": {
+      "label": "拧紧六角帽",
+      "seconds": 3.6,
+      "loop": false,
+      "group": "work",
+      "frame": 1765,
+      "weight": 1,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "tool_running_2": {
+      "label": "分步棘轮",
+      "seconds": 4.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1874,
+      "weight": 0.82,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "tool_running_3": {
+      "label": "锤击铆钉",
+      "seconds": 3.2,
+      "loop": false,
+      "group": "work",
+      "frame": 2001,
+      "weight": 0.68,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "life_1": {
+      "label": "夹爪自检",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2098,
+      "weight": 1,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_2": {
+      "label": "擦拭面罩",
+      "seconds": 4.8,
+      "loop": false,
+      "group": "life",
+      "frame": 2219,
+      "weight": 0.82,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_3": {
+      "label": "甩掉砂砾",
+      "seconds": 3.2,
+      "loop": false,
+      "group": "life",
+      "frame": 2364,
+      "weight": 0.68,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_4": {
+      "label": "校正天线",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2461,
+      "weight": 1,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_5": {
+      "label": "懒腰升架",
+      "seconds": 5.2,
+      "loop": false,
+      "group": "life",
+      "frame": 2582,
+      "weight": 0.82,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_6": {
+      "label": "轻敲电表",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2739,
+      "weight": 0.68,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_7": {
+      "label": "枕着手臂",
+      "seconds": 5.7,
+      "loop": false,
+      "group": "life",
+      "frame": 2860,
+      "weight": 1,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_8": {
+      "label": "转腕亮徽章",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 3032,
+      "weight": 0.82,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "touch_head": {
+      "label": "收下摸头",
+      "seconds": 1.8,
+      "loop": false,
+      "group": "touch",
+      "frame": 3153,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "touch_body": {
+      "label": "弹簧压缩",
+      "seconds": 1.6,
+      "loop": false,
+      "group": "touch",
+      "frame": 3208,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "touch_side": {
+      "label": "转身找手",
+      "seconds": 1.6,
+      "loop": false,
+      "group": "touch",
+      "frame": 3257,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "touch_repeat": {
+      "label": "憋笑咧嘴",
+      "seconds": 1.6,
+      "loop": false,
+      "group": "touch",
+      "frame": 3306,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "drag": {
+      "label": "提梁悬吊",
+      "seconds": 2.4,
+      "loop": false,
+      "group": "touch",
+      "frame": 3355,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "land": {
+      "label": "履带承重",
+      "seconds": 1.2,
+      "loop": false,
+      "group": "touch",
+      "frame": 3428,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "success_1": {
+      "label": "完工碰爪",
+      "seconds": 2.1,
+      "loop": false,
+      "group": "result",
+      "frame": 3465,
+      "weight": 0.68,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "success_2": {
+      "label": "扬起巡逻旗",
+      "seconds": 2.3,
+      "loop": false,
+      "group": "result",
+      "frame": 3529,
+      "weight": 1,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "failed_1": {
+      "label": "螺母卡住",
+      "seconds": 2.3,
+      "loop": false,
+      "group": "result",
+      "frame": 3599,
+      "weight": 0.82,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "failed_2": {
+      "label": "气压不足",
+      "seconds": 2.3,
+      "loop": false,
+      "group": "result",
+      "frame": 3669,
+      "weight": 0.68,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "wake": {
+      "label": "满电开机",
+      "seconds": 1.3,
+      "loop": false,
+      "group": "transition",
+      "frame": 3739,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.42
+    },
+    "focus": {
+      "label": "伸臂待命",
+      "seconds": 1.3,
+      "loop": false,
+      "group": "transition",
+      "frame": 3779,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.42
+    },
+    "settle": {
+      "label": "收臂归位",
+      "seconds": 1.3,
+      "loop": false,
+      "group": "transition",
+      "frame": 3819,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.42
+    },
+    "secret_1": {
+      "label": "抛接螺母",
+      "seconds": 5.1,
+      "loop": false,
+      "group": "secret",
+      "frame": 3859,
+      "weight": 1,
+      "cooldown": 1200,
+      "interrupt": 0.72
+    },
+    "secret_2": {
+      "label": "小旗指挥官",
+      "seconds": 4.3,
+      "loop": false,
+      "group": "secret",
+      "frame": 4013,
+      "weight": 0.82,
+      "cooldown": 1200,
+      "interrupt": 0.72
+    },
+    "secret_3": {
+      "label": "抹布遮眼",
+      "seconds": 5.2,
+      "loop": false,
+      "group": "secret",
+      "frame": 4143,
+      "weight": 0.68,
+      "cooldown": 1200,
+      "interrupt": 0.72
+    }
+  },
+  "runtime": {
+    "model": "forge.glb",
+    "preview": "preview.png",
+    "sha256": "d8335f54d2507b54f6fbfe37e4f1c48ca754412e50e715a969e7ca500ce7da94",
+    "preview_sha256": "c7d507a9a030c8357d7c10ddb71af43f4aa0ee754bb212b76123c3c3bbfde8a2"
+  },
+  "anchors": {
+    "gaze": "anchor_gaze",
+    "fx_head": "anchor_fx_head",
+    "fx_body": "anchor_fx_body",
+    "shadow": "anchor_shadow",
+    "status": "anchor_status"
+  },
+  "clips": {
+    "motion.idle": "FORGE_IDLE",
+    "motion.working": "FORGE_WORKING",
+    "motion.thinking": "FORGE_THINKING",
+    "motion.tool_running": "FORGE_TOOL_RUNNING",
+    "motion.waiting": "FORGE_WAITING",
+    "motion.approval_enter": "FORGE_APPROVAL_ENTER",
+    "motion.approval_hold": "FORGE_APPROVAL_HOLD",
+    "motion.approved": "FORGE_APPROVED",
+    "motion.success": "FORGE_SUCCESS",
+    "motion.failed": "FORGE_FAILED",
+    "motion.offline": "FORGE_OFFLINE",
+    "motion.sleep": "FORGE_SLEEP",
+    "motion.working_1": "FORGE_WORKING_1",
+    "motion.working_2": "FORGE_WORKING_2",
+    "motion.working_3": "FORGE_WORKING_3",
+    "motion.thinking_1": "FORGE_THINKING_1",
+    "motion.thinking_2": "FORGE_THINKING_2",
+    "motion.thinking_3": "FORGE_THINKING_3",
+    "motion.tool_running_1": "FORGE_TOOL_RUNNING_1",
+    "motion.tool_running_2": "FORGE_TOOL_RUNNING_2",
+    "motion.tool_running_3": "FORGE_TOOL_RUNNING_3",
+    "motion.life_1": "FORGE_LIFE_1",
+    "motion.life_2": "FORGE_LIFE_2",
+    "motion.life_3": "FORGE_LIFE_3",
+    "motion.life_4": "FORGE_LIFE_4",
+    "motion.life_5": "FORGE_LIFE_5",
+    "motion.life_6": "FORGE_LIFE_6",
+    "motion.life_7": "FORGE_LIFE_7",
+    "motion.life_8": "FORGE_LIFE_8",
+    "motion.touch_head": "FORGE_TOUCH_HEAD",
+    "motion.touch_body": "FORGE_TOUCH_BODY",
+    "motion.touch_side": "FORGE_TOUCH_SIDE",
+    "motion.touch_repeat": "FORGE_TOUCH_REPEAT",
+    "motion.drag": "FORGE_DRAG",
+    "motion.land": "FORGE_LAND",
+    "motion.success_1": "FORGE_SUCCESS_1",
+    "motion.success_2": "FORGE_SUCCESS_2",
+    "motion.failed_1": "FORGE_FAILED_1",
+    "motion.failed_2": "FORGE_FAILED_2",
+    "motion.wake": "FORGE_WAKE",
+    "motion.focus": "FORGE_FOCUS",
+    "motion.settle": "FORGE_SETTLE",
+    "motion.secret_1": "FORGE_SECRET_1",
+    "motion.secret_2": "FORGE_SECRET_2",
+    "motion.secret_3": "FORGE_SECRET_3"
+  }
+}

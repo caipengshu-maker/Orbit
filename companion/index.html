@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' blob:; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; object-src 'none'; base-uri 'none'">
+  <title>Orbit · 桌面伙伴</title>
+</head>
+<body>
+  <header>
+    <div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="currentColor"/><ellipse cx="20" cy="20" rx="20" ry="8.4" transform="rotate(-34 20 20)" stroke="currentColor" stroke-width="2.1" fill="none"/><circle cx="31" cy="8" r="4.8" fill="#ff652c" stroke="#f6f6f4" stroke-width="1.5"/></svg>Orbit</div>
+    <span class="wordmark">桌面伙伴</span>
+    <div class="link"><i></i><span id="modeLabel">本地预览</span></div>
+    <button id="theme" title="切换深浅外观" aria-label="深色外观" data-icon="moon"></button>
+    <button class="cta" id="dock" hidden><span data-icon="dock"></span>放到桌面</button>
+  </header>
+  <main>
+    <section id="showcase" aria-label="三维预览">
+      <div class="hero-copy"><div id="serial"></div><h1 id="name"></h1><p id="role"></p><p id="story"></p></div>
+      <div id="traits" aria-label="性格"></div>
+      <div class="halo" aria-hidden="true"></div>
+      <div id="stage">
+        <img id="still" hidden alt="">
+        <canvas id="scene" tabindex="0" aria-label="三维伙伴。左右方向键旋转，双击恢复视角"></canvas>
+        <div id="fx" aria-hidden="true"></div>
+        <div id="load">正在唤醒伙伴…</div>
+      </div>
+      <div class="tools"><button data-icon="minus" id="zoomout" title="缩小" aria-label="缩小"></button><button data-icon="plus" id="zoomin" title="放大" aria-label="放大"></button><button data-icon="reset" id="reset" title="恢复视角" aria-label="恢复视角"></button></div>
+      <div class="caption"><span data-icon="rotate"></span>拖动旋转</div>
+      <button id="arrival" hidden>重播登场</button>
+      <div id="badge" role="status"><i></i><strong id="stateLabel">待机</strong><span id="elapsed" hidden></span><button hidden id="dismiss" title="清除上次任务结果" aria-label="清除上次任务结果"></button><button id="openStudio" data-icon="settings" title="打开控制台" aria-label="打开控制台"></button></div>
+    </section>
+    <aside>
+      <section id="library"><div class="row"><h2>伙伴库 <span id="total"></span></h2><button id="import" class="link-button" title="选择本地角色文件夹"><span data-icon="plus"></span>导入伙伴</button></div><div id="fleet"></div><p id="notice" role="status" hidden></p></section>
+      <section id="paints"><div class="row"><h2>机身配色</h2><span class="detail" id="paletteLabel"></span></div><div id="swatches"></div></section>
+      <nav id="tabs" aria-label="控制面板">
+        <button data-panel="motion">状态模拟</button><button data-panel="libraryMotion">动作库</button>
+        <button data-panel="activity">任务</button><button data-panel="options">偏好设置</button>
+      </nav>
+      <section id="activity" hidden>
+        <div class="row"><h2>当前任务</h2><span class="detail" id="hostState"></span></div>
+        <div id="stats"><div><span>运行中</span><b id="running">0</b></div><div><span>待答复</span><b id="pending">0</b></div></div>
+        <p class="detail" id="liveHint"></p>
+      </section>
+      <section id="motion"><div class="row"><h2>工作状态</h2><button id="play" class="link-button"><span data-icon="play"></span><span>连续播放</span></button></div>
+        <div id="states"></div>
+        <div id="simHint">预演中的选择和审批仅在本机模拟</div>
+      </section>
+      <section id="libraryMotion" hidden>
+        <div class="row"><select id="group" aria-label="动作类别"></select><button id="endPreview" class="link-button">结束试演</button></div>
+        <div id="clips"></div><p id="previewHint" class="detail"></p>
+        <label id="layer" hidden><input type="checkbox" id="expression">试演时叠加微表情</label>
+      </section>
+      <section id="options" hidden>
+        <label>专注模式<input id="focus" type="checkbox" role="switch"><b></b></label>
+        <p class="detail">减少自主动作，保留任务和请求提醒。</p>
+        <label>减弱动态效果<input id="reduce" type="checkbox" role="switch"><b></b></label>
+        <p class="detail">改用静态姿势，文字、倒计时和答复仍可用。</p>
+        <label>记住相处记录<input id="memory" type="checkbox" role="switch"><b></b></label>
+        <p class="detail">仅本机保留互动次数和最近相处时间，关闭即清除。</p>
+        <div class="row"><span class="detail" id="bond"></span><button id="forget" class="link-button">重置全部记录</button></div>
+      </section>
+    </aside>
+    <article id="prompt" role="region" aria-live="polite" aria-label="待答复" hidden>
+      <div class="row"><div id="purpose"></div><time id="timer"></time></div>
+      <h3 id="summary"></h3><p id="hint"></p><div id="answers"></div>
+    </article>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

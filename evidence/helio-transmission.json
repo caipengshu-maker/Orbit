@@ -1,0 +1,1279 @@
+{
+  "key": "secret_1",
+  "clip": "HELIO_SECRET_1",
+  "seconds": 6,
+  "label": "日食归环",
+  "fps": 30,
+  "count": 180,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "renderer": "Orbit WebGL · offline inspection · three synchronized cameras",
+  "model": "helio.glb",
+  "sha256": "da5ac767aeb74902a8b4ba3efd98559ae93994582a9ed643dcad03bc39ba624a",
+  "maxCounterRotationErrorDeg": 0.000013016259188702861,
+  "units": "Angles in local degrees; shutter separation in GLB scene units.",
+  "samples": [
+    {
+      "frame": 0,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 1,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 2,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 3,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 4,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 5,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 6,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 7,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 8,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 9,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 10,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 11,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 12,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 13,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 14,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 15,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 16,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 17,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 18,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 19,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 20,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 21,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 22,
+      "escape": -0.06925,
+      "zodiac": 0.10388,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 23,
+      "escape": -0.47421,
+      "zodiac": 0.71132,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 24,
+      "escape": -1.22464,
+      "zodiac": 1.83697,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 25,
+      "escape": -2.30153,
+      "zodiac": 3.45229,
+      "orbit": 0.00164,
+      "shutter": 0.028
+    },
+    {
+      "frame": 26,
+      "escape": -3.68583,
+      "zodiac": 5.52874,
+      "orbit": 0.19471,
+      "shutter": 0.028
+    },
+    {
+      "frame": 27,
+      "escape": -5.35854,
+      "zodiac": 8.0378,
+      "orbit": 0.69778,
+      "shutter": 0.028
+    },
+    {
+      "frame": 28,
+      "escape": -7.30062,
+      "zodiac": 10.95093,
+      "orbit": 1.4947,
+      "shutter": 0.028
+    },
+    {
+      "frame": 29,
+      "escape": -9.49306,
+      "zodiac": 14.23958,
+      "orbit": 2.56931,
+      "shutter": 0.028
+    },
+    {
+      "frame": 30,
+      "escape": -11.91682,
+      "zodiac": 17.87523,
+      "orbit": 3.90547,
+      "shutter": 0.028
+    },
+    {
+      "frame": 31,
+      "escape": -14.55289,
+      "zodiac": 21.82934,
+      "orbit": 5.48702,
+      "shutter": 0.028
+    },
+    {
+      "frame": 32,
+      "escape": -17.38224,
+      "zodiac": 26.07336,
+      "orbit": 7.29782,
+      "shutter": 0.028
+    },
+    {
+      "frame": 33,
+      "escape": -20.38585,
+      "zodiac": 30.57878,
+      "orbit": 9.32171,
+      "shutter": 0.028
+    },
+    {
+      "frame": 34,
+      "escape": -23.5447,
+      "zodiac": 35.31705,
+      "orbit": 11.54256,
+      "shutter": 0.028
+    },
+    {
+      "frame": 35,
+      "escape": -26.83976,
+      "zodiac": 40.25964,
+      "orbit": 13.9442,
+      "shutter": 0.028
+    },
+    {
+      "frame": 36,
+      "escape": -30.25199,
+      "zodiac": 45.37799,
+      "orbit": 16.51048,
+      "shutter": 0.028
+    },
+    {
+      "frame": 37,
+      "escape": -33.7624,
+      "zodiac": 50.6436,
+      "orbit": 19.22527,
+      "shutter": 0.028
+    },
+    {
+      "frame": 38,
+      "escape": -37.35195,
+      "zodiac": 56.02792,
+      "orbit": 22.0724,
+      "shutter": 0.028
+    },
+    {
+      "frame": 39,
+      "escape": -41.00161,
+      "zodiac": 61.50241,
+      "orbit": 25.03573,
+      "shutter": 0.028
+    },
+    {
+      "frame": 40,
+      "escape": -44.69235,
+      "zodiac": 67.03853,
+      "orbit": 28.0991,
+      "shutter": 0.028
+    },
+    {
+      "frame": 41,
+      "escape": -48.40517,
+      "zodiac": 72.60775,
+      "orbit": 31.24638,
+      "shutter": 0.028
+    },
+    {
+      "frame": 42,
+      "escape": -52.12104,
+      "zodiac": 78.18156,
+      "orbit": 34.4614,
+      "shutter": 0.028
+    },
+    {
+      "frame": 43,
+      "escape": -55.82092,
+      "zodiac": 83.73138,
+      "orbit": 37.72803,
+      "shutter": 0.028
+    },
+    {
+      "frame": 44,
+      "escape": -59.48579,
+      "zodiac": 89.22869,
+      "orbit": 41.03009,
+      "shutter": 0.028
+    },
+    {
+      "frame": 45,
+      "escape": -63.09665,
+      "zodiac": 94.64497,
+      "orbit": 44.35146,
+      "shutter": 0.028
+    },
+    {
+      "frame": 46,
+      "escape": -66.63445,
+      "zodiac": 99.95167,
+      "orbit": 47.67599,
+      "shutter": 0.028
+    },
+    {
+      "frame": 47,
+      "escape": -70.08016,
+      "zodiac": 105.12024,
+      "orbit": 50.98749,
+      "shutter": 0.028
+    },
+    {
+      "frame": 48,
+      "escape": -73.41479,
+      "zodiac": 110.12219,
+      "orbit": 54.26986,
+      "shutter": 0.028
+    },
+    {
+      "frame": 49,
+      "escape": -76.61929,
+      "zodiac": 114.92894,
+      "orbit": 57.50693,
+      "shutter": 0.028
+    },
+    {
+      "frame": 50,
+      "escape": -79.67465,
+      "zodiac": 119.51198,
+      "orbit": 60.68256,
+      "shutter": 0.028
+    },
+    {
+      "frame": 51,
+      "escape": -82.56183,
+      "zodiac": 123.84274,
+      "orbit": 63.78056,
+      "shutter": 0.028
+    },
+    {
+      "frame": 52,
+      "escape": -85.26183,
+      "zodiac": 127.89274,
+      "orbit": 66.78483,
+      "shutter": 0.028
+    },
+    {
+      "frame": 53,
+      "escape": -87.75561,
+      "zodiac": 131.6334,
+      "orbit": 69.67921,
+      "shutter": 0.028
+    },
+    {
+      "frame": 54,
+      "escape": -90.02414,
+      "zodiac": 135.03621,
+      "orbit": 72.44753,
+      "shutter": 0.02798
+    },
+    {
+      "frame": 55,
+      "escape": -92.0484,
+      "zodiac": 138.07259,
+      "orbit": 75.07364,
+      "shutter": 0.02711
+    },
+    {
+      "frame": 56,
+      "escape": -93.80937,
+      "zodiac": 140.71405,
+      "orbit": 77.54142,
+      "shutter": 0.02516
+    },
+    {
+      "frame": 57,
+      "escape": -95.28804,
+      "zodiac": 142.93205,
+      "orbit": 79.83469,
+      "shutter": 0.02239
+    },
+    {
+      "frame": 58,
+      "escape": -96.46536,
+      "zodiac": 144.69804,
+      "orbit": 81.93732,
+      "shutter": 0.01903
+    },
+    {
+      "frame": 59,
+      "escape": -97.32233,
+      "zodiac": 145.98349,
+      "orbit": 83.83315,
+      "shutter": 0.01535
+    },
+    {
+      "frame": 60,
+      "escape": -97.83991,
+      "zodiac": 146.75986,
+      "orbit": 85.50602,
+      "shutter": 0.01158
+    },
+    {
+      "frame": 61,
+      "escape": -97.99999,
+      "zodiac": 147,
+      "orbit": 86.93981,
+      "shutter": 0.00799
+    },
+    {
+      "frame": 62,
+      "escape": -97.99999,
+      "zodiac": 147,
+      "orbit": 88.11835,
+      "shutter": 0.00483
+    },
+    {
+      "frame": 63,
+      "escape": -97.99999,
+      "zodiac": 147,
+      "orbit": 89.02549,
+      "shutter": 0.00234
+    },
+    {
+      "frame": 64,
+      "escape": -97.99999,
+      "zodiac": 147,
+      "orbit": 89.64507,
+      "shutter": 0.00077
+    },
+    {
+      "frame": 65,
+      "escape": -97.99999,
+      "zodiac": 147,
+      "orbit": 89.96097,
+      "shutter": 0.00035
+    },
+    {
+      "frame": 66,
+      "escape": -97.99999,
+      "zodiac": 147,
+      "orbit": 90,
+      "shutter": 0.00035
+    },
+    {
+      "frame": 67,
+      "escape": -97.99999,
+      "zodiac": 147,
+      "orbit": 90,
+      "shutter": 0.00035
+    },
+    {
+      "frame": 68,
+      "escape": -97.99999,
+      "zodiac": 147,
+      "orbit": 90,
+      "shutter": 0.00035
+    },
+    {
+      "frame": 69,
+      "escape": -97.99999,
+      "zodiac": 147,
+      "orbit": 90,
+      "shutter": 0.00035
+    },
+    {
+      "frame": 70,
+      "escape": -97.99999,
+      "zodiac": 147,
+      "orbit": 90,
+      "shutter": 0.00035
+    },
+    {
+      "frame": 71,
+      "escape": -97.99999,
+      "zodiac": 147,
+      "orbit": 90,
+      "shutter": 0.00035
+    },
+    {
+      "frame": 72,
+      "escape": -97.99999,
+      "zodiac": 147,
+      "orbit": 90,
+      "shutter": 0.00035
+    },
+    {
+      "frame": 73,
+      "escape": -97.99999,
+      "zodiac": 147,
+      "orbit": 90,
+      "shutter": 0.00035
+    },
+    {
+      "frame": 74,
+      "escape": -97.99999,
+      "zodiac": 147,
+      "orbit": 90,
+      "shutter": 0.00035
+    },
+    {
+      "frame": 75,
+      "escape": -97.99999,
+      "zodiac": 147,
+      "orbit": 90,
+      "shutter": 0.00035
+    },
+    {
+      "frame": 76,
+      "escape": -97.99999,
+      "zodiac": 147,
+      "orbit": 90,
+      "shutter": 0.00035
+    },
+    {
+      "frame": 77,
+      "escape": -97.99999,
+      "zodiac": 147,
+      "orbit": 90,
+      "shutter": 0.00035
+    },
+    {
+      "frame": 78,
+      "escape": -97.99999,
+      "zodiac": 147,
+      "orbit": 90,
+      "shutter": 0.00035
+    },
+    {
+      "frame": 79,
+      "escape": -97.99999,
+      "zodiac": 147,
+      "orbit": 90,
+      "shutter": 0.00035
+    },
+    {
+      "frame": 80,
+      "escape": -97.99999,
+      "zodiac": 147,
+      "orbit": 90,
+      "shutter": 0.00035
+    },
+    {
+      "frame": 81,
+      "escape": -97.99999,
+      "zodiac": 147,
+      "orbit": 90,
+      "shutter": 0.00035
+    },
+    {
+      "frame": 82,
+      "escape": -97.99999,
+      "zodiac": 147,
+      "orbit": 90,
+      "shutter": 0.00035
+    },
+    {
+      "frame": 83,
+      "escape": -97.99999,
+      "zodiac": 147,
+      "orbit": 90,
+      "shutter": 0.00035
+    },
+    {
+      "frame": 84,
+      "escape": -97.99999,
+      "zodiac": 147,
+      "orbit": 90,
+      "shutter": 0.00035
+    },
+    {
+      "frame": 85,
+      "escape": -97.99999,
+      "zodiac": 147,
+      "orbit": 90,
+      "shutter": 0.00035
+    },
+    {
+      "frame": 86,
+      "escape": -97.99999,
+      "zodiac": 147,
+      "orbit": 90,
+      "shutter": 0.00035
+    },
+    {
+      "frame": 87,
+      "escape": -97.99999,
+      "zodiac": 147,
+      "orbit": 90,
+      "shutter": 0.00035
+    },
+    {
+      "frame": 88,
+      "escape": -97.99999,
+      "zodiac": 147,
+      "orbit": 90,
+      "shutter": 0.00035
+    },
+    {
+      "frame": 89,
+      "escape": -97.99999,
+      "zodiac": 147,
+      "orbit": 90,
+      "shutter": 0.00035
+    },
+    {
+      "frame": 90,
+      "escape": -97.99999,
+      "zodiac": 147,
+      "orbit": 90,
+      "shutter": 0.00035
+    },
+    {
+      "frame": 91,
+      "escape": -97.99999,
+      "zodiac": 147,
+      "orbit": 90,
+      "shutter": 0.00035
+    },
+    {
+      "frame": 92,
+      "escape": -97.99999,
+      "zodiac": 147,
+      "orbit": 90,
+      "shutter": 0.00035
+    },
+    {
+      "frame": 93,
+      "escape": -98,
+      "zodiac": 147,
+      "orbit": 90,
+      "shutter": 0.00051
+    },
+    {
+      "frame": 94,
+      "escape": -97.98895,
+      "zodiac": 146.98343,
+      "orbit": 89.97936,
+      "shutter": 0.00138
+    },
+    {
+      "frame": 95,
+      "escape": -97.43958,
+      "zodiac": 146.15937,
+      "orbit": 88.95317,
+      "shutter": 0.00528
+    },
+    {
+      "frame": 96,
+      "escape": -96.12738,
+      "zodiac": 144.19106,
+      "orbit": 86.50207,
+      "shutter": 0.01311
+    },
+    {
+      "frame": 97,
+      "escape": -94.14304,
+      "zodiac": 141.21456,
+      "orbit": 82.79184,
+      "shutter": 0.02437
+    },
+    {
+      "frame": 98,
+      "escape": -91.57729,
+      "zodiac": 137.36594,
+      "orbit": 77.81402,
+      "shutter": 0.03853
+    },
+    {
+      "frame": 99,
+      "escape": -88.52083,
+      "zodiac": 132.78124,
+      "orbit": 71.64906,
+      "shutter": 0.05508
+    },
+    {
+      "frame": 100,
+      "escape": -85.06435,
+      "zodiac": 127.59653,
+      "orbit": 64.47953,
+      "shutter": 0.07351
+    },
+    {
+      "frame": 101,
+      "escape": -81.29857,
+      "zodiac": 121.94785,
+      "orbit": 56.48804,
+      "shutter": 0.09331
+    },
+    {
+      "frame": 102,
+      "escape": -77.31422,
+      "zodiac": 115.97133,
+      "orbit": 47.8572,
+      "shutter": 0.11395
+    },
+    {
+      "frame": 103,
+      "escape": -73.20194,
+      "zodiac": 109.80292,
+      "orbit": 38.76948,
+      "shutter": 0.13493
+    },
+    {
+      "frame": 104,
+      "escape": -69.05248,
+      "zodiac": 103.57873,
+      "orbit": 29.40752,
+      "shutter": 0.15572
+    },
+    {
+      "frame": 105,
+      "escape": -64.95654,
+      "zodiac": 97.4348,
+      "orbit": 19.95389,
+      "shutter": 0.17582
+    },
+    {
+      "frame": 106,
+      "escape": -61.00481,
+      "zodiac": 91.50721,
+      "orbit": 10.59117,
+      "shutter": 0.1947
+    },
+    {
+      "frame": 107,
+      "escape": -57.28801,
+      "zodiac": 85.93202,
+      "orbit": 1.50194,
+      "shutter": 0.21186
+    },
+    {
+      "frame": 108,
+      "escape": -53.89685,
+      "zodiac": 80.84526,
+      "orbit": -7.13122,
+      "shutter": 0.22718
+    },
+    {
+      "frame": 109,
+      "escape": -50.92203,
+      "zodiac": 76.38305,
+      "orbit": -15.12567,
+      "shutter": 0.24061
+    },
+    {
+      "frame": 110,
+      "escape": -48.45425,
+      "zodiac": 72.68137,
+      "orbit": -22.29897,
+      "shutter": 0.25176
+    },
+    {
+      "frame": 111,
+      "escape": -46.5842,
+      "zodiac": 69.8763,
+      "orbit": -28.46845,
+      "shutter": 0.26021
+    },
+    {
+      "frame": 112,
+      "escape": -45.40261,
+      "zodiac": 68.10391,
+      "orbit": -33.45156,
+      "shutter": 0.26554
+    },
+    {
+      "frame": 113,
+      "escape": -45,
+      "zodiac": 67.5,
+      "orbit": -37.06603,
+      "shutter": 0.26736
+    },
+    {
+      "frame": 114,
+      "escape": -45,
+      "zodiac": 67.5,
+      "orbit": -40.00176,
+      "shutter": 0.26736
+    },
+    {
+      "frame": 115,
+      "escape": -45,
+      "zodiac": 67.5,
+      "orbit": -42.99765,
+      "shutter": 0.26736
+    },
+    {
+      "frame": 116,
+      "escape": -45,
+      "zodiac": 67.5,
+      "orbit": -46.04053,
+      "shutter": 0.26736
+    },
+    {
+      "frame": 117,
+      "escape": -45,
+      "zodiac": 67.5,
+      "orbit": -49.11725,
+      "shutter": 0.26736
+    },
+    {
+      "frame": 118,
+      "escape": -45,
+      "zodiac": 67.5,
+      "orbit": -52.2147,
+      "shutter": 0.26736
+    },
+    {
+      "frame": 119,
+      "escape": -45,
+      "zodiac": 67.5,
+      "orbit": -55.3197,
+      "shutter": 0.26736
+    },
+    {
+      "frame": 120,
+      "escape": -45,
+      "zodiac": 67.5,
+      "orbit": -58.41913,
+      "shutter": 0.26736
+    },
+    {
+      "frame": 121,
+      "escape": -45,
+      "zodiac": 67.5,
+      "orbit": -61.49981,
+      "shutter": 0.26736
+    },
+    {
+      "frame": 122,
+      "escape": -45,
+      "zodiac": 67.5,
+      "orbit": -64.54861,
+      "shutter": 0.26736
+    },
+    {
+      "frame": 123,
+      "escape": -45,
+      "zodiac": 67.5,
+      "orbit": -67.55238,
+      "shutter": 0.26736
+    },
+    {
+      "frame": 124,
+      "escape": -44.99157,
+      "zodiac": 67.48736,
+      "orbit": -70.49797,
+      "shutter": 0.26736
+    },
+    {
+      "frame": 125,
+      "escape": -44.74497,
+      "zodiac": 67.11745,
+      "orbit": -73.37224,
+      "shutter": 0.26736
+    },
+    {
+      "frame": 126,
+      "escape": -44.16955,
+      "zodiac": 66.25432,
+      "orbit": -76.16202,
+      "shutter": 0.26736
+    },
+    {
+      "frame": 127,
+      "escape": -43.28236,
+      "zodiac": 64.92354,
+      "orbit": -78.85418,
+      "shutter": 0.26736
+    },
+    {
+      "frame": 128,
+      "escape": -42.10048,
+      "zodiac": 63.15071,
+      "orbit": -81.43554,
+      "shutter": 0.26736
+    },
+    {
+      "frame": 129,
+      "escape": -40.6409,
+      "zodiac": 60.96135,
+      "orbit": -83.89302,
+      "shutter": 0.26736
+    },
+    {
+      "frame": 130,
+      "escape": -38.96899,
+      "zodiac": 58.45349,
+      "orbit": -86.12324,
+      "shutter": 0.26714
+    },
+    {
+      "frame": 131,
+      "escape": -37.28678,
+      "zodiac": 55.93017,
+      "orbit": -87.76754,
+      "shutter": 0.26587
+    },
+    {
+      "frame": 132,
+      "escape": -35.61633,
+      "zodiac": 53.4245,
+      "orbit": -88.80337,
+      "shutter": 0.26352
+    },
+    {
+      "frame": 133,
+      "escape": -33.95962,
+      "zodiac": 50.93943,
+      "orbit": -89.24577,
+      "shutter": 0.26017
+    },
+    {
+      "frame": 134,
+      "escape": -32.31859,
+      "zodiac": 48.47789,
+      "orbit": -89.10979,
+      "shutter": 0.25587
+    },
+    {
+      "frame": 135,
+      "escape": -30.69523,
+      "zodiac": 46.04284,
+      "orbit": -88.41046,
+      "shutter": 0.2507
+    },
+    {
+      "frame": 136,
+      "escape": -29.09146,
+      "zodiac": 43.63719,
+      "orbit": -87.16284,
+      "shutter": 0.24473
+    },
+    {
+      "frame": 137,
+      "escape": -27.50926,
+      "zodiac": 41.2639,
+      "orbit": -85.38195,
+      "shutter": 0.23803
+    },
+    {
+      "frame": 138,
+      "escape": -25.9506,
+      "zodiac": 38.9259,
+      "orbit": -83.08285,
+      "shutter": 0.23065
+    },
+    {
+      "frame": 139,
+      "escape": -24.41742,
+      "zodiac": 36.62613,
+      "orbit": -80.28056,
+      "shutter": 0.22268
+    },
+    {
+      "frame": 140,
+      "escape": -22.91169,
+      "zodiac": 34.36753,
+      "orbit": -76.99014,
+      "shutter": 0.21418
+    },
+    {
+      "frame": 141,
+      "escape": -21.43536,
+      "zodiac": 32.15304,
+      "orbit": -73.29538,
+      "shutter": 0.20521
+    },
+    {
+      "frame": 142,
+      "escape": -19.9904,
+      "zodiac": 29.9856,
+      "orbit": -69.42372,
+      "shutter": 0.19585
+    },
+    {
+      "frame": 143,
+      "escape": -18.57879,
+      "zodiac": 27.86818,
+      "orbit": -65.41711,
+      "shutter": 0.18616
+    },
+    {
+      "frame": 144,
+      "escape": -17.20244,
+      "zodiac": 25.80366,
+      "orbit": -61.30359,
+      "shutter": 0.17622
+    },
+    {
+      "frame": 145,
+      "escape": -15.86333,
+      "zodiac": 23.795,
+      "orbit": -57.11144,
+      "shutter": 0.16608
+    },
+    {
+      "frame": 146,
+      "escape": -14.56343,
+      "zodiac": 21.84515,
+      "orbit": -52.86882,
+      "shutter": 0.15583
+    },
+    {
+      "frame": 147,
+      "escape": -13.3047,
+      "zodiac": 19.95705,
+      "orbit": -48.60394,
+      "shutter": 0.14551
+    },
+    {
+      "frame": 148,
+      "escape": -12.08909,
+      "zodiac": 18.13363,
+      "orbit": -44.34497,
+      "shutter": 0.13522
+    },
+    {
+      "frame": 149,
+      "escape": -10.91856,
+      "zodiac": 16.37783,
+      "orbit": -40.12011,
+      "shutter": 0.125
+    },
+    {
+      "frame": 150,
+      "escape": -9.79507,
+      "zodiac": 14.6926,
+      "orbit": -35.95755,
+      "shutter": 0.11494
+    },
+    {
+      "frame": 151,
+      "escape": -8.72058,
+      "zodiac": 13.08087,
+      "orbit": -31.88548,
+      "shutter": 0.10509
+    },
+    {
+      "frame": 152,
+      "escape": -7.69705,
+      "zodiac": 11.54558,
+      "orbit": -27.93208,
+      "shutter": 0.09553
+    },
+    {
+      "frame": 153,
+      "escape": -6.72645,
+      "zodiac": 10.08968,
+      "orbit": -24.12555,
+      "shutter": 0.08633
+    },
+    {
+      "frame": 154,
+      "escape": -5.81073,
+      "zodiac": 8.71609,
+      "orbit": -20.49407,
+      "shutter": 0.07755
+    },
+    {
+      "frame": 155,
+      "escape": -4.95184,
+      "zodiac": 7.42776,
+      "orbit": -17.06583,
+      "shutter": 0.06926
+    },
+    {
+      "frame": 156,
+      "escape": -4.15175,
+      "zodiac": 6.22763,
+      "orbit": -13.86903,
+      "shutter": 0.06153
+    },
+    {
+      "frame": 157,
+      "escape": -3.41243,
+      "zodiac": 5.11864,
+      "orbit": -10.93185,
+      "shutter": 0.05443
+    },
+    {
+      "frame": 158,
+      "escape": -2.73583,
+      "zodiac": 4.10374,
+      "orbit": -8.28251,
+      "shutter": 0.04803
+    },
+    {
+      "frame": 159,
+      "escape": -2.12389,
+      "zodiac": 3.18584,
+      "orbit": -5.94913,
+      "shutter": 0.04238
+    },
+    {
+      "frame": 160,
+      "escape": -1.5786,
+      "zodiac": 2.3679,
+      "orbit": -3.95994,
+      "shutter": 0.03757
+    },
+    {
+      "frame": 161,
+      "escape": -1.1019,
+      "zodiac": 1.65285,
+      "orbit": -2.34312,
+      "shutter": 0.03367
+    },
+    {
+      "frame": 162,
+      "escape": -0.69576,
+      "zodiac": 1.04363,
+      "orbit": -1.12687,
+      "shutter": 0.03072
+    },
+    {
+      "frame": 163,
+      "escape": -0.36213,
+      "zodiac": 0.54319,
+      "orbit": -0.33937,
+      "shutter": 0.02882
+    },
+    {
+      "frame": 164,
+      "escape": -0.10298,
+      "zodiac": 0.15446,
+      "orbit": -0.00882,
+      "shutter": 0.02802
+    },
+    {
+      "frame": 165,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 166,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 167,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 168,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 169,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 170,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 171,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 172,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 173,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 174,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 175,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 176,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 177,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 178,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    },
+    {
+      "frame": 179,
+      "escape": 0,
+      "zodiac": 0,
+      "orbit": 0,
+      "shutter": 0.028
+    }
+  ]
+}

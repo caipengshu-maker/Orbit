@@ -1,0 +1,190 @@
+{
+  "mode": "studio",
+  "dpi": 1,
+  "seconds": 21.658,
+  "passed": true,
+  "runs": [
+    {
+      "id": "pip",
+      "geometries": 93,
+      "textures": 2
+    },
+    {
+      "id": "pip",
+      "geometries": 93,
+      "textures": 2
+    },
+    {
+      "id": "forge",
+      "geometries": 76,
+      "textures": 2
+    },
+    {
+      "id": "luma",
+      "geometries": 67,
+      "textures": 2
+    },
+    {
+      "id": "beat",
+      "geometries": 130,
+      "textures": 2
+    },
+    {
+      "id": "ink",
+      "geometries": 167,
+      "textures": 2
+    },
+    {
+      "id": "fold",
+      "geometries": 75,
+      "textures": 2
+    },
+    {
+      "id": "mochi",
+      "geometries": 96,
+      "textures": 2
+    },
+    {
+      "id": "nova",
+      "geometries": 80,
+      "textures": 2
+    },
+    {
+      "id": "mio",
+      "geometries": 82,
+      "textures": 2
+    },
+    {
+      "id": "zip",
+      "geometries": 76,
+      "textures": 2
+    },
+    {
+      "id": "helio",
+      "geometries": 255,
+      "textures": 2
+    },
+    {
+      "id": "pip",
+      "geometries": 93,
+      "textures": 2
+    },
+    {
+      "id": "nova",
+      "geometries": 80,
+      "textures": 2
+    }
+  ],
+  "names": [
+    {
+      "name": "studio",
+      "width": 1180,
+      "height": 835
+    },
+    {
+      "name": "pip",
+      "width": 1180,
+      "height": 835
+    },
+    {
+      "name": "forge",
+      "width": 1180,
+      "height": 835
+    },
+    {
+      "name": "luma",
+      "width": 1180,
+      "height": 835
+    },
+    {
+      "name": "beat",
+      "width": 1180,
+      "height": 835
+    },
+    {
+      "name": "ink",
+      "width": 1180,
+      "height": 835
+    },
+    {
+      "name": "fold",
+      "width": 1180,
+      "height": 835
+    },
+    {
+      "name": "mochi",
+      "width": 1180,
+      "height": 835
+    },
+    {
+      "name": "nova",
+      "width": 1180,
+      "height": 835
+    },
+    {
+      "name": "mio",
+      "width": 1180,
+      "height": 835
+    },
+    {
+      "name": "zip",
+      "width": 1180,
+      "height": 835
+    },
+    {
+      "name": "helio",
+      "width": 1180,
+      "height": 835
+    },
+    {
+      "name": "color",
+      "width": 1180,
+      "height": 835
+    },
+    {
+      "name": "libraryMotion",
+      "width": 1180,
+      "height": 835
+    },
+    {
+      "name": "options",
+      "width": 1180,
+      "height": 835
+    },
+    {
+      "name": "mini",
+      "width": 256,
+      "height": 248
+    },
+    {
+      "name": "request",
+      "width": 344,
+      "height": 433
+    },
+    {
+      "name": "accepted",
+      "width": 256,
+      "height": 248
+    },
+    {
+      "name": "question",
+      "width": 1180,
+      "height": 835
+    },
+    {
+      "name": "choiceMini",
+      "width": 344,
+      "height": 433
+    },
+    {
+      "name": "reduced",
+      "width": 344,
+      "height": 433
+    },
+    {
+      "name": "classic",
+      "width": 1180,
+      "height": 835
+    }
+  ]
+}

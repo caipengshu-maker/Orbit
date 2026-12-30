@@ -1,0 +1,27 @@
+{
+  "name": "orbit-companion",
+  "productName": "Orbit",
+  "private": true,
+  "version": "3.1.0",
+  "description": "Orbit · dsh 三维桌面伙伴",
+  "main": "desktop/main.cjs",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "start": "electron .",
+    "prepare:runtime": "node node_modules/electron/install.js",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "validate:characters": "node ../scripts/validate_character_packages.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "vite": "^8.4.6"
+  }
+}

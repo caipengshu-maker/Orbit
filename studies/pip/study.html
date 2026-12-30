@@ -1,0 +1,91 @@
+<!doctype html><meta charset="UTF-8"><base href="../../">
+<script type="importmap">{"imports":{"three":"./companion/node_modules/three/build/three.module.js","three/addons/":"./companion/node_modules/three/examples/jsm/"}}</script>
+<canvas style="width:680px;height:680px"></canvas>
+<script type="module">
+import {Stage} from './companion/src/stage.js'
+import * as T from 'three'
+let s
+const node=n=>s.model.getObjectByName(n)
+window.boot=async()=>{
+ s=new Stage(document.querySelector('canvas'))
+ cancelAnimationFrame(s.frame)
+ await s.load(await(await fetch('characters/pip/character.manifest.json')).json())
+ s.observer.disconnect()
+ s.action.paused=true
+ s.zoom=1.065;s.view()
+ console.log(s.eyes.map(o=>o.position.toArray()).join(';'))
+}
+window.sample=(time,tuned)=>{
+ if(tuned)pose(time)
+ s.r.render(s.scene,s.camera)
+ return s.canvas.toDataURL()
+}
+const reset=[]
+window.finish=()=>{
+ const finish={
+   primary:[.09,.46,.07,.38],secondary:[.02,.37,.14,.3],dark:[.68,.33,0,0],
+   rubber:[0,.8,0,0],pad:[.06,.64,0,0],titanium:[.94,.22,0,0],steel:[.93,.25,0,0],
+   accent:[.77,.32,.035,.4],lens:[.22,.18,.8,.1],eye:[0,.44,0,0]
+ }
+ for(const m of s.materials){
+  if(finish[m.name])[m.metalness,m.roughness,m.clearcoat,m.clearcoatRoughness]=finish[m.name]
+  if(m.name==='eye')m.emissiveIntensity=.88
+  m.needsUpdate=true
+ }
+ const studio=new T.Scene()
+ studio.background=new T.Color(.23,.25,.29)
+ function card(x,y,z,w,h,power,tint){
+   const mesh=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({color:new T.Color(tint).multiplyScalar(power)}))
+   mesh.position.set(x,y,z);mesh.lookAt(0,0,0);studio.add(mesh)
+ }
+ card(-3,4,3,6.2,2.4,5,0xfff5eb)
+ card(3,3.6,-2,4,3,5.6,0xe4edff)
+ card(4,1,.4,.52,4,3.2,0xd2eaff)
+ card(-4,.3,-2,1,4,2,0xffdebe)
+ card(0,-4,0,9,9,.13,0xe1d4cc)
+ const pre=new T.PMREMGenerator(s.r)
+ s.scene.environment=pre.fromScene(studio,.025).texture
+ s.scene.environmentRotation.y=0;s.scene.environmentIntensity=.87
+ let i=0
+ for(const l of s.scene.children.filter(o=>o.isLight))l.intensity=[1.87,.46,2.38,.4,.27][i++]
+ s.r.toneMappingExposure=.92
+ s.contact.material.opacity=.47;s.penumbra.material.opacity=.35
+ for(const part of ['ForeL','ForeR','HindL','HindR']){
+  const paw=node('Paw'+part),pad=s.contact.clone()
+  pad.material=s.contact.material.clone();pad.material.opacity=1.55
+  pad.position.copy(paw.localToWorld(new T.Vector3(0,0,.05)));pad.position.y=-.002
+  pad.scale.set(1.01,1.14,1);s.scene.add(pad)
+ }
+ for(const name of ['Look','ReceiverL','ReceiverR','PupilL','PupilR','CrescentL','CrescentR','FlushL','FlushR','Quill']){
+   const o=node(name),q=o.quaternion.clone(),p=o.position.clone(),a=o.scale.clone()
+   reset.push(()=>{o.quaternion.copy(q);o.position.copy(p);o.scale.copy(a)})
+ }
+}
+function pose(t){
+ reset.forEach(fn=>fn())
+ const ramp=(a,b)=>T.MathUtils.smootherstep(t,a,b)
+ const beat=(a,b,c,d)=>ramp(a,b)-ramp(c,d)
+ const gaze=beat(.59,.74,1.66,1.93),ear=beat(.36,.6,.94,1.7)
+ const interest=beat(.73,1.25,1.88,2.4),nuzzle=beat(1.93,2.46,2.77,3.64)
+ const happy=beat(2.11,2.32,2.96,3.36),soft=beat(2.91,3.32,3.86,4.46)
+ const look=beat(.69,1.18,3.74,4.85),blink=beat(4.41,4.5,4.54,4.74)
+ const head=node('Look')
+ head.rotateY(.29*look);head.rotateX(-.115*interest-.227*nuzzle-.05*soft)
+ head.rotateZ(-.14*interest+.115*nuzzle+.053*soft)
+ head.position.y+=.045*nuzzle+.01*Math.sin(t*Math.PI/2.75)
+ node('Quill').rotateX(-.21*interest-.2*happy)
+ for(const side of [-1,1]){
+   const suffix=side<0?'L':'R'
+   const rec=node('Receiver'+suffix)
+   rec.rotateZ((side>0?-.34:.06)*ear-side*(.32*nuzzle+.103*soft))
+   rec.rotateX(-.22*nuzzle+.12*ear)
+   const e=node('Pupil'+suffix),cr=node('Crescent'+suffix),ch=node('Flush'+suffix)
+   e.position.x+=.096*gaze+.047*look;e.position.y+=.04*gaze+.014*look
+   e.position.z+=.008-side*.013*gaze
+   e.scale.set(1+.1*interest+.09*soft,(1+.18*interest-.35*soft)*(1-.94*blink)*(1-.95*happy),1)
+   e.visible=happy<.69
+   cr.visible=!e.visible;cr.scale.set(1.04,happy,1);cr.position.z=.73
+   ch.position.z=.703;ch.scale.set(1,.5+.96*happy+.26*soft,1)
+ }
+}
+</script>

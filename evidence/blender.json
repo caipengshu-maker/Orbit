@@ -1,0 +1,1030 @@
+{
+  "blender": "5.1.0",
+  "renderer": "Cycles CPU 480x480 8 spp",
+  "rigs": {
+    "pip": {
+      "sha256": "a80489f1845b21758d8ce7e59e608e7e376445f904d89d9e6e84053aeb8e884a",
+      "frameRange": [
+        1,
+        4296
+      ],
+      "fps": 30,
+      "markers": 45,
+      "keyedObjects": 25,
+      "camera": "Orbit · Portrait",
+      "orthoScale": 4.199999809265137,
+      "lights": {
+        "Daylight": 770.0,
+        "Bounce": 410.0,
+        "Edge": 950.0,
+        "Kicker": 150.0
+      },
+      "materials": [
+        "accent",
+        "dark",
+        "eye",
+        "glint",
+        "lens",
+        "light",
+        "pad",
+        "primary",
+        "rubber",
+        "secondary",
+        "signal",
+        "steel",
+        "titanium"
+      ],
+      "unpackedPaths": [],
+      "libraries": 0,
+      "maxWorldMatrixDelta": {
+        "loops": {
+          "idle": 3.212930435415938e-16,
+          "working": 7.607355100523581e-18,
+          "thinking": 2.5648941810080915e-17,
+          "tool_running": 1.570497154742897e-16,
+          "waiting": 1.869121399624259e-16,
+          "approval_hold": 6.479698814354951e-17,
+          "offline": 7.972937829280987e-17,
+          "sleep": 6.580745212750959e-17
+        },
+        "approvalEnterToHold": 6.479698814354951e-17
+      },
+      "contact": {
+        "pivotPrefixes": [
+          "Paw"
+        ],
+        "meshes": 12,
+        "stepFrames": 4,
+        "measurements": {
+          "idle": {
+            "samples": 45,
+            "minZ": -0.0005001574754714966,
+            "maxZ": -0.0004998594522476196,
+            "minFrame": 45,
+            "maxFrame": 9,
+            "mostStablePivot": "PawForeR",
+            "maxXYDistance": 8.429369702178807e-08
+          },
+          "approval_hold": {
+            "samples": 19,
+            "minZ": -0.0005000978708267212,
+            "maxZ": -0.0004999041557312012,
+            "minFrame": 554,
+            "maxFrame": 598,
+            "mostStablePivot": "PawForeL",
+            "maxXYDistance": 5.960464477539063e-08
+          },
+          "secret_2": {
+            "samples": 37,
+            "minZ": -0.0005001425743103027,
+            "maxZ": 0.4556247293949127,
+            "minFrame": 4061,
+            "maxFrame": 4089,
+            "mostStablePivot": "PawHindL",
+            "maxXYDistance": 1.1920928955078125e-07
+          }
+        }
+      },
+      "portrait": {
+        "png": "previews/blender/pip.png",
+        "sha256": "d6c7ae34a508f3ec9d1a7fc9cde47d5f4a5f28bb495f393815d8b6c58f0ae893",
+        "motion": "secret_2",
+        "label": "伏低扑蝶",
+        "frame": 4090,
+        "alphaBounds": [
+          91,
+          53,
+          350,
+          381
+        ]
+      }
+    },
+    "forge": {
+      "sha256": "05c6c3f2a8859163c19fb3ac58b802731b9815ec785b1d23b10128df67be647d",
+      "frameRange": [
+        1,
+        4299
+      ],
+      "fps": 30,
+      "markers": 45,
+      "keyedObjects": 25,
+      "camera": "Orbit · Portrait",
+      "orthoScale": 3.359999895095825,
+      "lights": {
+        "Daylight": 770.0,
+        "Bounce": 410.0,
+        "Edge": 950.0,
+        "Kicker": 150.0
+      },
+      "materials": [
+        "accent",
+        "amber",
+        "black",
+        "bronze",
+        "cloth",
+        "dark",
+        "eye",
+        "glass_edge",
+        "ink",
+        "light",
+        "machined",
+        "primary",
+        "rubber",
+        "secondary",
+        "signal",
+        "steel",
+        "tread",
+        "visor"
+      ],
+      "unpackedPaths": [],
+      "libraries": 0,
+      "maxWorldMatrixDelta": {
+        "loops": {
+          "idle": 1.7954259597928885e-17,
+          "working": 2.19505759323257e-17,
+          "thinking": 1.7099295642961426e-17,
+          "tool_running": 1.6413271747579348e-17,
+          "waiting": 0.0,
+          "approval_hold": 4.983242894026696e-18,
+          "offline": 6.83971825718457e-17,
+          "sleep": 1.0687059363260585e-17
+        },
+        "approvalEnterToHold": 0.0
+      },
+      "contact": {
+        "pivotPrefixes": [
+          "Forge_Axles"
+        ],
+        "meshes": 8,
+        "stepFrames": 4,
+        "measurements": {
+          "idle": {
+            "samples": 45,
+            "minZ": 2.2649765014648438e-06,
+            "maxZ": 2.2649765014648438e-06,
+            "minFrame": 1,
+            "maxFrame": 1,
+            "mostStablePivot": "Forge_Axles",
+            "maxXYDistance": 0.0
+          },
+          "approval_hold": {
+            "samples": 19,
+            "minZ": 2.2649765014648438e-06,
+            "maxZ": 2.2649765014648438e-06,
+            "minFrame": 550,
+            "maxFrame": 550,
+            "mostStablePivot": "Forge_Axles",
+            "maxXYDistance": 0.0
+          },
+          "secret_1": {
+            "samples": 40,
+            "minZ": 2.2649765014648438e-06,
+            "maxZ": 2.2649765014648438e-06,
+            "minFrame": 3859,
+            "maxFrame": 3859,
+            "mostStablePivot": "Forge_Axles",
+            "maxXYDistance": 0.0
+          }
+        }
+      },
+      "portrait": {
+        "png": "previews/blender/forge.png",
+        "sha256": "c5eccbd2d48410eefcf335314293535b8e66eec51f5e3015d46774c943cb9bfe",
+        "motion": "secret_1",
+        "label": "抛接螺母",
+        "frame": 3934,
+        "alphaBounds": [
+          55,
+          68,
+          447,
+          443
+        ]
+      }
+    },
+    "luma": {
+      "sha256": "53100a1b245a2c614ab6aca3f675ec06c2c4f365fdb4109b4d5c66dcca502d22",
+      "frameRange": [
+        1,
+        4437
+      ],
+      "fps": 30,
+      "markers": 45,
+      "keyedObjects": 19,
+      "camera": "Orbit · Portrait",
+      "orthoScale": 5.070000171661377,
+      "lights": {
+        "Daylight": 770.0,
+        "Bounce": 410.0,
+        "Edge": 950.0,
+        "Kicker": 150.0
+      },
+      "materials": [
+        "accent",
+        "dark",
+        "eye",
+        "gold",
+        "light",
+        "lilac",
+        "mirror",
+        "moonstone",
+        "pearl",
+        "primary",
+        "secondary"
+      ],
+      "unpackedPaths": [],
+      "libraries": 0,
+      "maxWorldMatrixDelta": {
+        "loops": {
+          "idle": 6.958330663068754e-17,
+          "working": 3.604561941930476e-16,
+          "thinking": 3.427267074584961e-07,
+          "tool_running": 2.905726432800293e-07,
+          "waiting": 7.692640730400248e-17,
+          "approval_hold": 3.5791264689667154e-17,
+          "offline": 2.181870051249984e-16,
+          "sleep": 1.2420334445984812e-17
+        },
+        "approvalEnterToHold": 3.5791264689667154e-17
+      },
+      "contact": {
+        "pivotPrefixes": [],
+        "meshes": 62,
+        "stepFrames": 4,
+        "measurements": {
+          "idle": {
+            "samples": 45,
+            "minZ": 0.0896097868680954,
+            "maxZ": 0.41862258315086365,
+            "minFrame": 149,
+            "maxFrame": 21
+          },
+          "approval_hold": {
+            "samples": 19,
+            "minZ": 0.31610384583473206,
+            "maxZ": 0.46503013372421265,
+            "minFrame": 610,
+            "maxFrame": 558
+          },
+          "secret_1": {
+            "samples": 45,
+            "minZ": 0.013840928673744202,
+            "maxZ": 0.4794314205646515,
+            "minFrame": 4067,
+            "maxFrame": 3967
+          }
+        }
+      },
+      "portrait": {
+        "png": "previews/blender/luma.png",
+        "sha256": "c85c2645701e0186dfc74cd6fba2951542f0e254fe88db23f683b02784f59419",
+        "motion": "secret_1",
+        "label": "绕月三星",
+        "frame": 4020,
+        "alphaBounds": [
+          61,
+          113,
+          453,
+          385
+        ]
+      }
+    },
+    "beat": {
+      "sha256": "0f5b0861ed7f695f7ff9952de1d587d8e6eea45877cca924ff402d65923958e3",
+      "frameRange": [
+        1,
+        4416
+      ],
+      "fps": 30,
+      "markers": 45,
+      "keyedObjects": 48,
+      "camera": "Orbit · Portrait",
+      "orthoScale": 3.430000066757202,
+      "lights": {
+        "Daylight": 770.0,
+        "Bounce": 410.0,
+        "Edge": 950.0,
+        "Kicker": 150.0
+      },
+      "materials": [
+        "accent",
+        "black",
+        "dark",
+        "display",
+        "eye",
+        "indicator",
+        "light",
+        "primary",
+        "rubber",
+        "secondary",
+        "steel",
+        "studio foam"
+      ],
+      "unpackedPaths": [],
+      "libraries": 0,
+      "maxWorldMatrixDelta": {
+        "loops": {
+          "idle": 1.1799960567098617e-17,
+          "working": 4.9906062904035204e-17,
+          "thinking": 0.0,
+          "tool_running": 1.7484555314695172e-07,
+          "waiting": 0.0,
+          "approval_hold": 0.0,
+          "offline": 0.0,
+          "sleep": 0.0
+        },
+        "approvalEnterToHold": 0.0
+      },
+      "contact": {
+        "pivotPrefixes": [
+          "Kick"
+        ],
+        "meshes": 8,
+        "stepFrames": 4,
+        "measurements": {
+          "idle": {
+            "samples": 45,
+            "minZ": -8.940696716308594e-08,
+            "maxZ": 3.725290298461914e-08,
+            "minFrame": 129,
+            "maxFrame": 17,
+            "mostStablePivot": "Kick R",
+            "maxXYDistance": 3.332000937312528e-08
+          },
+          "approval_hold": {
+            "samples": 19,
+            "minZ": -9.313225746154785e-08,
+            "maxZ": -1.4901161193847656e-08,
+            "minFrame": 562,
+            "maxFrame": 550,
+            "mostStablePivot": "Kick L",
+            "maxXYDistance": 1.4901161193847656e-08
+          },
+          "success_1": {
+            "samples": 21,
+            "minZ": -6.332993507385254e-08,
+            "maxZ": 0.12925758957862854,
+            "minFrame": 3551,
+            "maxFrame": 3503,
+            "mostStablePivot": "Kick R",
+            "maxXYDistance": 2.9802322387695312e-08
+          }
+        }
+      },
+      "portrait": {
+        "png": "previews/blender/beat.png",
+        "sha256": "65ff4ec626e337ca21b59a716ad8328352e7f54255aba122a46fcfa6f565ea7a",
+        "motion": "success_1",
+        "label": "胜利定格",
+        "frame": 3525,
+        "alphaBounds": [
+          76,
+          62,
+          353,
+          447
+        ]
+      }
+    },
+    "ink": {
+      "sha256": "fb395ed323975da37976a26d84037b6b7325d9da226fc9b6cb71b4b699977d7b",
+      "frameRange": [
+        1,
+        4377
+      ],
+      "fps": 30,
+      "markers": 45,
+      "keyedObjects": 50,
+      "camera": "Orbit · Portrait",
+      "orthoScale": 4.545212745666504,
+      "lights": {
+        "Daylight": 770.0,
+        "Bounce": 410.0,
+        "Edge": 950.0,
+        "Kicker": 150.0
+      },
+      "materials": [
+        "Abyss",
+        "Jelly",
+        "Night",
+        "Sole",
+        "Sunset",
+        "Titanium",
+        "accent",
+        "eye",
+        "light",
+        "primary",
+        "secondary"
+      ],
+      "unpackedPaths": [],
+      "libraries": 0,
+      "maxWorldMatrixDelta": {
+        "loops": {
+          "idle": 1.1542024145408657e-17,
+          "working": 4.7295504051875e-17,
+          "thinking": 0.0,
+          "tool_running": 2.5573954578830532e-17,
+          "waiting": 0.0,
+          "approval_hold": 0.0,
+          "offline": 0.0,
+          "sleep": 0.0
+        },
+        "approvalEnterToHold": 0.0
+      },
+      "contact": {
+        "pivotPrefixes": [
+          "Ink_Arm"
+        ],
+        "meshes": 136,
+        "stepFrames": 4,
+        "measurements": {
+          "idle": {
+            "samples": 45,
+            "minZ": 0.024598747491836548,
+            "maxZ": 0.024598747491836548,
+            "minFrame": 1,
+            "maxFrame": 1,
+            "mostStablePivot": "Ink_Arm-1_3",
+            "maxXYDistance": 0.0
+          },
+          "approval_hold": {
+            "samples": 19,
+            "minZ": 0.024598747491836548,
+            "maxZ": 0.024598747491836548,
+            "minFrame": 550,
+            "maxFrame": 550,
+            "mostStablePivot": "Ink_Arm-1_3",
+            "maxXYDistance": 0.0
+          },
+          "secret_1": {
+            "samples": 50,
+            "minZ": 0.024598747491836548,
+            "maxZ": 0.024598747491836548,
+            "minFrame": 3853,
+            "maxFrame": 3853,
+            "mostStablePivot": "Ink_Arm-3_3",
+            "maxXYDistance": 0.0
+          }
+        }
+      },
+      "portrait": {
+        "png": "previews/blender/ink.png",
+        "sha256": "f4d926a821b556d2de2700bb21b5cc024228ae6fe752ea5d4f34624e29272ccb",
+        "motion": "secret_1",
+        "label": "打结再解开",
+        "frame": 3943,
+        "alphaBounds": [
+          67,
+          126,
+          409,
+          388
+        ]
+      }
+    },
+    "fold": {
+      "sha256": "2d88a5a18bff70fa13bf8ad81126285f8db45c7041895f4d3c80e1d7fa694d36",
+      "frameRange": [
+        1,
+        4338
+      ],
+      "fps": 30,
+      "markers": 45,
+      "keyedObjects": 35,
+      "camera": "Orbit · Portrait",
+      "orthoScale": 4.3996405601501465,
+      "lights": {
+        "Daylight": 770.0,
+        "Bounce": 410.0,
+        "Edge": 950.0,
+        "Kicker": 150.0
+      },
+      "materials": [
+        "Brass",
+        "Edge",
+        "Iris",
+        "Slate",
+        "Sun",
+        "accent",
+        "eye",
+        "light",
+        "primary",
+        "secondary"
+      ],
+      "unpackedPaths": [],
+      "libraries": 0,
+      "maxWorldMatrixDelta": {
+        "loops": {
+          "idle": 0.0,
+          "working": 8.549647490608468e-17,
+          "thinking": 0.0,
+          "tool_running": 0.0,
+          "waiting": 0.0,
+          "approval_hold": 0.0,
+          "offline": 2.5648941810080915e-17,
+          "sleep": 0.0
+        },
+        "approvalEnterToHold": 0.0
+      },
+      "contact": {
+        "pivotPrefixes": [
+          "Perch"
+        ],
+        "meshes": 6,
+        "stepFrames": 4,
+        "measurements": {
+          "idle": {
+            "samples": 45,
+            "minZ": -4.470348358154297e-08,
+            "maxZ": 1.341104507446289e-07,
+            "minFrame": 41,
+            "maxFrame": 25,
+            "mostStablePivot": "PerchL",
+            "maxXYDistance": 3.332000937312528e-08
+          },
+          "approval_hold": {
+            "samples": 19,
+            "minZ": 0.0,
+            "maxZ": 2.0116567611694336e-07,
+            "minFrame": 602,
+            "maxFrame": 566,
+            "mostStablePivot": "PerchL",
+            "maxXYDistance": 1.4901161193847656e-08
+          },
+          "success_2": {
+            "samples": 19,
+            "minZ": -1.341104507446289e-07,
+            "maxZ": 1.2665987014770508e-07,
+            "minFrame": 3536,
+            "maxFrame": 3580,
+            "mostStablePivot": "PerchL",
+            "maxXYDistance": 4.712160915387242e-08
+          }
+        }
+      },
+      "portrait": {
+        "png": "previews/blender/fold.png",
+        "sha256": "f4fbf619445069417a0bbdbd5c966e279f9f38fe58f14f775c0418f8bb1c072c",
+        "motion": "success_2",
+        "label": "踏羽旋舞",
+        "frame": 3563,
+        "alphaBounds": [
+          85,
+          77,
+          392,
+          411
+        ]
+      }
+    },
+    "mochi": {
+      "sha256": "64bf6e400d02ab2686e571845c3cd8a0e700f831105358b4805d60f7e49467aa",
+      "frameRange": [
+        1,
+        4347
+      ],
+      "fps": 30,
+      "markers": 45,
+      "keyedObjects": 36,
+      "camera": "Orbit · Portrait",
+      "orthoScale": 5.504624366760254,
+      "lights": {
+        "Daylight": 770.0,
+        "Bounce": 410.0,
+        "Edge": 950.0,
+        "Kicker": 150.0
+      },
+      "materials": [
+        "Bakelite",
+        "Blush",
+        "Gilt",
+        "Malt",
+        "Optic",
+        "Seal",
+        "accent",
+        "eye",
+        "light",
+        "primary",
+        "secondary"
+      ],
+      "unpackedPaths": [],
+      "libraries": 0,
+      "maxWorldMatrixDelta": {
+        "loops": {
+          "idle": 8.063377786990595e-17,
+          "working": 6.83971825718457e-17,
+          "thinking": 1.0259576724032366e-16,
+          "tool_running": 3.2488660729009975e-16,
+          "waiting": 5.984752978728132e-17,
+          "approval_hold": 0.0,
+          "offline": 1.497460018330221e-16,
+          "sleep": 1.2824470905040457e-17
+        },
+        "approvalEnterToHold": 0.0
+      },
+      "contact": {
+        "pivotPrefixes": [
+          "Dig",
+          "Heel",
+          "Lamella",
+          "Hub"
+        ],
+        "meshes": 64,
+        "stepFrames": 4,
+        "measurements": {
+          "idle": {
+            "samples": 45,
+            "minZ": -5.21540641784668e-08,
+            "maxZ": 6.705522537231445e-08,
+            "minFrame": 9,
+            "maxFrame": 41,
+            "mostStablePivot": "DigL",
+            "maxXYDistance": 0.0
+          },
+          "approval_hold": {
+            "samples": 19,
+            "minZ": -1.4901161193847656e-07,
+            "maxZ": -1.4901161193847656e-08,
+            "minFrame": 554,
+            "maxFrame": 550,
+            "mostStablePivot": "DigL",
+            "maxXYDistance": 2.9802322387695312e-08
+          },
+          "secret_2": {
+            "samples": 46,
+            "minZ": 7.450580596923828e-09,
+            "maxZ": 0.17449989914894104,
+            "minFrame": 4183,
+            "maxFrame": 4167,
+            "mostStablePivot": "DigL",
+            "maxXYDistance": 0.15466582012555127
+          }
+        }
+      },
+      "portrait": {
+        "png": "previews/blender/mochi.png",
+        "sha256": "f699fb36c89cbb2693d443fdd668e92e94717874edccae65e25ce631c511ab6d",
+        "motion": "secret_2",
+        "label": "开缝偷看",
+        "frame": 4104,
+        "alphaBounds": [
+          141,
+          154,
+          326,
+          339
+        ]
+      }
+    },
+    "nova": {
+      "sha256": "1ac6877a9de2be0b594dfab28ca4bfa3ee27baeb934cd7653447d5a83f457305",
+      "frameRange": [
+        1,
+        4293
+      ],
+      "fps": 30,
+      "markers": 45,
+      "keyedObjects": 17,
+      "camera": "Orbit · Portrait",
+      "orthoScale": 4.8528313636779785,
+      "lights": {
+        "Daylight": 770.0,
+        "Bounce": 410.0,
+        "Edge": 950.0,
+        "Kicker": 150.0
+      },
+      "materials": [
+        "Graphite",
+        "Lagoon",
+        "Obsidian",
+        "Palladium",
+        "accent",
+        "black",
+        "eye",
+        "light",
+        "primary",
+        "secondary"
+      ],
+      "unpackedPaths": [],
+      "libraries": 0,
+      "maxWorldMatrixDelta": {
+        "loops": {
+          "idle": 5.0015439342071866e-17,
+          "working": 2.992376489364066e-17,
+          "thinking": 6.412235948828596e-17,
+          "tool_running": 5.129788362016183e-17,
+          "waiting": 0.0,
+          "approval_hold": 0.0,
+          "offline": 0.0,
+          "sleep": 0.0
+        },
+        "approvalEnterToHold": 0.0
+      },
+      "contact": {
+        "pivotPrefixes": [],
+        "meshes": 79,
+        "stepFrames": 4,
+        "measurements": {
+          "idle": {
+            "samples": 45,
+            "minZ": 0.15802299976348877,
+            "maxZ": 0.4232517182826996,
+            "minFrame": 145,
+            "maxFrame": 57
+          },
+          "approval_hold": {
+            "samples": 19,
+            "minZ": 0.7107792496681213,
+            "maxZ": 0.7659284472465515,
+            "minFrame": 602,
+            "maxFrame": 566
+          },
+          "success": {
+            "samples": 15,
+            "minZ": 0.1080504059791565,
+            "maxZ": 0.6077613830566406,
+            "minFrame": 676,
+            "maxFrame": 692
+          }
+        }
+      },
+      "portrait": {
+        "png": "previews/blender/nova.png",
+        "sha256": "10a12c19e03d0ce7438c061f812b264f43053426fde9fcd80c411f1d6a3539ad",
+        "motion": "success",
+        "label": "六芒归星",
+        "frame": 699,
+        "alphaBounds": [
+          114,
+          63,
+          383,
+          377
+        ]
+      }
+    },
+    "mio": {
+      "sha256": "1c21f55bb4a3d1fbc97b0b91809501719e00b4492ea5266e46cbfd663de63c2a",
+      "frameRange": [
+        1,
+        4458
+      ],
+      "fps": 30,
+      "markers": 45,
+      "keyedObjects": 20,
+      "camera": "Orbit · Portrait",
+      "orthoScale": 6.139191150665283,
+      "lights": {
+        "Daylight": 770.0,
+        "Bounce": 410.0,
+        "Edge": 950.0,
+        "Kicker": 150.0
+      },
+      "materials": [
+        "Bathyal",
+        "Champagne",
+        "Cloud",
+        "Fleck",
+        "Mouth",
+        "Ocean",
+        "Pearl",
+        "accent",
+        "eye",
+        "glass",
+        "light",
+        "primary",
+        "secondary"
+      ],
+      "unpackedPaths": [],
+      "libraries": 0,
+      "maxWorldMatrixDelta": {
+        "loops": {
+          "idle": 1.836647678438856e-17,
+          "working": 0.0,
+          "thinking": 0.0,
+          "tool_running": 0.0,
+          "waiting": 0.0,
+          "approval_hold": 0.0,
+          "offline": 2.992376489364066e-17,
+          "sleep": 0.0
+        },
+        "approvalEnterToHold": 0.0
+      },
+      "contact": {
+        "pivotPrefixes": [],
+        "meshes": 73,
+        "stepFrames": 4,
+        "measurements": {
+          "idle": {
+            "samples": 45,
+            "minZ": 0.45433175563812256,
+            "maxZ": 0.6368435025215149,
+            "minFrame": 129,
+            "maxFrame": 41
+          },
+          "approval_hold": {
+            "samples": 19,
+            "minZ": 0.6562944650650024,
+            "maxZ": 0.7192004919052124,
+            "minFrame": 602,
+            "maxFrame": 566
+          },
+          "success": {
+            "samples": 15,
+            "minZ": 0.3635600805282593,
+            "maxZ": 0.9428430795669556,
+            "minFrame": 668,
+            "maxFrame": 688
+          }
+        }
+      },
+      "portrait": {
+        "png": "previews/blender/mio.png",
+        "sha256": "20de38e8bc87f44f848c13c94d1080d8488bbc64b530719fb118da019144df05",
+        "motion": "success",
+        "label": "跃起吐光泡",
+        "frame": 690,
+        "alphaBounds": [
+          117,
+          97,
+          376,
+          305
+        ]
+      }
+    },
+    "zip": {
+      "sha256": "f57b8ce9fabe9ab5c82cb2e822ff1b2ca185922e9acf412200a2dc4546beeab9",
+      "frameRange": [
+        1,
+        4221
+      ],
+      "fps": 30,
+      "markers": 45,
+      "keyedObjects": 17,
+      "camera": "Orbit · Portrait",
+      "orthoScale": 4.320520877838135,
+      "lights": {
+        "Daylight": 770.0,
+        "Bounce": 410.0,
+        "Edge": 950.0,
+        "Kicker": 150.0
+      },
+      "materials": [
+        "Beryllium",
+        "Carbon",
+        "Gunmetal",
+        "Navy",
+        "Reflector",
+        "Tread",
+        "Tyre",
+        "accent",
+        "black",
+        "eye",
+        "light",
+        "primary",
+        "secondary",
+        "steel"
+      ],
+      "unpackedPaths": [],
+      "libraries": 0,
+      "maxWorldMatrixDelta": {
+        "loops": {
+          "idle": 2.4137299019142308e-17,
+          "working": 8.72205045911024e-17,
+          "thinking": 0.0,
+          "tool_running": 0.0,
+          "waiting": 0.0,
+          "approval_hold": 0.0,
+          "offline": 4.316430725481346e-23,
+          "sleep": 0.0
+        },
+        "approvalEnterToHold": 0.0
+      },
+      "contact": {
+        "pivotPrefixes": [
+          "Zip_Rim"
+        ],
+        "meshes": 9,
+        "stepFrames": 4,
+        "measurements": {
+          "idle": {
+            "samples": 45,
+            "minZ": -5.960464477539063e-08,
+            "maxZ": 5.960464477539063e-08,
+            "minFrame": 41,
+            "maxFrame": 13,
+            "mostStablePivot": "Zip_Rim",
+            "maxXYDistance": 0.050991687923669815
+          },
+          "approval_hold": {
+            "samples": 19,
+            "minZ": 0.0,
+            "maxZ": 0.0,
+            "minFrame": 550,
+            "maxFrame": 550,
+            "mostStablePivot": "Zip_Rim",
+            "maxXYDistance": 0.0
+          },
+          "secret_1": {
+            "samples": 38,
+            "minZ": -5.960464477539063e-08,
+            "maxZ": 5.960464477539063e-08,
+            "minFrame": 3815,
+            "maxFrame": 3863,
+            "mostStablePivot": "Zip_Rim",
+            "maxXYDistance": 0.5957781798493874
+          }
+        }
+      },
+      "portrait": {
+        "png": "previews/blender/zip.png",
+        "sha256": "0bd231e35cbdaea4a1498a097fbe9b0128d1369e2bc78d3ebf4d03d1a479f355",
+        "motion": "secret_1",
+        "label": "压弯漂移",
+        "frame": 3850,
+        "alphaBounds": [
+          132,
+          110,
+          405,
+          413
+        ]
+      }
+    },
+    "helio": {
+      "sha256": "8562bcffd3435ee9890eb99cf22bbfe7b8c361471fa2987c67441c993ec86230",
+      "frameRange": [
+        1,
+        4510
+      ],
+      "fps": 30,
+      "markers": 46,
+      "keyedObjects": 84,
+      "camera": "Orbit · Portrait",
+      "orthoScale": 5.191140174865723,
+      "lights": {
+        "Daylight": 770.0,
+        "Bounce": 410.0,
+        "Edge": 950.0,
+        "Kicker": 150.0
+      },
+      "materials": [
+        "accent",
+        "eye",
+        "jade",
+        "primary",
+        "seal",
+        "secondary"
+      ],
+      "unpackedPaths": [],
+      "libraries": 0,
+      "maxWorldMatrixDelta": {
+        "loops": {
+          "idle": 3.8473414369482597e-17,
+          "working": 0.0,
+          "thinking": 1.7099295642961426e-17,
+          "tool_running": 0.0,
+          "waiting": 5.557271332116647e-17,
+          "approval_hold": 5.9659913643825715e-18,
+          "offline": 2.137411872652117e-17,
+          "sleep": 0.0
+        },
+        "approvalEnterToHold": 0.0
+      },
+      "contact": {
+        "pivotPrefixes": [],
+        "meshes": 254,
+        "stepFrames": 4,
+        "measurements": {
+          "idle": {
+            "samples": 45,
+            "minZ": 0.25273406505584717,
+            "maxZ": 0.36168158054351807,
+            "minFrame": 125,
+            "maxFrame": 37
+          },
+          "approval_hold": {
+            "samples": 19,
+            "minZ": 0.3236829340457916,
+            "maxZ": 0.3453487455844879,
+            "minFrame": 602,
+            "maxFrame": 566
+          },
+          "secret_1": {
+            "samples": 46,
+            "minZ": 0.21639299392700195,
+            "maxZ": 0.4927624464035034,
+            "minFrame": 3979,
+            "maxFrame": 3915
+          }
+        }
+      },
+      "portrait": {
+        "png": "previews/blender/helio.png",
+        "sha256": "663f2766df51db5fb14794b15e94b6d8cb31f9612a1a87a2aa7d325acd213fa5",
+        "motion": "secret_1",
+        "label": "日食归环",
+        "frame": 3953,
+        "alphaBounds": [
+          85,
+          93,
+          393,
+          368
+        ]
+      }
+    }
+  }
+}

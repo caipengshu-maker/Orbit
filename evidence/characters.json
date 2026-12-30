@@ -1,0 +1,254 @@
+{
+  "ok": true,
+  "characters": [
+    {
+      "id": "pip",
+      "display_name": "巡风",
+      "meshes": 92,
+      "triangles": 68148,
+      "presets": 5,
+      "intents": 45,
+      "tracks": 1234,
+      "samples": 4296,
+      "loops": 8,
+      "maxLoopGap": 3.7772706074079565e-8,
+      "approvalGap": 3.776019144585696e-8,
+      "pairs": 990,
+      "closest": {
+        "a": "touch_repeat",
+        "b": "touch_head",
+        "similarity": 0.91901
+      },
+      "review": []
+    },
+    {
+      "id": "forge",
+      "display_name": "铸仔",
+      "meshes": 75,
+      "triangles": 98628,
+      "presets": 5,
+      "intents": 45,
+      "tracks": 841,
+      "samples": 4299,
+      "loops": 8,
+      "maxLoopGap": 4.171702167043989e-8,
+      "approvalGap": 4.171702167043989e-8,
+      "pairs": 990,
+      "closest": {
+        "a": "touch_head",
+        "b": "life_7",
+        "similarity": 0.89549
+      },
+      "review": []
+    },
+    {
+      "id": "luma",
+      "display_name": "浮光",
+      "meshes": 66,
+      "triangles": 37992,
+      "presets": 5,
+      "intents": 45,
+      "tracks": 911,
+      "samples": 4437,
+      "loops": 8,
+      "maxLoopGap": 3.343752003892586e-7,
+      "approvalGap": 2.6393985552708443e-8,
+      "pairs": 990,
+      "closest": {
+        "a": "approval_hold",
+        "b": "idle",
+        "similarity": 0.93729
+      },
+      "review": []
+    },
+    {
+      "id": "beat",
+      "display_name": "节拍",
+      "meshes": 129,
+      "triangles": 88992,
+      "presets": 5,
+      "intents": 45,
+      "tracks": 1792,
+      "samples": 4416,
+      "loops": 8,
+      "maxLoopGap": 1.7484555314695172e-7,
+      "approvalGap": 3.818599730864847e-8,
+      "pairs": 990,
+      "closest": {
+        "a": "success_2",
+        "b": "success_1",
+        "similarity": 0.9243
+      },
+      "review": []
+    },
+    {
+      "id": "ink",
+      "display_name": "墨团",
+      "meshes": 166,
+      "triangles": 109912,
+      "presets": 5,
+      "intents": 45,
+      "tracks": 2319,
+      "samples": 4377,
+      "loops": 8,
+      "maxLoopGap": 9.986554871943554e-8,
+      "approvalGap": 1.818344402826355e-8,
+      "pairs": 990,
+      "closest": {
+        "a": "land",
+        "b": "drag",
+        "similarity": 0.89212
+      },
+      "review": []
+    },
+    {
+      "id": "fold",
+      "display_name": "折翼",
+      "meshes": 74,
+      "triangles": 37882,
+      "presets": 5,
+      "intents": 45,
+      "tracks": 1521,
+      "samples": 4338,
+      "loops": 8,
+      "maxLoopGap": 9.491710051268143e-8,
+      "approvalGap": 8.316769517513478e-8,
+      "pairs": 990,
+      "closest": {
+        "a": "failed_2",
+        "b": "failed",
+        "similarity": 0.8714
+      },
+      "review": []
+    },
+    {
+      "id": "mochi",
+      "display_name": "团子",
+      "meshes": 95,
+      "triangles": 106340,
+      "presets": 5,
+      "intents": 45,
+      "tracks": 1898,
+      "samples": 4347,
+      "loops": 8,
+      "maxLoopGap": 6.740899238799614e-8,
+      "approvalGap": 0,
+      "pairs": 990,
+      "closest": {
+        "a": "success_1",
+        "b": "life_1",
+        "similarity": 0.8657
+      },
+      "review": []
+    },
+    {
+      "id": "nova",
+      "display_name": "星簇",
+      "meshes": 79,
+      "triangles": 47664,
+      "presets": 5,
+      "intents": 45,
+      "tracks": 783,
+      "samples": 4293,
+      "loops": 8,
+      "maxLoopGap": 1.0699098884625613e-7,
+      "approvalGap": 0,
+      "pairs": 990,
+      "closest": {
+        "a": "failed_1",
+        "b": "life_2",
+        "similarity": 0.72378
+      },
+      "review": []
+    },
+    {
+      "id": "mio",
+      "display_name": "鲸落",
+      "meshes": 81,
+      "triangles": 53772,
+      "presets": 5,
+      "intents": 45,
+      "tracks": 723,
+      "samples": 4458,
+      "loops": 8,
+      "maxLoopGap": 3.853987984303586e-8,
+      "approvalGap": 8.789882821602646e-9,
+      "pairs": 990,
+      "closest": {
+        "a": "touch_head",
+        "b": "life_3",
+        "similarity": 0.8058
+      },
+      "review": []
+    },
+    {
+      "id": "zip",
+      "display_name": "疾驰",
+      "meshes": 75,
+      "triangles": 80444,
+      "presets": 5,
+      "intents": 45,
+      "tracks": 735,
+      "samples": 4221,
+      "loops": 8,
+      "maxLoopGap": 4.73426369912433e-8,
+      "approvalGap": 8.050626831845875e-11,
+      "pairs": 990,
+      "closest": {
+        "a": "life_8",
+        "b": "life_1",
+        "similarity": 0.92597
+      },
+      "review": []
+    },
+    {
+      "id": "helio",
+      "display_name": "衔曦",
+      "meshes": 254,
+      "triangles": 79976,
+      "presets": 6,
+      "intents": 45,
+      "tracks": 3163,
+      "samples": 4353,
+      "loops": 8,
+      "maxLoopGap": 1.1030705238113114e-7,
+      "approvalGap": 0,
+      "arrival": {
+        "clip": "HELIO_ARRIVAL",
+        "idleGap": 3.2669584548727926e-7,
+        "seconds": 5.2,
+        "groups": 33,
+        "tracks": 99,
+        "samples": 157
+      },
+      "pairs": 990,
+      "closest": {
+        "a": "drag",
+        "b": "life_6",
+        "similarity": 0.84151
+      },
+      "review": []
+    }
+  ],
+  "errors": [],
+  "classic": {
+    "id": "pip-classic",
+    "display_name": "巡风初代",
+    "meshes": 131,
+    "triangles": 48736,
+    "presets": 5,
+    "intents": 12,
+    "tracks": 233,
+    "samples": 1098,
+    "loops": 8,
+    "maxLoopGap": 4.1690108809611104e-8,
+    "approvalGap": 4.1690108809611104e-8,
+    "pairs": 66,
+    "closest": {
+      "a": "failed",
+      "b": "approval_enter",
+      "similarity": 0.72644
+    },
+    "review": []
+  }
+}

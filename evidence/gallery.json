@@ -1,0 +1,235 @@
+{
+  "engine": "45.8.2",
+  "grid": {
+    "count": 495,
+    "unique": 495,
+    "boards": 33
+  },
+  "details": {
+    "pages": 33,
+    "unique": 495
+  },
+  "videos": [
+    [
+      1920,
+      1080,
+      68.5,
+      34.2501
+    ],
+    [
+      1280,
+      720,
+      29.133333,
+      14.5669
+    ],
+    [
+      1280,
+      720,
+      6.566667,
+      3.2835
+    ],
+    [
+      1280,
+      720,
+      8.083333,
+      4.0418
+    ],
+    [
+      1920,
+      1080,
+      6,
+      3.0002
+    ]
+  ],
+  "blockedRequestsOrErrors": [],
+  "verifiedAt": "2026-12-27T10:20:15.225Z",
+  "pageSHA256": "b7f61ae51bfd2ca2a47eb4ffad8078a8a7fe583ee02c8d8068c5fe91c8e0503b",
+  "protocol": "file:",
+  "viewports": [
+    [
+      1280,
+      850
+    ],
+    [
+      390,
+      844
+    ]
+  ],
+  "method": "Both viewports: checked manifest entries, selection, wrapping, measured image crops, labels and frame ranges in both views. Blocked network, played each local video and sought to its midpoint; returning to the book paused it.",
+  "videoOrder": [
+    "cast",
+    "live",
+    "arrival",
+    "eclipse",
+    "drive"
+  ],
+  "videoColumns": [
+    "width",
+    "height",
+    "durationSeconds",
+    "seekSeconds"
+  ],
+  "mediaSHA256": {
+    "Orbit-motion.mp4": "b83268a9504c3060422c7f44de83de00a18105f7e536f3995700d8ec3bdf7f90",
+    "Orbit-live.mp4": "06c1bb174d26a6389da9807d59a3d4ced72655952f5de41128eb351773beed0f",
+    "Orbit-arrival.mp4": "65c0bbdfc7b2c1614b02924dad0ff3e4e4ff75a93abb5a01f3de8c015d3c04cc",
+    "Orbit-eclipse.mp4": "68e534675f349615c02891afe8aa3a791ad2e7ba50112a9e0755061fccaf0293",
+    "helio/transmission.mp4": "4d0634947f5995667fdb4544cd270b257f343a0ef62560ea3a2c228bf4fb8cb9",
+    "helio/silhouette.png": "30bd83b2d0195248be3b79b1819e5708637264b57afaf44c87b9ebc899d14b5c",
+    "helio/colors.png": "9c9b7b435b1691e412379cd4c862f66dbc790bde3993bbc10a058181306918e6",
+    "helio/portrait.png": "db97b7523839825582541d143e3114ed4e34dce4fee2c541e4ae5400400c9642",
+    "helio/exploded.png": "ffd2d0c615e1fc1abaa9750e44c696f91b2addc7b65f1a4e4ea67a0f4d34109b",
+    "helio/assembly.png": "65c89f0b1afca129268346fa651bf3b68a38ec08c2dde263500cc25a2a725c95",
+    "Orbit-motion.jpg": "0290e22f1a73456fd2b892fdc4dc74903d1b822d0cf438b7574c2f0b8b96f5e6",
+    "Orbit-desktop.png": "ece23756db12aa7b106eda0611f0d09471c01775e9e12ff3dea216c38dd3c905",
+    "helio/transmission.jpg": "5a69fc2d46ef5162d43dbc517735e973d087fb35ae5acbc7803d996dec7acfa6"
+  },
+  "screenshot": "gallery-helio.png",
+  "imageComparison": {
+    "method": "Max RGB channel mean absolute error (8-bit) per strip, Electron best-quality 1080×232 → 540×116 vs. corresponding board crop.",
+    "count": 495,
+    "worst": "forge/approval_hold",
+    "max": 5.17214,
+    "mean": 3.049
+  },
+  "measurements": [
+    {
+      "width": 1280,
+      "height": 850,
+      "grid": {
+        "count": 495,
+        "unique": 495,
+        "boards": 33
+      },
+      "details": {
+        "pages": 33,
+        "unique": 495
+      },
+      "last": "helio",
+      "index": 42,
+      "rect": {
+        "x": 99,
+        "y": 405,
+        "width": 1082,
+        "height": 232
+      },
+      "screenshot": "gallery-helio.png",
+      "capture": {
+        "sampleSize": [
+          120,
+          26
+        ],
+        "verticalOffset": 1,
+        "darkPixels": [
+          178,
+          186,
+          177,
+          189,
+          180
+        ],
+        "meanAbsoluteError": 0.42382
+      },
+      "videos": [
+        [
+          1920,
+          1080,
+          68.5,
+          34.2501
+        ],
+        [
+          1280,
+          720,
+          29.133333,
+          14.5669
+        ],
+        [
+          1280,
+          720,
+          6.566667,
+          3.2835
+        ],
+        [
+          1280,
+          720,
+          8.083333,
+          4.0418
+        ],
+        [
+          1920,
+          1080,
+          6,
+          3.0002
+        ]
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "grid": {
+        "count": 495,
+        "unique": 495,
+        "boards": 33
+      },
+      "details": {
+        "pages": 33,
+        "unique": 495
+      },
+      "last": "helio",
+      "index": 42,
+      "rect": {
+        "x": 25,
+        "y": 514,
+        "width": 341,
+        "height": 73
+      },
+      "screenshot": "gallery-mobile.png",
+      "capture": {
+        "sampleSize": [
+          120,
+          26
+        ],
+        "verticalOffset": 1,
+        "darkPixels": [
+          175,
+          189,
+          180,
+          190,
+          173
+        ],
+        "meanAbsoluteError": 5.8312
+      },
+      "videos": [
+        [
+          1920,
+          1080,
+          68.5,
+          34.2503
+        ],
+        [
+          1280,
+          720,
+          29.133333,
+          14.5668
+        ],
+        [
+          1280,
+          720,
+          6.566667,
+          3.2835
+        ],
+        [
+          1280,
+          720,
+          8.083333,
+          4.0418
+        ],
+        [
+          1920,
+          1080,
+          6,
+          3.0001
+        ]
+      ]
+    }
+  ]
+}

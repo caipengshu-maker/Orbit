@@ -1,0 +1,896 @@
+{
+  "schema_version": "pet.character.v3",
+  "asset_version": "3.1.0",
+  "id": "helio",
+  "display_name": "衔曦",
+  "role": "日轮守夜人",
+  "description": "把昨夜守住的一粒光，放到你手边。",
+  "materials": {
+    "slots": [
+      "primary",
+      "secondary",
+      "accent",
+      "jade",
+      "seal",
+      "eye"
+    ],
+    "presets": [
+      {
+        "name": "御翠鎏金",
+        "colors": [
+          "#075B46",
+          "#071F20",
+          "#D5AF65",
+          "#27A47B",
+          "#B33129",
+          "#FFF0C6"
+        ]
+      },
+      {
+        "name": "霜瓷银",
+        "colors": [
+          "#E7EFF2",
+          "#27394E",
+          "#A6BAC8",
+          "#8FCED1",
+          "#7E4757",
+          "#FFFFF2"
+        ]
+      },
+      {
+        "name": "暮紫铜",
+        "colors": [
+          "#4D356B",
+          "#211E34",
+          "#D78B68",
+          "#AD85C5",
+          "#E06248",
+          "#FFDFC2"
+        ]
+      },
+      {
+        "name": "玄曜金",
+        "colors": [
+          "#202530",
+          "#0D131C",
+          "#BFA16B",
+          "#63798B",
+          "#9277BC",
+          "#FFF0BA"
+        ]
+      },
+      {
+        "name": "云海青",
+        "colors": [
+          "#347493",
+          "#163043",
+          "#D5DEE4",
+          "#73D5DA",
+          "#F28854",
+          "#EDFFFF"
+        ]
+      },
+      {
+        "name": "绛雪",
+        "colors": [
+          "#932E3E",
+          "#291928",
+          "#E0B791",
+          "#F8EEE0",
+          "#DB8168",
+          "#FFF1D9"
+        ]
+      }
+    ]
+  },
+  "personality": {
+    "activity": 0.36,
+    "curiosity": 0.71,
+    "affinity": 0.76,
+    "calm": 0.94
+  },
+  "stage": {
+    "framing": [
+      0.025,
+      0.112,
+      1.24,
+      1.25,
+      0.015
+    ],
+    "reaction": [
+      0.13,
+      0.082,
+      0.105,
+      0.072
+    ],
+    "zones": [
+      0.46,
+      0.33
+    ],
+    "shadow": [
+      1.19,
+      1.1,
+      0.94
+    ],
+    "secondary": [
+      "Helio_BrowL",
+      "Helio_BrowR"
+    ],
+    "eyes": [
+      "Helio_IrisL",
+      "Helio_IrisR"
+    ],
+    "arrival": {
+      "groups": [
+        {
+          "node": "Helio_Head",
+          "kind": "head",
+          "start": 1.86,
+          "end": 2.56
+        },
+        {
+          "node": "Helio_Sun",
+          "kind": "core",
+          "start": 4.02,
+          "end": 4.47
+        },
+        {
+          "node": "Helio_IrisL",
+          "kind": "eye",
+          "start": 1.4,
+          "end": 1.64
+        },
+        {
+          "node": "Helio_Link00",
+          "kind": "body",
+          "start": 2.36,
+          "end": 2.595
+        },
+        {
+          "node": "Helio_Link01",
+          "kind": "body",
+          "start": 2.452,
+          "end": 2.687
+        },
+        {
+          "node": "Helio_Link02",
+          "kind": "body",
+          "start": 2.544,
+          "end": 2.779
+        },
+        {
+          "node": "Helio_Link03",
+          "kind": "body",
+          "start": 2.636,
+          "end": 2.871
+        },
+        {
+          "node": "Helio_Link04",
+          "kind": "body",
+          "start": 2.728,
+          "end": 2.963
+        },
+        {
+          "node": "Helio_Link05",
+          "kind": "body",
+          "start": 2.82,
+          "end": 3.055
+        },
+        {
+          "node": "Helio_Link06",
+          "kind": "body",
+          "start": 2.912,
+          "end": 3.147
+        },
+        {
+          "node": "Helio_Link07",
+          "kind": "body",
+          "start": 3.004,
+          "end": 3.239
+        },
+        {
+          "node": "Helio_Link08",
+          "kind": "body",
+          "start": 3.096,
+          "end": 3.331
+        },
+        {
+          "node": "Helio_Link09",
+          "kind": "body",
+          "start": 3.188,
+          "end": 3.423
+        },
+        {
+          "node": "Helio_Link10",
+          "kind": "body",
+          "start": 3.28,
+          "end": 3.515
+        },
+        {
+          "node": "Helio_Link11",
+          "kind": "body",
+          "start": 3.372,
+          "end": 3.607
+        },
+        {
+          "node": "Helio_Link12",
+          "kind": "body",
+          "start": 3.464,
+          "end": 3.699
+        },
+        {
+          "node": "Helio_Link13",
+          "kind": "body",
+          "start": 3.556,
+          "end": 3.791
+        },
+        {
+          "node": "Helio_Link14",
+          "kind": "body",
+          "start": 3.648,
+          "end": 3.883
+        },
+        {
+          "node": "Helio_Link15",
+          "kind": "tail",
+          "start": 3.74,
+          "end": 3.975
+        },
+        {
+          "node": "Helio_Link16",
+          "kind": "tail",
+          "start": 3.832,
+          "end": 4.067
+        },
+        {
+          "node": "Helio_Link17",
+          "kind": "tail",
+          "start": 3.924,
+          "end": 4.159
+        },
+        {
+          "node": "Helio_Link18",
+          "kind": "tail",
+          "start": 4.016,
+          "end": 4.251
+        },
+        {
+          "node": "Helio_Link19",
+          "kind": "tail",
+          "start": 4.108,
+          "end": 4.343
+        },
+        {
+          "node": "Helio_Talon",
+          "kind": "tail",
+          "start": 4.2,
+          "end": 4.51
+        },
+        {
+          "node": "Helio_HandL",
+          "kind": "claw",
+          "start": 0.874,
+          "end": 1.23
+        },
+        {
+          "node": "Helio_BoomL",
+          "kind": "body",
+          "start": 2.52,
+          "end": 3.017
+        },
+        {
+          "node": "Helio_BraceL",
+          "kind": "body",
+          "start": 2.52,
+          "end": 3.017
+        },
+        {
+          "node": "Helio_DigitL1",
+          "kind": "claw",
+          "start": 0.4,
+          "end": 0.89
+        },
+        {
+          "node": "Helio_DigitL2",
+          "kind": "claw",
+          "start": 0.525,
+          "end": 0.995
+        },
+        {
+          "node": "Helio_DigitL3",
+          "kind": "claw",
+          "start": 0.65,
+          "end": 1.1
+        },
+        {
+          "node": "Helio_HandR",
+          "kind": "body",
+          "start": 2.5,
+          "end": 2.95
+        },
+        {
+          "node": "Helio_BoomR",
+          "kind": "body",
+          "start": 2.52,
+          "end": 3.017
+        },
+        {
+          "node": "Helio_BraceR",
+          "kind": "body",
+          "start": 2.52,
+          "end": 3.017
+        }
+      ],
+      "clip": "HELIO_ARRIVAL",
+      "seconds": 5.2,
+      "frame": 4354
+    },
+    "expression": {
+      "style": "orbits",
+      "travel": [
+        0.019,
+        0.012,
+        0
+      ],
+      "gain": [
+        0.12,
+        1.11,
+        1.14
+      ],
+      "nodes": {
+        "brows": [],
+        "smiles": [],
+        "cheeks": [],
+        "detail": [
+          "Helio_WhiskerL",
+          "Helio_WhiskerR"
+        ]
+      },
+      "authoredEyes": [
+        "working",
+        "thinking",
+        "waiting",
+        "approved",
+        "offline",
+        "sleep",
+        "working_2",
+        "thinking_1",
+        "thinking_2",
+        "thinking_3",
+        "tool_running_3",
+        "life_1",
+        "life_2",
+        "life_4",
+        "life_5",
+        "life_7",
+        "life_8",
+        "touch_head",
+        "touch_repeat",
+        "land",
+        "success_1",
+        "failed_1",
+        "failed_2",
+        "wake",
+        "focus",
+        "settle",
+        "secret_1"
+      ]
+    },
+    "finish": {
+      "contacts": [],
+      "hover": true
+    }
+  },
+  "motions": {
+    "idle": {
+      "label": "盘身听息",
+      "seconds": 5.8,
+      "loop": true,
+      "group": "core",
+      "frame": 1,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "working": {
+      "label": "前爪拨轮",
+      "seconds": 2.8,
+      "loop": true,
+      "group": "core",
+      "frame": 176,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "thinking": {
+      "label": "反卷寻星",
+      "seconds": 3.6,
+      "loop": true,
+      "group": "core",
+      "frame": 261,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "tool_running": {
+      "label": "双爪合闸",
+      "seconds": 2,
+      "loop": true,
+      "group": "core",
+      "frame": 370,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "waiting": {
+      "label": "抬颌望笺",
+      "seconds": 3.2,
+      "loop": true,
+      "group": "core",
+      "frame": 431,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "approval_enter": {
+      "label": "敛须让席",
+      "seconds": 0.7,
+      "loop": false,
+      "group": "core",
+      "frame": 528,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "approval_hold": {
+      "label": "稳托静候",
+      "seconds": 2.4,
+      "loop": true,
+      "group": "core",
+      "frame": 550,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "approved": {
+      "label": "颔首回执",
+      "seconds": 1.2,
+      "loop": false,
+      "group": "core",
+      "frame": 623,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "success": {
+      "label": "昂首开冕",
+      "seconds": 1.8,
+      "loop": false,
+      "group": "core",
+      "frame": 660,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "failed": {
+      "label": "拢回失日",
+      "seconds": 1.9,
+      "loop": false,
+      "group": "core",
+      "frame": 715,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "offline": {
+      "label": "垂须寻讯",
+      "seconds": 4.8,
+      "loop": true,
+      "group": "core",
+      "frame": 773,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "sleep": {
+      "label": "枕尾合睑",
+      "seconds": 6,
+      "loop": true,
+      "group": "core",
+      "frame": 918,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "working_1": {
+      "label": "校准背甲",
+      "seconds": 3.6,
+      "loop": false,
+      "group": "work",
+      "frame": 1099,
+      "weight": 1,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "working_2": {
+      "label": "拨针对刻",
+      "seconds": 4.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1208,
+      "weight": 0.82,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "working_3": {
+      "label": "绕核巡查",
+      "seconds": 3.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1335,
+      "weight": 0.68,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "thinking_1": {
+      "label": "双角定位",
+      "seconds": 3.6,
+      "loop": false,
+      "group": "work",
+      "frame": 1432,
+      "weight": 1,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "thinking_2": {
+      "label": "逆拨复核",
+      "seconds": 4.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1541,
+      "weight": 0.82,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "thinking_3": {
+      "label": "侧听擒纵",
+      "seconds": 3.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1668,
+      "weight": 0.68,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "tool_running_1": {
+      "label": "钳紧轴心",
+      "seconds": 3.6,
+      "loop": false,
+      "group": "work",
+      "frame": 1765,
+      "weight": 1,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "tool_running_2": {
+      "label": "尾刃送件",
+      "seconds": 4.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1874,
+      "weight": 0.82,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "tool_running_3": {
+      "label": "咬合锁环",
+      "seconds": 3.2,
+      "loop": false,
+      "group": "work",
+      "frame": 2001,
+      "weight": 0.68,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "life_1": {
+      "label": "慢理游丝",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2098,
+      "weight": 1,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_2": {
+      "label": "磨亮双角",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2219,
+      "weight": 0.82,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_3": {
+      "label": "次第梳鳞",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2340,
+      "weight": 0.68,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_4": {
+      "label": "翻腹晒光",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2461,
+      "weight": 1,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_5": {
+      "label": "震甲喷嚏",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2582,
+      "weight": 0.82,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_6": {
+      "label": "尾尖试水",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2703,
+      "weight": 0.68,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_7": {
+      "label": "捕捉光斑",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2824,
+      "weight": 1,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_8": {
+      "label": "伸爪呵欠",
+      "seconds": 4.6,
+      "loop": false,
+      "group": "life",
+      "frame": 2945,
+      "weight": 0.82,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "touch_head": {
+      "label": "额角蹭手",
+      "seconds": 1.6,
+      "loop": false,
+      "group": "touch",
+      "frame": 3084,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "touch_body": {
+      "label": "护核松爪",
+      "seconds": 1.6,
+      "loop": false,
+      "group": "touch",
+      "frame": 3133,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "touch_side": {
+      "label": "侧露腹甲",
+      "seconds": 1.6,
+      "loop": false,
+      "group": "touch",
+      "frame": 3182,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "touch_repeat": {
+      "label": "双须绕指",
+      "seconds": 1.6,
+      "loop": false,
+      "group": "touch",
+      "frame": 3231,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "drag": {
+      "label": "垂成问号",
+      "seconds": 3.0,
+      "loop": false,
+      "group": "touch",
+      "frame": 3280,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "land": {
+      "label": "尾刃卸力",
+      "seconds": 1.6,
+      "loop": false,
+      "group": "touch",
+      "frame": 3371,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "success_1": {
+      "label": "掌中赠曦",
+      "seconds": 2.3,
+      "loop": false,
+      "group": "result",
+      "frame": 3420,
+      "weight": 0.68,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "success_2": {
+      "label": "跃过日轮",
+      "seconds": 3.2,
+      "loop": false,
+      "group": "result",
+      "frame": 3490,
+      "weight": 1,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "failed_1": {
+      "label": "卡齿倒转",
+      "seconds": 2.3,
+      "loop": false,
+      "group": "result",
+      "frame": 3587,
+      "weight": 0.82,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "failed_2": {
+      "label": "探看暗核",
+      "seconds": 2.3,
+      "loop": false,
+      "group": "result",
+      "frame": 3657,
+      "weight": 0.68,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "wake": {
+      "label": "游丝初醒",
+      "seconds": 1.3,
+      "loop": false,
+      "group": "transition",
+      "frame": 3727,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.42
+    },
+    "focus": {
+      "label": "收身凝神",
+      "seconds": 1.3,
+      "loop": false,
+      "group": "transition",
+      "frame": 3767,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.42
+    },
+    "settle": {
+      "label": "合盖收工",
+      "seconds": 1.3,
+      "loop": false,
+      "group": "transition",
+      "frame": 3807,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.42
+    },
+    "secret_1": {
+      "label": "日食归环",
+      "seconds": 6.0,
+      "loop": false,
+      "group": "secret",
+      "frame": 3847,
+      "weight": 1,
+      "cooldown": 1200,
+      "interrupt": 0.72
+    },
+    "secret_2": {
+      "label": "游丝缀星",
+      "seconds": 5.3,
+      "loop": false,
+      "group": "secret",
+      "frame": 4028,
+      "weight": 0.82,
+      "cooldown": 1200,
+      "interrupt": 0.72
+    },
+    "secret_3": {
+      "label": "落鳞复拾",
+      "seconds": 5.5,
+      "loop": false,
+      "group": "secret",
+      "frame": 4188,
+      "weight": 0.68,
+      "cooldown": 1200,
+      "interrupt": 0.72
+    }
+  },
+  "runtime": {
+    "model": "helio.glb",
+    "preview": "preview.png",
+    "sha256": "da5ac767aeb74902a8b4ba3efd98559ae93994582a9ed643dcad03bc39ba624a",
+    "preview_sha256": "ca9135ded4aa5bdf877bfd5e6d1241e154d79085f967a20f33b3b71c8dd1ffb7"
+  },
+  "anchors": {
+    "gaze": "anchor_gaze",
+    "fx_head": "anchor_fx_head",
+    "fx_body": "anchor_fx_body",
+    "shadow": "anchor_shadow",
+    "status": "anchor_status"
+  },
+  "clips": {
+    "motion.idle": "HELIO_IDLE",
+    "motion.working": "HELIO_WORKING",
+    "motion.thinking": "HELIO_THINKING",
+    "motion.tool_running": "HELIO_TOOL_RUNNING",
+    "motion.waiting": "HELIO_WAITING",
+    "motion.approval_enter": "HELIO_APPROVAL_ENTER",
+    "motion.approval_hold": "HELIO_APPROVAL_HOLD",
+    "motion.approved": "HELIO_APPROVED",
+    "motion.success": "HELIO_SUCCESS",
+    "motion.failed": "HELIO_FAILED",
+    "motion.offline": "HELIO_OFFLINE",
+    "motion.sleep": "HELIO_SLEEP",
+    "motion.working_1": "HELIO_WORKING_1",
+    "motion.working_2": "HELIO_WORKING_2",
+    "motion.working_3": "HELIO_WORKING_3",
+    "motion.thinking_1": "HELIO_THINKING_1",
+    "motion.thinking_2": "HELIO_THINKING_2",
+    "motion.thinking_3": "HELIO_THINKING_3",
+    "motion.tool_running_1": "HELIO_TOOL_RUNNING_1",
+    "motion.tool_running_2": "HELIO_TOOL_RUNNING_2",
+    "motion.tool_running_3": "HELIO_TOOL_RUNNING_3",
+    "motion.life_1": "HELIO_LIFE_1",
+    "motion.life_2": "HELIO_LIFE_2",
+    "motion.life_3": "HELIO_LIFE_3",
+    "motion.life_4": "HELIO_LIFE_4",
+    "motion.life_5": "HELIO_LIFE_5",
+    "motion.life_6": "HELIO_LIFE_6",
+    "motion.life_7": "HELIO_LIFE_7",
+    "motion.life_8": "HELIO_LIFE_8",
+    "motion.touch_head": "HELIO_TOUCH_HEAD",
+    "motion.touch_body": "HELIO_TOUCH_BODY",
+    "motion.touch_side": "HELIO_TOUCH_SIDE",
+    "motion.touch_repeat": "HELIO_TOUCH_REPEAT",
+    "motion.drag": "HELIO_DRAG",
+    "motion.land": "HELIO_LAND",
+    "motion.success_1": "HELIO_SUCCESS_1",
+    "motion.success_2": "HELIO_SUCCESS_2",
+    "motion.failed_1": "HELIO_FAILED_1",
+    "motion.failed_2": "HELIO_FAILED_2",
+    "motion.wake": "HELIO_WAKE",
+    "motion.focus": "HELIO_FOCUS",
+    "motion.settle": "HELIO_SETTLE",
+    "motion.secret_1": "HELIO_SECRET_1",
+    "motion.secret_2": "HELIO_SECRET_2",
+    "motion.secret_3": "HELIO_SECRET_3"
+  }
+}

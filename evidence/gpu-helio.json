@@ -1,0 +1,16 @@
+{
+  "character": "helio",
+  "utc": "2026-12-27T10:30:06.1636367Z",
+  "source": "Win32_PerfFormattedData_GPUPerformanceCounters_GPUProcessMemory; snapshot of active GPU contexts, not peak",
+  "electronAgeSeconds": 148.18,
+  "processesBytes": [
+    {
+      "DedicatedUsage": 31899648,
+      "SharedUsage": 14655488,
+      "TotalCommitted": 47357952
+    }
+  ],
+  "DedicatedUsageMiB": 30.42,
+  "SharedUsageMiB": 13.98,
+  "TotalCommittedMiB": 45.16
+}

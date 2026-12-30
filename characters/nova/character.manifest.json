@@ -1,0 +1,686 @@
+{
+  "schema_version": "pet.character.v3",
+  "asset_version": "3.1.0",
+  "id": "nova",
+  "display_name": "星簇",
+  "role": "磁力编队师",
+  "description": "六枚卫星，各自在精确的轨道上等你。",
+  "materials": {
+    "slots": [
+      "primary",
+      "secondary",
+      "accent",
+      "eye"
+    ],
+    "presets": [
+      {
+        "name": "极光青",
+        "colors": [
+          "#168f8b",
+          "#fff3dc",
+          "#ffb23c",
+          "#63ffe0"
+        ]
+      },
+      {
+        "name": "天狼",
+        "colors": [
+          "#3c57df",
+          "#e2f0ff",
+          "#243360",
+          "#83caff"
+        ]
+      },
+      {
+        "name": "阳极金",
+        "colors": [
+          "#ffb757",
+          "#fff0d4",
+          "#a34b25",
+          "#ffd989"
+        ]
+      },
+      {
+        "name": "脉冲",
+        "colors": [
+          "#d76288",
+          "#f6dee7",
+          "#521f58",
+          "#ffa8d3"
+        ]
+      },
+      {
+        "name": "暗星",
+        "colors": [
+          "#263545",
+          "#86a1b0",
+          "#52edd4",
+          "#4ff7cf"
+        ]
+      }
+    ]
+  },
+  "personality": {
+    "activity": 0.43,
+    "curiosity": 0.73,
+    "affinity": 0.38,
+    "calm": 0.97
+  },
+  "stage": {
+    "framing": [
+      0.24,
+      0.13,
+      1.24,
+      1.46,
+      0.027
+    ],
+    "reaction": [
+      0.15,
+      0.11,
+      0.14,
+      0.1
+    ],
+    "zones": [
+      0.46,
+      0.2
+    ],
+    "shadow": [
+      0.85,
+      0.88,
+      0.54
+    ],
+    "secondary": [
+      "Nova_Shuttle_1",
+      "Nova_Shuttle_6"
+    ],
+    "eyes": [
+      "Nova_Aperture"
+    ],
+    "expression": {
+      "style": "aperture",
+      "travel": [
+        0.098,
+        0.092,
+        0
+      ],
+      "gain": [
+        0.52,
+        1.22,
+        1.26
+      ],
+      "nodes": {
+        "brows": [],
+        "smiles": [],
+        "cheeks": [],
+        "detail": [
+          "Nova_Shuttle_2",
+          "Nova_Shuttle_3",
+          "Nova_Shuttle_4",
+          "Nova_Shuttle_5"
+        ]
+      },
+      "authoredEyes": [
+        "idle",
+        "working",
+        "thinking",
+        "tool_running",
+        "waiting",
+        "approval_enter",
+        "approval_hold",
+        "approved",
+        "success",
+        "failed",
+        "offline",
+        "sleep",
+        "working_1",
+        "working_2",
+        "working_3",
+        "thinking_1",
+        "thinking_2",
+        "thinking_3",
+        "tool_running_1",
+        "tool_running_2",
+        "tool_running_3",
+        "life_1",
+        "life_2",
+        "life_3",
+        "life_4",
+        "life_5",
+        "life_6",
+        "life_7",
+        "life_8",
+        "touch_head",
+        "touch_body",
+        "touch_side",
+        "touch_repeat",
+        "drag",
+        "land",
+        "success_1",
+        "success_2",
+        "failed_1",
+        "failed_2",
+        "wake",
+        "focus",
+        "settle",
+        "secret_2",
+        "secret_3"
+      ]
+    },
+    "finish": {
+      "contacts": [],
+      "hover": true
+    }
+  },
+  "motions": {
+    "idle": {
+      "label": "磁梭巡航",
+      "seconds": 5.8,
+      "loop": true,
+      "group": "core",
+      "frame": 1,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "working": {
+      "label": "隔位轮值",
+      "seconds": 2.8,
+      "loop": true,
+      "group": "core",
+      "frame": 176,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "thinking": {
+      "label": "两列排阵",
+      "seconds": 3.6,
+      "loop": true,
+      "group": "core",
+      "frame": 261,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "tool_running": {
+      "label": "对极咬合",
+      "seconds": 2,
+      "loop": true,
+      "group": "core",
+      "frame": 370,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "waiting": {
+      "label": "展开双选",
+      "seconds": 3.2,
+      "loop": true,
+      "group": "core",
+      "frame": 431,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "approval_enter": {
+      "label": "立起护栏",
+      "seconds": 0.7,
+      "loop": false,
+      "group": "core",
+      "frame": 528,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "approval_hold": {
+      "label": "静候核准",
+      "seconds": 2.4,
+      "loop": true,
+      "group": "core",
+      "frame": 550,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "approved": {
+      "label": "锁舌合拢",
+      "seconds": 1.2,
+      "loop": false,
+      "group": "core",
+      "frame": 623,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "success": {
+      "label": "六芒归星",
+      "seconds": 1.8,
+      "loop": false,
+      "group": "core",
+      "frame": 660,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "failed": {
+      "label": "失磁偏摆",
+      "seconds": 1.9,
+      "loop": false,
+      "group": "core",
+      "frame": 715,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "offline": {
+      "label": "追索载波",
+      "seconds": 4.8,
+      "loop": true,
+      "group": "core",
+      "frame": 773,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "sleep": {
+      "label": "归巢合眼",
+      "seconds": 6,
+      "loop": true,
+      "group": "core",
+      "frame": 918,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "working_1": {
+      "label": "纵向校尺",
+      "seconds": 3.6,
+      "loop": false,
+      "group": "work",
+      "frame": 1099,
+      "weight": 1,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "working_2": {
+      "label": "内外齿差动",
+      "seconds": 4.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1208,
+      "weight": 0.82,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "working_3": {
+      "label": "六向点验",
+      "seconds": 4.4,
+      "loop": false,
+      "group": "work",
+      "frame": 1335,
+      "weight": 0.68,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "thinking_1": {
+      "label": "同心透视",
+      "seconds": 3.6,
+      "loop": false,
+      "group": "work",
+      "frame": 1468,
+      "weight": 1,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "thinking_2": {
+      "label": "推演天平",
+      "seconds": 4.6,
+      "loop": false,
+      "group": "work",
+      "frame": 1577,
+      "weight": 0.82,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "thinking_3": {
+      "label": "对角拆分",
+      "seconds": 3.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1716,
+      "weight": 0.68,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "tool_running_1": {
+      "label": "螺旋钻进",
+      "seconds": 3.6,
+      "loop": false,
+      "group": "work",
+      "frame": 1813,
+      "weight": 1,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "tool_running_2": {
+      "label": "钳口紧固",
+      "seconds": 4.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1922,
+      "weight": 0.82,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "tool_running_3": {
+      "label": "三层压合",
+      "seconds": 3.2,
+      "loop": false,
+      "group": "work",
+      "frame": 2049,
+      "weight": 0.68,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "life_1": {
+      "label": "抛光镜面",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2146,
+      "weight": 1,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_2": {
+      "label": "热羽散风",
+      "seconds": 3.1,
+      "loop": false,
+      "group": "life",
+      "frame": 2267,
+      "weight": 0.82,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_3": {
+      "label": "逐梭消磁",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2361,
+      "weight": 0.68,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_4": {
+      "label": "俯看倒影",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2482,
+      "weight": 1,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_5": {
+      "label": "伸展开机架",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2603,
+      "weight": 0.82,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_6": {
+      "label": "接回走失的梭",
+      "seconds": 4.8,
+      "loop": false,
+      "group": "life",
+      "frame": 2724,
+      "weight": 0.68,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_7": {
+      "label": "小憩时失重",
+      "seconds": 5.4,
+      "loop": false,
+      "group": "life",
+      "frame": 2869,
+      "weight": 1,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_8": {
+      "label": "校准北极",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 3032,
+      "weight": 0.82,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "touch_head": {
+      "label": "缩冠回看",
+      "seconds": 1.3,
+      "loop": false,
+      "group": "touch",
+      "frame": 3153,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "touch_body": {
+      "label": "合上快门",
+      "seconds": 1.6,
+      "loop": false,
+      "group": "touch",
+      "frame": 3193,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "touch_side": {
+      "label": "蹭一蹭侧翼",
+      "seconds": 1.6,
+      "loop": false,
+      "group": "touch",
+      "frame": 3242,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "touch_repeat": {
+      "label": "磁场过载",
+      "seconds": 1.6,
+      "loop": false,
+      "group": "touch",
+      "frame": 3291,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "drag": {
+      "label": "磁梭下坠",
+      "seconds": 2.4,
+      "loop": false,
+      "group": "touch",
+      "frame": 3340,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "land": {
+      "label": "悬浮制动",
+      "seconds": 1.2,
+      "loop": false,
+      "group": "touch",
+      "frame": 3413,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "success_1": {
+      "label": "加冕礼",
+      "seconds": 2.3,
+      "loop": false,
+      "group": "result",
+      "frame": 3450,
+      "weight": 0.68,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "success_2": {
+      "label": "日出放射",
+      "seconds": 2.3,
+      "loop": false,
+      "group": "result",
+      "frame": 3520,
+      "weight": 1,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "failed_1": {
+      "label": "错齿回退",
+      "seconds": 2.3,
+      "loop": false,
+      "group": "result",
+      "frame": 3590,
+      "weight": 0.82,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "failed_2": {
+      "label": "散落回收",
+      "seconds": 2.3,
+      "loop": false,
+      "group": "result",
+      "frame": 3660,
+      "weight": 0.68,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "wake": {
+      "label": "瞳孔复焦",
+      "seconds": 1.3,
+      "loop": false,
+      "group": "transition",
+      "frame": 3730,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.42
+    },
+    "focus": {
+      "label": "校正轴线",
+      "seconds": 1.3,
+      "loop": false,
+      "group": "transition",
+      "frame": 3770,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.42
+    },
+    "settle": {
+      "label": "解除联锁",
+      "seconds": 1.3,
+      "loop": false,
+      "group": "transition",
+      "frame": 3810,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.42
+    },
+    "secret_1": {
+      "label": "六瓣风车",
+      "seconds": 4.5,
+      "loop": false,
+      "group": "secret",
+      "frame": 3850,
+      "weight": 1,
+      "cooldown": 1200,
+      "interrupt": 0.72
+    },
+    "secret_2": {
+      "label": "行星合相",
+      "seconds": 5.7,
+      "loop": false,
+      "group": "secret",
+      "frame": 3986,
+      "weight": 0.82,
+      "cooldown": 1200,
+      "interrupt": 0.72
+    },
+    "secret_3": {
+      "label": "给你一颗心",
+      "seconds": 4.5,
+      "loop": false,
+      "group": "secret",
+      "frame": 4158,
+      "weight": 0.68,
+      "cooldown": 1200,
+      "interrupt": 0.72
+    }
+  },
+  "runtime": {
+    "model": "nova.glb",
+    "preview": "preview.png",
+    "sha256": "5bc2e7f438a6e2d0b7b93d513568fb7c73345f1b94a9afad73dd28cb27adee2f",
+    "preview_sha256": "7578110119f296d7dc1f3621875c3dfb34e3f7ff242aaef28c39591afc5585b3"
+  },
+  "anchors": {
+    "gaze": "anchor_gaze",
+    "fx_head": "anchor_fx_head",
+    "fx_body": "anchor_fx_body",
+    "shadow": "anchor_shadow",
+    "status": "anchor_status"
+  },
+  "clips": {
+    "motion.idle": "NOVA_IDLE",
+    "motion.working": "NOVA_WORKING",
+    "motion.thinking": "NOVA_THINKING",
+    "motion.tool_running": "NOVA_TOOL_RUNNING",
+    "motion.waiting": "NOVA_WAITING",
+    "motion.approval_enter": "NOVA_APPROVAL_ENTER",
+    "motion.approval_hold": "NOVA_APPROVAL_HOLD",
+    "motion.approved": "NOVA_APPROVED",
+    "motion.success": "NOVA_SUCCESS",
+    "motion.failed": "NOVA_FAILED",
+    "motion.offline": "NOVA_OFFLINE",
+    "motion.sleep": "NOVA_SLEEP",
+    "motion.working_1": "NOVA_WORKING_1",
+    "motion.working_2": "NOVA_WORKING_2",
+    "motion.working_3": "NOVA_WORKING_3",
+    "motion.thinking_1": "NOVA_THINKING_1",
+    "motion.thinking_2": "NOVA_THINKING_2",
+    "motion.thinking_3": "NOVA_THINKING_3",
+    "motion.tool_running_1": "NOVA_TOOL_RUNNING_1",
+    "motion.tool_running_2": "NOVA_TOOL_RUNNING_2",
+    "motion.tool_running_3": "NOVA_TOOL_RUNNING_3",
+    "motion.life_1": "NOVA_LIFE_1",
+    "motion.life_2": "NOVA_LIFE_2",
+    "motion.life_3": "NOVA_LIFE_3",
+    "motion.life_4": "NOVA_LIFE_4",
+    "motion.life_5": "NOVA_LIFE_5",
+    "motion.life_6": "NOVA_LIFE_6",
+    "motion.life_7": "NOVA_LIFE_7",
+    "motion.life_8": "NOVA_LIFE_8",
+    "motion.touch_head": "NOVA_TOUCH_HEAD",
+    "motion.touch_body": "NOVA_TOUCH_BODY",
+    "motion.touch_side": "NOVA_TOUCH_SIDE",
+    "motion.touch_repeat": "NOVA_TOUCH_REPEAT",
+    "motion.drag": "NOVA_DRAG",
+    "motion.land": "NOVA_LAND",
+    "motion.success_1": "NOVA_SUCCESS_1",
+    "motion.success_2": "NOVA_SUCCESS_2",
+    "motion.failed_1": "NOVA_FAILED_1",
+    "motion.failed_2": "NOVA_FAILED_2",
+    "motion.wake": "NOVA_WAKE",
+    "motion.focus": "NOVA_FOCUS",
+    "motion.settle": "NOVA_SETTLE",
+    "motion.secret_1": "NOVA_SECRET_1",
+    "motion.secret_2": "NOVA_SECRET_2",
+    "motion.secret_3": "NOVA_SECRET_3"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "scope": "Visible transparent window capture. Capture includes readback overhead. Distinct playhead times exclude repeated samples; not hardware presentation timestamps. Cold ready is from QA script start, not user launch.",
+  "capture": {
+    "arrival": {
+      "dpi": 1,
+      "frames": 220,
+      "firstBodyPixels": 0,
+      "firstVisibleReadMs": 45,
+      "firstPartSeconds": {
+        "claw": 0.419,
+        "eye": 1.402,
+        "head": 1.889,
+        "body": 2.375,
+        "tail": 3.764,
+        "core": 4.076
+      },
+      "capture": {
+        "intervals": 219,
+        "p50Ms": 28,
+        "p95Ms": 41,
+        "maxMs": 153
+      },
+      "playhead": {
+        "intervals": 129,
+        "p50Ms": 35.0,
+        "p95Ms": 69.0,
+        "maxMs": 185.0
+      }
+    },
+    "arrival-cold": {
+      "dpi": 1,
+      "frames": 247,
+      "firstBodyPixels": 0,
+      "firstVisibleReadMs": 10,
+      "firstPartSeconds": {
+        "claw": 0.425,
+        "eye": 1.408,
+        "head": 1.894,
+        "body": 2.38,
+        "tail": 3.769,
+        "core": 4.047
+      },
+      "capture": {
+        "intervals": 246,
+        "p50Ms": 24,
+        "p95Ms": 40,
+        "maxMs": 269
+      },
+      "playhead": {
+        "intervals": 138,
+        "p50Ms": 35.0,
+        "p95Ms": 35.0,
+        "maxMs": 184.0
+      },
+      "scriptToFirstCaptureMs": 471.28
+    },
+    "arrival-hidpi": {
+      "dpi": 1.5,
+      "frames": 197,
+      "firstBodyPixels": 0,
+      "firstVisibleReadMs": 52,
+      "firstPartSeconds": {
+        "claw": 0.407,
+        "eye": 1.425,
+        "head": 1.877,
+        "body": 2.363,
+        "tail": 3.752,
+        "core": 4.029
+      },
+      "capture": {
+        "intervals": 196,
+        "p50Ms": 34,
+        "p95Ms": 42,
+        "maxMs": 278
+      },
+      "playhead": {
+        "intervals": 136,
+        "p50Ms": 35.0,
+        "p95Ms": 69.0,
+        "maxMs": 185.0
+      }
+    }
+  },
+  "entry": {
+    "scope": "Separate performance run after two full library swaps; about 250 ms apart. Observed maxima, not continuous peaks. CPU includes swap interval in first sample. Working sets include shared pages. Private bytes are not resident or GPU memory.",
+    "samples": 20,
+    "windowMs": 5053,
+    "maxCpuPercent": 7.86,
+    "maxWorkingSetMiB": 537.56,
+    "maxPrivateBytesMiB": 744.92
+  }
+}

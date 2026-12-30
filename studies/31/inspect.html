@@ -1,0 +1,90 @@
+<!doctype html><meta charset="utf-8">
+<base href="./">
+<script type="importmap">{"imports":{"three":"../../companion/node_modules/three/build/three.module.js","three/addons/":"../../companion/node_modules/three/examples/jsm/"}}</script>
+<body>
+<script type="module">
+import {Stage} from '../../companion/src/stage.js'
+import {Behavior, createMemory} from '../../src/behavior.mjs'
+import {Expression} from '../../companion/src/expression.js'
+const root = new URL('../../',location.href), old=new URL('.work/review31/base/',root)
+let current,classic,now=0,baseline
+const clock=()=>now
+function init(Constructor){
+  const canvas=document.createElement('canvas')
+  canvas.style.cssText='width:512px;height:496px'
+  document.body.append(canvas)
+  const stage=new Constructor(canvas)
+  cancelAnimationFrame(stage.frame);stage.observer.disconnect()
+  return stage
+}
+window.run=async(directory,id,opts={})=>{
+  const {full=false,seed=37,mode='both'}=opts
+  const before=['classic','acting'].includes(mode)
+  const manifest='characters/'+id+'/character.manifest.json'
+  const upgraded=await(await fetch(new URL(manifest,new URL(directory,root)))).json()
+  if(!upgraded.stage.expression)throw Error('No expression channels: '+id)
+  if(before&&!classic)classic=init((await import(new URL('companion/src/stage.js',old))).Stage)
+  if(!before&&!current)current=init(Stage)
+  const s=before?classic:current
+  document.querySelector('base').href=before?old:new URL(directory,root)
+  const pack=before?await(await fetch(new URL(manifest,old))).json():upgraded
+  if(mode==='acting')pack.stage.expression=upgraded.stage.expression
+  s.mini=true
+  await s.load(pack)
+  s.skip?.()
+  if(mode==='classic')baseline={id,camera:s.camera.clone()}
+  if(opts.compare&&baseline?.id===id)s.camera.copy(baseline.camera)
+  s.mixer.stopAllAction();s.action=null;s.cue=null;s.retired.clear()
+  s.expression?.close()
+  now=0
+  const memory=createMemory(null)
+  if(opts.familiar)for(let i=0;i<180;i++)memory.record(id,0,'touch')
+  s.behavior=new Behavior(pack,{clock,seed,memory})
+  if(mode==='acting'||mode==='both')s.expression=new Expression(s,{clock,seed})
+  else if(mode==='classic')s.expression=null
+  // The finish pass retains the original v3 gaze fallback. The acting pass
+  // runs the 3.0 stage and GLB with only the new expression layer substituted.
+  s.set('idle','start')
+  const render=s.r.render.bind(s.r)
+  const shots=[], fps=30
+  const frames=new Map([
+    [184,'rest'],[189,'ear'],[193,'eyes'],[207,'look'],[230,'touch-start'],
+    [234,'touch-left'],[239,'touch-arc'],[246,'touch'],[252,'touch-mid'],[265,'touch-right'],
+    [272,'touch-open'],[276,'touch-release'],[284,'relax'],[297,'meet'],[319,'settled'],
+    [376,'thinking'],[488,'ponder'],[525,'completed'],[552,'relief'],[562,'return']
+  ])
+  for(let i=0;i<=562;i++){
+    now=i*1000/fps
+    if(i===185)(mode==='acting'?s.expression:s).track(.88,-.68)
+    if(i===223)(mode==='acting'?s.expression:s).track()
+    if(i===228)s.interact('head')
+    if(i===333)s.set('thinking','busy')
+    if(i===505)s.set('idle','done')
+    let shot=frames.get(i)
+    if(full&&i>=180&&i<=325)shot=shot||'sample'
+    if(mode==='acting'){
+      const head=s.head
+      s.head=null
+      s.r.render=(...args)=>{
+        s.head=head
+        s.expression.begin(1/fps)
+        try{if(shot)render(...args)}finally{s.expression.end();s.head=null}
+      }
+      s.draw(1/fps);s.head=head
+    }else{
+      s.r.render=shot?render:()=>{}
+      s.draw(1/fps)
+    }
+    if(shot){
+      shots.push({name:shot,index:i,time:now,clip:s.cue.key,quiet:s.cue.quiet,
+        mood:s.expression?.sample?.mood,source:s.canvas.toDataURL()})
+    }
+  }
+  s.r.render=render
+  if(before)s.expression?.close()
+  const {left,right,top,bottom,position}=s.camera
+  return {shots,record:{id,mode,sha256:pack.runtime.sha256,viewport:[512,496],pixelRatio:s.r.getPixelRatio(),
+    camera:{left,right,top,bottom,position:position.toArray()},seed,touchMs:pack.motions.touch_head.seconds*1000,familiar:!!opts.familiar,
+    events:[[185,'pointer(.88,-.68)'],[223,'leave'],[228,'head'],[333,'thinking'],[505,'idle']],fps}}
+}
+</script>

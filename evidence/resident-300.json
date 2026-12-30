@@ -1,0 +1,31 @@
+{
+    "source":  "Win32_PerfFormattedData_PerfProc_Process",
+    "utc":  "2026-12-27T10:26:26.8714123Z",
+    "electronAgeSeconds":  303.29,
+    "processesBytes":  [
+                           {
+                               "WorkingSet":  24358912,
+                               "WorkingSetPrivate":  11231232,
+                               "PrivateBytes":  73179136
+                           },
+                           {
+                               "WorkingSet":  46473216,
+                               "WorkingSetPrivate":  26521600,
+                               "PrivateBytes":  149536768
+                           },
+                           {
+                               "WorkingSet":  3325952,
+                               "WorkingSetPrivate":  1585152,
+                               "PrivateBytes":  11370496
+                           },
+                           {
+                               "WorkingSet":  58978304,
+                               "WorkingSetPrivate":  30998528,
+                               "PrivateBytes":  59580416
+                           }
+                       ],
+    "WorkingSetMiB":  126.97,
+    "WorkingSetPrivateMiB":  67.08,
+    "PrivateBytesMiB":  280.06,
+    "character":  "pip"
+}

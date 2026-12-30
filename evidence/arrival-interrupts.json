@@ -1,0 +1,73 @@
+{
+  "source": "Local simulated states through the app controls, capturePage pixel confirmation; milliseconds",
+  "observations": [
+    {
+      "second": 0,
+      "state": "requesting_approval",
+      "stateMs": 10,
+      "captureMs": 122,
+      "isCard": true,
+      "clip": "approval_enter"
+    },
+    {
+      "second": 0.845,
+      "state": "waiting_for_input",
+      "stateMs": 8,
+      "captureMs": 107,
+      "isCard": true,
+      "clip": "waiting"
+    },
+    {
+      "second": 1.658,
+      "state": "requesting_approval",
+      "stateMs": 24,
+      "captureMs": 117,
+      "isCard": true,
+      "clip": "approval_enter"
+    },
+    {
+      "second": 2.638,
+      "state": "offline",
+      "stateMs": 1,
+      "captureMs": 15,
+      "isCard": false,
+      "clip": "offline"
+    },
+    {
+      "second": 3.369,
+      "state": "requesting_approval",
+      "stateMs": 15,
+      "captureMs": 85,
+      "isCard": true,
+      "clip": "approval_enter"
+    },
+    {
+      "second": 4.242,
+      "state": "failed",
+      "stateMs": 2,
+      "captureMs": 6,
+      "isCard": false,
+      "clip": "failed_2"
+    },
+    {
+      "second": 4.801,
+      "state": "requesting_approval",
+      "stateMs": 6,
+      "captureMs": 103,
+      "isCard": true,
+      "clip": "approval_enter"
+    }
+  ],
+  "p95StateMs": 24,
+  "p95CardMs": 122,
+  "exercised": [
+    "replay",
+    "skip",
+    "palette",
+    "fast switch",
+    "reduced motion",
+    "existing question",
+    "working to thinking",
+    "post cancellation idle"
+  ]
+}

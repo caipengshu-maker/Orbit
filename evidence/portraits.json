@@ -1,0 +1,203 @@
+{
+  "dpi": 1,
+  "results": [
+    {
+      "file": "pip-day.png",
+      "size": {
+        "width": 256,
+        "height": 248
+      },
+      "solid": 16107,
+      "clear": 41935
+    },
+    {
+      "file": "pip-night.png",
+      "size": {
+        "width": 256,
+        "height": 248
+      },
+      "solid": 12096,
+      "clear": 42736
+    },
+    {
+      "file": "forge-day.png",
+      "size": {
+        "width": 256,
+        "height": 248
+      },
+      "solid": 25681,
+      "clear": 30866
+    },
+    {
+      "file": "forge-night.png",
+      "size": {
+        "width": 256,
+        "height": 248
+      },
+      "solid": 22305,
+      "clear": 30965
+    },
+    {
+      "file": "luma-day.png",
+      "size": {
+        "width": 256,
+        "height": 248
+      },
+      "solid": 14145,
+      "clear": 43579
+    },
+    {
+      "file": "luma-night.png",
+      "size": {
+        "width": 256,
+        "height": 248
+      },
+      "solid": 10793,
+      "clear": 43634
+    },
+    {
+      "file": "beat-day.png",
+      "size": {
+        "width": 256,
+        "height": 248
+      },
+      "solid": 16064,
+      "clear": 43138
+    },
+    {
+      "file": "beat-night.png",
+      "size": {
+        "width": 256,
+        "height": 248
+      },
+      "solid": 12801,
+      "clear": 43070
+    },
+    {
+      "file": "ink-day.png",
+      "size": {
+        "width": 256,
+        "height": 248
+      },
+      "solid": 17967,
+      "clear": 36328
+    },
+    {
+      "file": "ink-night.png",
+      "size": {
+        "width": 256,
+        "height": 248
+      },
+      "solid": 14638,
+      "clear": 36479
+    },
+    {
+      "file": "fold-day.png",
+      "size": {
+        "width": 256,
+        "height": 248
+      },
+      "solid": 11016,
+      "clear": 47361
+    },
+    {
+      "file": "fold-night.png",
+      "size": {
+        "width": 256,
+        "height": 248
+      },
+      "solid": 7841,
+      "clear": 47258
+    },
+    {
+      "file": "mochi-day.png",
+      "size": {
+        "width": 256,
+        "height": 248
+      },
+      "solid": 24143,
+      "clear": 29788
+    },
+    {
+      "file": "mochi-night.png",
+      "size": {
+        "width": 256,
+        "height": 248
+      },
+      "solid": 21017,
+      "clear": 29665
+    },
+    {
+      "file": "nova-day.png",
+      "size": {
+        "width": 256,
+        "height": 248
+      },
+      "solid": 13790,
+      "clear": 45792
+    },
+    {
+      "file": "nova-night.png",
+      "size": {
+        "width": 256,
+        "height": 248
+      },
+      "solid": 10586,
+      "clear": 45784
+    },
+    {
+      "file": "mio-day.png",
+      "size": {
+        "width": 256,
+        "height": 248
+      },
+      "solid": 14332,
+      "clear": 41758
+    },
+    {
+      "file": "mio-night.png",
+      "size": {
+        "width": 256,
+        "height": 248
+      },
+      "solid": 11452,
+      "clear": 41322
+    },
+    {
+      "file": "zip-day.png",
+      "size": {
+        "width": 256,
+        "height": 248
+      },
+      "solid": 17423,
+      "clear": 39768
+    },
+    {
+      "file": "zip-night.png",
+      "size": {
+        "width": 256,
+        "height": 248
+      },
+      "solid": 14242,
+      "clear": 39755
+    },
+    {
+      "file": "helio-day.png",
+      "size": {
+        "width": 256,
+        "height": 248
+      },
+      "solid": 15221,
+      "clear": 41878
+    },
+    {
+      "file": "helio-night.png",
+      "size": {
+        "width": 256,
+        "height": 248
+      },
+      "solid": 11981,
+      "clear": 41891
+    }
+  ]
+}

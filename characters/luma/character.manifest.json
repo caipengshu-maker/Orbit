@@ -1,0 +1,683 @@
+{
+  "schema_version": "pet.character.v3",
+  "asset_version": "3.1.0",
+  "id": "luma",
+  "display_name": "浮光",
+  "role": "星环领航员",
+  "description": "沿一枚星环，安静地为你引路。",
+  "materials": {
+    "slots": [
+      "primary",
+      "secondary",
+      "accent",
+      "eye"
+    ],
+    "presets": [
+      {
+        "name": "晚霞紫",
+        "colors": [
+          "#b299fe",
+          "#fff7ef",
+          "#623bb3",
+          "#6efcff"
+        ]
+      },
+      {
+        "name": "水镜",
+        "colors": [
+          "#73cfda",
+          "#eafbf9",
+          "#305582",
+          "#b4fbff"
+        ]
+      },
+      {
+        "name": "胭脂",
+        "colors": [
+          "#e187a1",
+          "#fff5dd",
+          "#a33362",
+          "#ffe8a1"
+        ]
+      },
+      {
+        "name": "黑珍珠",
+        "colors": [
+          "#342a59",
+          "#c9bbf6",
+          "#db924b",
+          "#ffbf81"
+        ]
+      },
+      {
+        "name": "初雪",
+        "colors": [
+          "#eef1ea",
+          "#d6e2ed",
+          "#7292bb",
+          "#8adfff"
+        ]
+      }
+    ]
+  },
+  "personality": {
+    "activity": 0.31,
+    "curiosity": 0.67,
+    "affinity": 0.72,
+    "calm": 0.96
+  },
+  "stage": {
+    "framing": [
+      0.22,
+      0.14,
+      1.26,
+      1.41,
+      0.072
+    ],
+    "reaction": [
+      0.22,
+      0.16,
+      0.15,
+      0.19
+    ],
+    "zones": [
+      0.49,
+      0.23
+    ],
+    "shadow": [
+      0.85,
+      0.88,
+      0.54
+    ],
+    "secondary": [
+      "FoilL",
+      "FoilR",
+      "Drop"
+    ],
+    "eyes": [
+      "EyelightL",
+      "EyelightR"
+    ],
+    "expression": {
+      "style": "foil",
+      "travel": [
+        0.052,
+        0.043,
+        0.15
+      ],
+      "gain": [
+        0.12,
+        1.19,
+        1.2
+      ],
+      "nodes": {
+        "brows": [],
+        "smiles": [],
+        "cheeks": [],
+        "detail": [
+          "Remex",
+          "Remex.001"
+        ]
+      },
+      "authoredEyes": [
+        "idle",
+        "thinking",
+        "tool_running",
+        "waiting",
+        "approval_enter",
+        "approval_hold",
+        "approved",
+        "failed",
+        "offline",
+        "sleep",
+        "working_1",
+        "working_2",
+        "working_3",
+        "thinking_1",
+        "thinking_2",
+        "thinking_3",
+        "tool_running_1",
+        "tool_running_2",
+        "tool_running_3",
+        "life_1",
+        "life_2",
+        "life_3",
+        "life_4",
+        "life_5",
+        "life_7",
+        "touch_head",
+        "touch_body",
+        "touch_side",
+        "touch_repeat",
+        "drag",
+        "land",
+        "success_1",
+        "success_2",
+        "failed_1",
+        "failed_2",
+        "wake",
+        "focus",
+        "settle",
+        "secret_1",
+        "secret_2",
+        "secret_3"
+      ]
+    },
+    "finish": {
+      "contacts": [],
+      "hover": true
+    }
+  },
+  "motions": {
+    "idle": {
+      "label": "摇曳星轨",
+      "seconds": 5.8,
+      "loop": true,
+      "group": "core",
+      "frame": 1,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "working": {
+      "label": "侧倾巡航",
+      "seconds": 2.8,
+      "loop": true,
+      "group": "core",
+      "frame": 176,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "thinking": {
+      "label": "逆转寻星",
+      "seconds": 3.6,
+      "loop": true,
+      "group": "core",
+      "frame": 261,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "tool_running": {
+      "label": "振翼推环",
+      "seconds": 2,
+      "loop": true,
+      "group": "core",
+      "frame": 370,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "waiting": {
+      "label": "低头倾听",
+      "seconds": 3.2,
+      "loop": true,
+      "group": "core",
+      "frame": 431,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "approval_enter": {
+      "label": "升起航标",
+      "seconds": 0.7,
+      "loop": false,
+      "group": "core",
+      "frame": 528,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "approval_hold": {
+      "label": "定向悬停",
+      "seconds": 2.4,
+      "loop": true,
+      "group": "core",
+      "frame": 550,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "approved": {
+      "label": "俯首回应",
+      "seconds": 1.2,
+      "loop": false,
+      "group": "core",
+      "frame": 623,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "success": {
+      "label": "旋升一周",
+      "seconds": 1.8,
+      "loop": false,
+      "group": "core",
+      "frame": 660,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "failed": {
+      "label": "低垂收环",
+      "seconds": 1.9,
+      "loop": false,
+      "group": "core",
+      "frame": 715,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "offline": {
+      "label": "搜寻微光",
+      "seconds": 4.8,
+      "loop": true,
+      "group": "core",
+      "frame": 773,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "sleep": {
+      "label": "静夜低悬",
+      "seconds": 6,
+      "loop": true,
+      "group": "core",
+      "frame": 918,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "working_1": {
+      "label": "逐翼校平",
+      "seconds": 3.6,
+      "loop": false,
+      "group": "work",
+      "frame": 1099,
+      "weight": 1,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "working_2": {
+      "label": "星盘读数",
+      "seconds": 4.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1208,
+      "weight": 0.82,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "working_3": {
+      "label": "低空定点",
+      "seconds": 3.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1335,
+      "weight": 0.68,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "thinking_1": {
+      "label": "对准北极星",
+      "seconds": 3.6,
+      "loop": false,
+      "group": "work",
+      "frame": 1432,
+      "weight": 1,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "thinking_2": {
+      "label": "展开经纬仪",
+      "seconds": 4.6,
+      "loop": false,
+      "group": "work",
+      "frame": 1541,
+      "weight": 0.82,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "thinking_3": {
+      "label": "追看坠饰",
+      "seconds": 3.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1680,
+      "weight": 0.68,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "tool_running_1": {
+      "label": "四翼接力",
+      "seconds": 3.6,
+      "loop": false,
+      "group": "work",
+      "frame": 1777,
+      "weight": 1,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "tool_running_2": {
+      "label": "双环锁定",
+      "seconds": 4.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1886,
+      "weight": 0.82,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "tool_running_3": {
+      "label": "分发星标",
+      "seconds": 3.2,
+      "loop": false,
+      "group": "work",
+      "frame": 2013,
+      "weight": 0.68,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "life_1": {
+      "label": "依次舒展",
+      "seconds": 5.4,
+      "loop": false,
+      "group": "life",
+      "frame": 2110,
+      "weight": 1,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_2": {
+      "label": "拿翼遮阳",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2273,
+      "weight": 0.82,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_3": {
+      "label": "轻拍吊坠",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2394,
+      "weight": 0.68,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_4": {
+      "label": "仰头观星",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2515,
+      "weight": 1,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_5": {
+      "label": "打个哈欠",
+      "seconds": 5.3,
+      "loop": false,
+      "group": "life",
+      "frame": 2636,
+      "weight": 0.82,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_6": {
+      "label": "划过水面",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2796,
+      "weight": 0.68,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_7": {
+      "label": "拢翼御寒",
+      "seconds": 4.6,
+      "loop": false,
+      "group": "life",
+      "frame": 2917,
+      "weight": 1,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_8": {
+      "label": "尾穗画圈",
+      "seconds": 4.3,
+      "loop": false,
+      "group": "life",
+      "frame": 3056,
+      "weight": 0.82,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "touch_head": {
+      "label": "星冠轻颤",
+      "seconds": 1.6,
+      "loop": false,
+      "group": "touch",
+      "frame": 3186,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "touch_body": {
+      "label": "水波扩散",
+      "seconds": 1.8,
+      "loop": false,
+      "group": "touch",
+      "frame": 3235,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "touch_side": {
+      "label": "单翼接住",
+      "seconds": 1.6,
+      "loop": false,
+      "group": "touch",
+      "frame": 3290,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "touch_repeat": {
+      "label": "害羞藏脸",
+      "seconds": 1.6,
+      "loop": false,
+      "group": "touch",
+      "frame": 3339,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "drag": {
+      "label": "随手飘起",
+      "seconds": 2.4,
+      "loop": false,
+      "group": "touch",
+      "frame": 3388,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "land": {
+      "label": "缓冲涟漪",
+      "seconds": 1.9,
+      "loop": false,
+      "group": "touch",
+      "frame": 3461,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "success_1": {
+      "label": "向你赠星",
+      "seconds": 2.3,
+      "loop": false,
+      "group": "result",
+      "frame": 3519,
+      "weight": 0.68,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "success_2": {
+      "label": "星芒礼赞",
+      "seconds": 2.3,
+      "loop": false,
+      "group": "result",
+      "frame": 3589,
+      "weight": 1,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "failed_1": {
+      "label": "对焦失准",
+      "seconds": 2.3,
+      "loop": false,
+      "group": "result",
+      "frame": 3659,
+      "weight": 0.82,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "failed_2": {
+      "label": "亮星坠落",
+      "seconds": 2.3,
+      "loop": false,
+      "group": "result",
+      "frame": 3729,
+      "weight": 0.68,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "wake": {
+      "label": "晨光开翼",
+      "seconds": 1.3,
+      "loop": false,
+      "group": "transition",
+      "frame": 3799,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.42
+    },
+    "focus": {
+      "label": "低翼聚焦",
+      "seconds": 1.3,
+      "loop": false,
+      "group": "transition",
+      "frame": 3839,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.42
+    },
+    "settle": {
+      "label": "回收航标",
+      "seconds": 1.3,
+      "loop": false,
+      "group": "transition",
+      "frame": 3879,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.42
+    },
+    "secret_1": {
+      "label": "绕月三星",
+      "seconds": 5.8,
+      "loop": false,
+      "group": "secret",
+      "frame": 3919,
+      "weight": 1,
+      "cooldown": 1200,
+      "interrupt": 0.72
+    },
+    "secret_2": {
+      "label": "镜花水月",
+      "seconds": 5.2,
+      "loop": false,
+      "group": "secret",
+      "frame": 4094,
+      "weight": 0.82,
+      "cooldown": 1200,
+      "interrupt": 0.72
+    },
+    "secret_3": {
+      "label": "星座魔术",
+      "seconds": 6.2,
+      "loop": false,
+      "group": "secret",
+      "frame": 4251,
+      "weight": 0.68,
+      "cooldown": 1200,
+      "interrupt": 0.72
+    }
+  },
+  "runtime": {
+    "model": "luma.glb",
+    "preview": "preview.png",
+    "sha256": "b366cd67c1e73922d32d540f7e8b89e53a139d8b00e319771c13bc2ea5c425ec",
+    "preview_sha256": "2b7d9120a4724fbd0d7bbfcc9580cfdceaec6b59d2bc63ca47644169bb135e57"
+  },
+  "anchors": {
+    "gaze": "anchor_gaze",
+    "fx_head": "anchor_fx_head",
+    "fx_body": "anchor_fx_body",
+    "shadow": "anchor_shadow",
+    "status": "anchor_status"
+  },
+  "clips": {
+    "motion.idle": "LUMA_IDLE",
+    "motion.working": "LUMA_WORKING",
+    "motion.thinking": "LUMA_THINKING",
+    "motion.tool_running": "LUMA_TOOL_RUNNING",
+    "motion.waiting": "LUMA_WAITING",
+    "motion.approval_enter": "LUMA_APPROVAL_ENTER",
+    "motion.approval_hold": "LUMA_APPROVAL_HOLD",
+    "motion.approved": "LUMA_APPROVED",
+    "motion.success": "LUMA_SUCCESS",
+    "motion.failed": "LUMA_FAILED",
+    "motion.offline": "LUMA_OFFLINE",
+    "motion.sleep": "LUMA_SLEEP",
+    "motion.working_1": "LUMA_WORKING_1",
+    "motion.working_2": "LUMA_WORKING_2",
+    "motion.working_3": "LUMA_WORKING_3",
+    "motion.thinking_1": "LUMA_THINKING_1",
+    "motion.thinking_2": "LUMA_THINKING_2",
+    "motion.thinking_3": "LUMA_THINKING_3",
+    "motion.tool_running_1": "LUMA_TOOL_RUNNING_1",
+    "motion.tool_running_2": "LUMA_TOOL_RUNNING_2",
+    "motion.tool_running_3": "LUMA_TOOL_RUNNING_3",
+    "motion.life_1": "LUMA_LIFE_1",
+    "motion.life_2": "LUMA_LIFE_2",
+    "motion.life_3": "LUMA_LIFE_3",
+    "motion.life_4": "LUMA_LIFE_4",
+    "motion.life_5": "LUMA_LIFE_5",
+    "motion.life_6": "LUMA_LIFE_6",
+    "motion.life_7": "LUMA_LIFE_7",
+    "motion.life_8": "LUMA_LIFE_8",
+    "motion.touch_head": "LUMA_TOUCH_HEAD",
+    "motion.touch_body": "LUMA_TOUCH_BODY",
+    "motion.touch_side": "LUMA_TOUCH_SIDE",
+    "motion.touch_repeat": "LUMA_TOUCH_REPEAT",
+    "motion.drag": "LUMA_DRAG",
+    "motion.land": "LUMA_LAND",
+    "motion.success_1": "LUMA_SUCCESS_1",
+    "motion.success_2": "LUMA_SUCCESS_2",
+    "motion.failed_1": "LUMA_FAILED_1",
+    "motion.failed_2": "LUMA_FAILED_2",
+    "motion.wake": "LUMA_WAKE",
+    "motion.focus": "LUMA_FOCUS",
+    "motion.settle": "LUMA_SETTLE",
+    "motion.secret_1": "LUMA_SECRET_1",
+    "motion.secret_2": "LUMA_SECRET_2",
+    "motion.secret_3": "LUMA_SECRET_3"
+  }
+}

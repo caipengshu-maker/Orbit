@@ -1,0 +1,701 @@
+{
+  "schema_version": "pet.character.v3",
+  "asset_version": "3.1.0",
+  "id": "zip",
+  "display_name": "疾驰",
+  "role": "独轮试车手",
+  "description": "刹车总慢半拍，但总有办法站稳。",
+  "materials": {
+    "slots": [
+      "primary",
+      "secondary",
+      "accent",
+      "eye"
+    ],
+    "presets": [
+      {
+        "name": "竞速红",
+        "colors": [
+          "#ed322d",
+          "#fff4dc",
+          "#ffc037",
+          "#6defff"
+        ]
+      },
+      {
+        "name": "赛道黄",
+        "colors": [
+          "#fabe13",
+          "#202c46",
+          "#e96627",
+          "#ffdd64"
+        ]
+      },
+      {
+        "name": "薄荷",
+        "colors": [
+          "#50d9b0",
+          "#f4fff5",
+          "#163d5e",
+          "#74ffce"
+        ]
+      },
+      {
+        "name": "蓝焰",
+        "colors": [
+          "#245cb9",
+          "#f0e6d4",
+          "#f86821",
+          "#c6f5ff"
+        ]
+      },
+      {
+        "name": "碳纤",
+        "colors": [
+          "#383644",
+          "#cabfc7",
+          "#ff322e",
+          "#ff8a70"
+        ]
+      }
+    ]
+  },
+  "personality": {
+    "activity": 0.95,
+    "curiosity": 0.84,
+    "affinity": 0.66,
+    "calm": 0.23
+  },
+  "stage": {
+    "framing": [
+      0.4,
+      0.18,
+      1.45,
+      1.25,
+      0.054
+    ],
+    "reaction": [
+      0.26,
+      0.13,
+      0.2,
+      0.18
+    ],
+    "zones": [
+      0.41,
+      0.27
+    ],
+    "shadow": [
+      1.19,
+      1.1,
+      0.94
+    ],
+    "secondary": [
+      "Zip_Lever_R",
+      "Zip_Lever_L"
+    ],
+    "eyes": [
+      "Zip_Lamp_R",
+      "Zip_Lamp_L"
+    ],
+    "expression": {
+      "style": "brake",
+      "travel": [
+        0.052,
+        0.029,
+        0.09
+      ],
+      "gain": [
+        0.12,
+        1.16,
+        1.21
+      ],
+      "nodes": {
+        "brows": [
+          "Zip_Brow_R",
+          "Zip_Brow_L"
+        ],
+        "smiles": [],
+        "cheeks": [],
+        "detail": [
+          "Zip_Aerial_R",
+          "Zip_Aerial_L"
+        ]
+      },
+      "authoredEyes": [
+        "idle",
+        "working",
+        "thinking",
+        "tool_running",
+        "waiting",
+        "approval_enter",
+        "approval_hold",
+        "approved",
+        "success",
+        "failed",
+        "offline",
+        "sleep",
+        "working_1",
+        "working_2",
+        "thinking_1",
+        "thinking_2",
+        "thinking_3",
+        "tool_running_1",
+        "tool_running_2",
+        "tool_running_3",
+        "life_1",
+        "life_2",
+        "life_3",
+        "life_4",
+        "life_5",
+        "life_6",
+        "life_7",
+        "life_8",
+        "touch_head",
+        "touch_body",
+        "touch_side",
+        "touch_repeat",
+        "drag",
+        "land",
+        "success_1",
+        "success_2",
+        "failed_1",
+        "failed_2",
+        "wake",
+        "focus",
+        "settle",
+        "secret_1",
+        "secret_2",
+        "secret_3"
+      ]
+    },
+    "finish": {
+      "contacts": [
+        {
+          "node": "Zip_Axle",
+          "offset": [
+            0,
+            -0.565,
+            0
+          ],
+          "size": [
+            1.08,
+            0.94
+          ]
+        }
+      ],
+      "hover": false
+    }
+  },
+  "motions": {
+    "idle": {
+      "label": "停线微调",
+      "seconds": 5.8,
+      "loop": true,
+      "group": "core",
+      "frame": 1,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "working": {
+      "label": "巡检赛道",
+      "seconds": 2.8,
+      "loop": true,
+      "group": "core",
+      "frame": 176,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "thinking": {
+      "label": "侧头估弯",
+      "seconds": 3.6,
+      "loop": true,
+      "group": "core",
+      "frame": 261,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "tool_running": {
+      "label": "左右限位",
+      "seconds": 2,
+      "loop": true,
+      "group": "core",
+      "frame": 370,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "waiting": {
+      "label": "举臂发问",
+      "seconds": 3.2,
+      "loop": true,
+      "group": "core",
+      "frame": 431,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "approval_enter": {
+      "label": "刹停敬候",
+      "seconds": 0.7,
+      "loop": false,
+      "group": "core",
+      "frame": 528,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "approval_hold": {
+      "label": "亮灯驻车",
+      "seconds": 2.4,
+      "loop": true,
+      "group": "core",
+      "frame": 550,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "approved": {
+      "label": "放行手势",
+      "seconds": 1.2,
+      "loop": false,
+      "group": "core",
+      "frame": 623,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "success": {
+      "label": "冲过方格旗",
+      "seconds": 1.8,
+      "loop": false,
+      "group": "core",
+      "frame": 660,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "failed": {
+      "label": "急刹过冲",
+      "seconds": 1.9,
+      "loop": false,
+      "group": "core",
+      "frame": 715,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "offline": {
+      "label": "亮起双闪",
+      "seconds": 4.8,
+      "loop": true,
+      "group": "core",
+      "frame": 773,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "sleep": {
+      "label": "收架熄灯",
+      "seconds": 6,
+      "loop": true,
+      "group": "core",
+      "frame": 918,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "working_1": {
+      "label": "八字绕桩",
+      "seconds": 4.1,
+      "loop": false,
+      "group": "work",
+      "frame": 1099,
+      "weight": 1,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "working_2": {
+      "label": "倒车对线",
+      "seconds": 3.1,
+      "loop": false,
+      "group": "work",
+      "frame": 1223,
+      "weight": 0.82,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "working_3": {
+      "label": "出弯加速",
+      "seconds": 3.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1317,
+      "weight": 0.68,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "thinking_1": {
+      "label": "试探抓地",
+      "seconds": 3.6,
+      "loop": false,
+      "group": "work",
+      "frame": 1414,
+      "weight": 1,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "thinking_2": {
+      "label": "瞄准远端",
+      "seconds": 4.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1523,
+      "weight": 0.82,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "thinking_3": {
+      "label": "核对左右镜",
+      "seconds": 3.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1650,
+      "weight": 0.68,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "tool_running_1": {
+      "label": "棘轮进给",
+      "seconds": 3.6,
+      "loop": false,
+      "group": "work",
+      "frame": 1747,
+      "weight": 1,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "tool_running_2": {
+      "label": "制动自检",
+      "seconds": 4.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1856,
+      "weight": 0.82,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "tool_running_3": {
+      "label": "双臂扭紧",
+      "seconds": 3.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1983,
+      "weight": 0.68,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "life_1": {
+      "label": "清空避震行程",
+      "seconds": 3.2,
+      "loop": false,
+      "group": "life",
+      "frame": 2080,
+      "weight": 1,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_2": {
+      "label": "整一整头盔",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2177,
+      "weight": 0.82,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_3": {
+      "label": "靠边泊车",
+      "seconds": 4.6,
+      "loop": false,
+      "group": "life",
+      "frame": 2298,
+      "weight": 0.68,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_4": {
+      "label": "点亮仪表",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2437,
+      "weight": 1,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_5": {
+      "label": "伸展配重杆",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2558,
+      "weight": 0.82,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_6": {
+      "label": "偷偷练压弯",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2679,
+      "weight": 0.68,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_7": {
+      "label": "车轮除尘",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2800,
+      "weight": 1,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_8": {
+      "label": "打盹一滑",
+      "seconds": 5.1,
+      "loop": false,
+      "group": "life",
+      "frame": 2921,
+      "weight": 0.82,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "touch_head": {
+      "label": "顶回帽檐",
+      "seconds": 1.6,
+      "loop": false,
+      "group": "touch",
+      "frame": 3075,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "touch_body": {
+      "label": "压缩弹簧",
+      "seconds": 1.1,
+      "loop": false,
+      "group": "touch",
+      "frame": 3124,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "touch_side": {
+      "label": "让你搭把手",
+      "seconds": 1.6,
+      "loop": false,
+      "group": "touch",
+      "frame": 3158,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "touch_repeat": {
+      "label": "晕乎找正",
+      "seconds": 1.9,
+      "loop": false,
+      "group": "touch",
+      "frame": 3207,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "drag": {
+      "label": "悬空蹬轮",
+      "seconds": 2.4,
+      "loop": false,
+      "group": "touch",
+      "frame": 3265,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "land": {
+      "label": "落地吃震",
+      "seconds": 1.6,
+      "loop": false,
+      "group": "touch",
+      "frame": 3338,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "success_1": {
+      "label": "小跳举杯",
+      "seconds": 2.3,
+      "loop": false,
+      "group": "result",
+      "frame": 3387,
+      "weight": 0.68,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "success_2": {
+      "label": "赛道致礼",
+      "seconds": 2.3,
+      "loop": false,
+      "group": "result",
+      "frame": 3457,
+      "weight": 1,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "failed_1": {
+      "label": "反向配重救车",
+      "seconds": 2.3,
+      "loop": false,
+      "group": "result",
+      "frame": 3527,
+      "weight": 0.82,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "failed_2": {
+      "label": "起跑熄火",
+      "seconds": 2.3,
+      "loop": false,
+      "group": "result",
+      "frame": 3597,
+      "weight": 0.68,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "wake": {
+      "label": "滚轮点火",
+      "seconds": 1.3,
+      "loop": false,
+      "group": "transition",
+      "frame": 3667,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.42
+    },
+    "focus": {
+      "label": "进入起跑位",
+      "seconds": 1.3,
+      "loop": false,
+      "group": "transition",
+      "frame": 3707,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.42
+    },
+    "settle": {
+      "label": "滑回检修位",
+      "seconds": 1.3,
+      "loop": false,
+      "group": "transition",
+      "frame": 3747,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.42
+    },
+    "secret_1": {
+      "label": "压弯漂移",
+      "seconds": 4.9,
+      "loop": false,
+      "group": "secret",
+      "frame": 3787,
+      "weight": 1,
+      "cooldown": 1200,
+      "interrupt": 0.72
+    },
+    "secret_2": {
+      "label": "空中换向",
+      "seconds": 3.9,
+      "loop": false,
+      "group": "secret",
+      "frame": 3935,
+      "weight": 0.82,
+      "cooldown": 1200,
+      "interrupt": 0.72
+    },
+    "secret_3": {
+      "label": "单轮走钢索",
+      "seconds": 5.6,
+      "loop": false,
+      "group": "secret",
+      "frame": 4053,
+      "weight": 0.68,
+      "cooldown": 1200,
+      "interrupt": 0.72
+    }
+  },
+  "runtime": {
+    "model": "zip.glb",
+    "preview": "preview.png",
+    "sha256": "ccc1dcb799634ec43a66bd6d9965b40adb2171cd84de951b54d0f61b4d8e07b0",
+    "preview_sha256": "4cbd7e702bc3320ad959f9140ec0ba6532c38abe1913feda9dbe5ac26138d0d3"
+  },
+  "anchors": {
+    "gaze": "anchor_gaze",
+    "fx_head": "anchor_fx_head",
+    "fx_body": "anchor_fx_body",
+    "shadow": "anchor_shadow",
+    "status": "anchor_status"
+  },
+  "clips": {
+    "motion.idle": "ZIP_IDLE",
+    "motion.working": "ZIP_WORKING",
+    "motion.thinking": "ZIP_THINKING",
+    "motion.tool_running": "ZIP_TOOL_RUNNING",
+    "motion.waiting": "ZIP_WAITING",
+    "motion.approval_enter": "ZIP_APPROVAL_ENTER",
+    "motion.approval_hold": "ZIP_APPROVAL_HOLD",
+    "motion.approved": "ZIP_APPROVED",
+    "motion.success": "ZIP_SUCCESS",
+    "motion.failed": "ZIP_FAILED",
+    "motion.offline": "ZIP_OFFLINE",
+    "motion.sleep": "ZIP_SLEEP",
+    "motion.working_1": "ZIP_WORKING_1",
+    "motion.working_2": "ZIP_WORKING_2",
+    "motion.working_3": "ZIP_WORKING_3",
+    "motion.thinking_1": "ZIP_THINKING_1",
+    "motion.thinking_2": "ZIP_THINKING_2",
+    "motion.thinking_3": "ZIP_THINKING_3",
+    "motion.tool_running_1": "ZIP_TOOL_RUNNING_1",
+    "motion.tool_running_2": "ZIP_TOOL_RUNNING_2",
+    "motion.tool_running_3": "ZIP_TOOL_RUNNING_3",
+    "motion.life_1": "ZIP_LIFE_1",
+    "motion.life_2": "ZIP_LIFE_2",
+    "motion.life_3": "ZIP_LIFE_3",
+    "motion.life_4": "ZIP_LIFE_4",
+    "motion.life_5": "ZIP_LIFE_5",
+    "motion.life_6": "ZIP_LIFE_6",
+    "motion.life_7": "ZIP_LIFE_7",
+    "motion.life_8": "ZIP_LIFE_8",
+    "motion.touch_head": "ZIP_TOUCH_HEAD",
+    "motion.touch_body": "ZIP_TOUCH_BODY",
+    "motion.touch_side": "ZIP_TOUCH_SIDE",
+    "motion.touch_repeat": "ZIP_TOUCH_REPEAT",
+    "motion.drag": "ZIP_DRAG",
+    "motion.land": "ZIP_LAND",
+    "motion.success_1": "ZIP_SUCCESS_1",
+    "motion.success_2": "ZIP_SUCCESS_2",
+    "motion.failed_1": "ZIP_FAILED_1",
+    "motion.failed_2": "ZIP_FAILED_2",
+    "motion.wake": "ZIP_WAKE",
+    "motion.focus": "ZIP_FOCUS",
+    "motion.settle": "ZIP_SETTLE",
+    "motion.secret_1": "ZIP_SECRET_1",
+    "motion.secret_2": "ZIP_SECRET_2",
+    "motion.secret_3": "ZIP_SECRET_3"
+  }
+}

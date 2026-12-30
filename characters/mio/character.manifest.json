@@ -1,0 +1,690 @@
+{
+  "schema_version": "pet.character.v3",
+  "asset_version": "3.1.0",
+  "id": "mio",
+  "display_name": "鲸落",
+  "role": "浮游小鲸",
+  "description": "遇到高兴的事，会吐一串发光的泡泡。",
+  "materials": {
+    "slots": [
+      "primary",
+      "secondary",
+      "accent",
+      "eye"
+    ],
+    "presets": [
+      {
+        "name": "浅海蓝",
+        "colors": [
+          "#3895db",
+          "#fff8e8",
+          "#ffad52",
+          "#67f7fc"
+        ]
+      },
+      {
+        "name": "蓝鲸",
+        "colors": [
+          "#205486",
+          "#e6f0ef",
+          "#74ced7",
+          "#91f4ff"
+        ]
+      },
+      {
+        "name": "落日",
+        "colors": [
+          "#f79176",
+          "#fff2df",
+          "#995269",
+          "#ffe991"
+        ]
+      },
+      {
+        "name": "海玻璃",
+        "colors": [
+          "#6ad0bb",
+          "#f2ffed",
+          "#287474",
+          "#91ffed"
+        ]
+      },
+      {
+        "name": "深潜",
+        "colors": [
+          "#242e52",
+          "#b7cfea",
+          "#765fe3",
+          "#b6a3ff"
+        ]
+      }
+    ]
+  },
+  "personality": {
+    "activity": 0.23,
+    "curiosity": 0.58,
+    "affinity": 0.91,
+    "calm": 0.94
+  },
+  "stage": {
+    "framing": [
+      0.64,
+      0.22,
+      1.5,
+      1.86,
+      0.078
+    ],
+    "reaction": [
+      0.12,
+      0.1,
+      0.17,
+      0.13
+    ],
+    "zones": [
+      0.48,
+      0.25
+    ],
+    "shadow": [
+      0.85,
+      0.88,
+      0.54
+    ],
+    "secondary": [
+      "Mio_Paddle_R",
+      "Mio_Paddle_L",
+      "Mio_Fluke_R",
+      "Mio_Fluke_L"
+    ],
+    "eyes": [
+      "Mio_Pupil_R",
+      "Mio_Pupil_L"
+    ],
+    "expression": {
+      "style": "fluke",
+      "travel": [
+        0.049,
+        0.053,
+        0
+      ],
+      "gain": [
+        0.11,
+        1.19,
+        1.14
+      ],
+      "nodes": {
+        "brows": [
+          "Mio_Brow_R",
+          "Mio_Brow_L"
+        ],
+        "smiles": [],
+        "cheeks": [],
+        "detail": [
+          "Mio_Fork"
+        ]
+      },
+      "authoredEyes": [
+        "idle",
+        "working",
+        "thinking",
+        "tool_running",
+        "waiting",
+        "approval_enter",
+        "approval_hold",
+        "approved",
+        "success",
+        "failed",
+        "offline",
+        "sleep",
+        "working_1",
+        "working_2",
+        "working_3",
+        "thinking_1",
+        "thinking_2",
+        "thinking_3",
+        "tool_running_1",
+        "tool_running_2",
+        "tool_running_3",
+        "life_1",
+        "life_2",
+        "life_3",
+        "life_4",
+        "life_5",
+        "life_6",
+        "life_7",
+        "life_8",
+        "touch_head",
+        "touch_body",
+        "touch_side",
+        "touch_repeat",
+        "drag",
+        "land",
+        "success_1",
+        "success_2",
+        "failed_1",
+        "failed_2",
+        "wake",
+        "focus",
+        "settle",
+        "secret_1",
+        "secret_2",
+        "secret_3"
+      ]
+    },
+    "finish": {
+      "contacts": [],
+      "hover": true
+    }
+  },
+  "motions": {
+    "idle": {
+      "label": "乘着长涌",
+      "seconds": 5.8,
+      "loop": true,
+      "group": "core",
+      "frame": 1,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "working": {
+      "label": "领航打水",
+      "seconds": 2.8,
+      "loop": true,
+      "group": "core",
+      "frame": 176,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "thinking": {
+      "label": "侧耳听潮",
+      "seconds": 3.6,
+      "loop": true,
+      "group": "core",
+      "frame": 261,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "tool_running": {
+      "label": "脊波泵送",
+      "seconds": 2,
+      "loop": true,
+      "group": "core",
+      "frame": 370,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "waiting": {
+      "label": "摊鳍询问",
+      "seconds": 3.2,
+      "loop": true,
+      "group": "core",
+      "frame": 431,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "approval_enter": {
+      "label": "收尾出水",
+      "seconds": 0.7,
+      "loop": false,
+      "group": "core",
+      "frame": 528,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "approval_hold": {
+      "label": "浮停相望",
+      "seconds": 2.4,
+      "loop": true,
+      "group": "core",
+      "frame": 550,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "approved": {
+      "label": "合鳍应承",
+      "seconds": 1.2,
+      "loop": false,
+      "group": "core",
+      "frame": 623,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "success": {
+      "label": "跃起吐光泡",
+      "seconds": 1.8,
+      "loop": false,
+      "group": "core",
+      "frame": 660,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "failed": {
+      "label": "呛了口水",
+      "seconds": 1.9,
+      "loop": false,
+      "group": "core",
+      "frame": 715,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "offline": {
+      "label": "低频寻声",
+      "seconds": 4.8,
+      "loop": true,
+      "group": "core",
+      "frame": 773,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "sleep": {
+      "label": "抱鳍入梦",
+      "seconds": 6,
+      "loop": true,
+      "group": "core",
+      "frame": 918,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "working_1": {
+      "label": "巡过暗礁",
+      "seconds": 3.6,
+      "loop": false,
+      "group": "work",
+      "frame": 1099,
+      "weight": 1,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "working_2": {
+      "label": "顺流校深",
+      "seconds": 4.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1208,
+      "weight": 0.82,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "working_3": {
+      "label": "轮桨排浪",
+      "seconds": 3.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1335,
+      "weight": 0.68,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "thinking_1": {
+      "label": "循光找路",
+      "seconds": 3.6,
+      "loop": false,
+      "group": "work",
+      "frame": 1432,
+      "weight": 1,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "thinking_2": {
+      "label": "在水面写问号",
+      "seconds": 4.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1541,
+      "weight": 0.82,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "thinking_3": {
+      "label": "分辨两股潮",
+      "seconds": 3.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1668,
+      "weight": 0.68,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "tool_running_1": {
+      "label": "深潜取样",
+      "seconds": 3.6,
+      "loop": false,
+      "group": "work",
+      "frame": 1765,
+      "weight": 1,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "tool_running_2": {
+      "label": "背阀排压",
+      "seconds": 4.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1874,
+      "weight": 0.82,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "tool_running_3": {
+      "label": "尾叉夹持",
+      "seconds": 3.2,
+      "loop": false,
+      "group": "work",
+      "frame": 2001,
+      "weight": 0.68,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "life_1": {
+      "label": "冲洗观测窗",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2098,
+      "weight": 1,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_2": {
+      "label": "伸一伸尾椎",
+      "seconds": 4.7,
+      "loop": false,
+      "group": "life",
+      "frame": 2219,
+      "weight": 0.82,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_3": {
+      "label": "发个长呵欠",
+      "seconds": 5.3,
+      "loop": false,
+      "group": "life",
+      "frame": 2361,
+      "weight": 0.68,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_4": {
+      "label": "追小气珠",
+      "seconds": 4.6,
+      "loop": false,
+      "group": "life",
+      "frame": 2521,
+      "weight": 1,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_5": {
+      "label": "停靠海床",
+      "seconds": 5.8,
+      "loop": false,
+      "group": "life",
+      "frame": 2660,
+      "weight": 0.82,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_6": {
+      "label": "拐个懒弯",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2835,
+      "weight": 0.68,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_7": {
+      "label": "拍散小浪花",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2956,
+      "weight": 1,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_8": {
+      "label": "试试浮力",
+      "seconds": 4.5,
+      "loop": false,
+      "group": "life",
+      "frame": 3077,
+      "weight": 0.82,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "touch_head": {
+      "label": "顶掌心",
+      "seconds": 1.6,
+      "loop": false,
+      "group": "touch",
+      "frame": 3213,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "touch_body": {
+      "label": "蹭一蹭肚皮",
+      "seconds": 1.6,
+      "loop": false,
+      "group": "touch",
+      "frame": 3262,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "touch_side": {
+      "label": "缩鳍偷看",
+      "seconds": 1.9,
+      "loop": false,
+      "group": "touch",
+      "frame": 3311,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "touch_repeat": {
+      "label": "挠到打嗝",
+      "seconds": 1.6,
+      "loop": false,
+      "group": "touch",
+      "frame": 3369,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "drag": {
+      "label": "挂在水面",
+      "seconds": 2.4,
+      "loop": false,
+      "group": "touch",
+      "frame": 3418,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "land": {
+      "label": "沉底回弹",
+      "seconds": 1.6,
+      "loop": false,
+      "group": "touch",
+      "frame": 3491,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "success_1": {
+      "label": "双鳍献花",
+      "seconds": 2.3,
+      "loop": false,
+      "group": "result",
+      "frame": 3540,
+      "weight": 0.68,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "success_2": {
+      "label": "鲸尾致意",
+      "seconds": 2.3,
+      "loop": false,
+      "group": "result",
+      "frame": 3610,
+      "weight": 1,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "failed_1": {
+      "label": "尾阀故障",
+      "seconds": 2.3,
+      "loop": false,
+      "group": "result",
+      "frame": 3680,
+      "weight": 0.82,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "failed_2": {
+      "label": "逆流打滑",
+      "seconds": 2.3,
+      "loop": false,
+      "group": "result",
+      "frame": 3750,
+      "weight": 0.68,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "wake": {
+      "label": "翻鳍睁眼",
+      "seconds": 1.3,
+      "loop": false,
+      "group": "transition",
+      "frame": 3820,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.42
+    },
+    "focus": {
+      "label": "锁深下潜",
+      "seconds": 1.3,
+      "loop": false,
+      "group": "transition",
+      "frame": 3860,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.42
+    },
+    "settle": {
+      "label": "排水卸载",
+      "seconds": 1.3,
+      "loop": false,
+      "group": "transition",
+      "frame": 3900,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.42
+    },
+    "secret_1": {
+      "label": "空游翻身",
+      "seconds": 5.8,
+      "loop": false,
+      "group": "secret",
+      "frame": 3940,
+      "weight": 1,
+      "cooldown": 1200,
+      "interrupt": 0.72
+    },
+    "secret_2": {
+      "label": "气泡生日环",
+      "seconds": 6.2,
+      "loop": false,
+      "group": "secret",
+      "frame": 4115,
+      "weight": 0.82,
+      "cooldown": 1200,
+      "interrupt": 0.72
+    },
+    "secret_3": {
+      "label": "逐浪跃迁",
+      "seconds": 5.2,
+      "loop": false,
+      "group": "secret",
+      "frame": 4302,
+      "weight": 0.68,
+      "cooldown": 1200,
+      "interrupt": 0.72
+    }
+  },
+  "runtime": {
+    "model": "mio.glb",
+    "preview": "preview.png",
+    "sha256": "4feb8cb2bc0b59f70e75b451e34e04fff2ad031977fd3a3f30015d46966d0b7c",
+    "preview_sha256": "faad5398e36345fa074919f739a3f75bcad797724e380f3ce2a59826d9f6822d"
+  },
+  "anchors": {
+    "gaze": "anchor_gaze",
+    "fx_head": "anchor_fx_head",
+    "fx_body": "anchor_fx_body",
+    "shadow": "anchor_shadow",
+    "status": "anchor_status"
+  },
+  "clips": {
+    "motion.idle": "MIO_IDLE",
+    "motion.working": "MIO_WORKING",
+    "motion.thinking": "MIO_THINKING",
+    "motion.tool_running": "MIO_TOOL_RUNNING",
+    "motion.waiting": "MIO_WAITING",
+    "motion.approval_enter": "MIO_APPROVAL_ENTER",
+    "motion.approval_hold": "MIO_APPROVAL_HOLD",
+    "motion.approved": "MIO_APPROVED",
+    "motion.success": "MIO_SUCCESS",
+    "motion.failed": "MIO_FAILED",
+    "motion.offline": "MIO_OFFLINE",
+    "motion.sleep": "MIO_SLEEP",
+    "motion.working_1": "MIO_WORKING_1",
+    "motion.working_2": "MIO_WORKING_2",
+    "motion.working_3": "MIO_WORKING_3",
+    "motion.thinking_1": "MIO_THINKING_1",
+    "motion.thinking_2": "MIO_THINKING_2",
+    "motion.thinking_3": "MIO_THINKING_3",
+    "motion.tool_running_1": "MIO_TOOL_RUNNING_1",
+    "motion.tool_running_2": "MIO_TOOL_RUNNING_2",
+    "motion.tool_running_3": "MIO_TOOL_RUNNING_3",
+    "motion.life_1": "MIO_LIFE_1",
+    "motion.life_2": "MIO_LIFE_2",
+    "motion.life_3": "MIO_LIFE_3",
+    "motion.life_4": "MIO_LIFE_4",
+    "motion.life_5": "MIO_LIFE_5",
+    "motion.life_6": "MIO_LIFE_6",
+    "motion.life_7": "MIO_LIFE_7",
+    "motion.life_8": "MIO_LIFE_8",
+    "motion.touch_head": "MIO_TOUCH_HEAD",
+    "motion.touch_body": "MIO_TOUCH_BODY",
+    "motion.touch_side": "MIO_TOUCH_SIDE",
+    "motion.touch_repeat": "MIO_TOUCH_REPEAT",
+    "motion.drag": "MIO_DRAG",
+    "motion.land": "MIO_LAND",
+    "motion.success_1": "MIO_SUCCESS_1",
+    "motion.success_2": "MIO_SUCCESS_2",
+    "motion.failed_1": "MIO_FAILED_1",
+    "motion.failed_2": "MIO_FAILED_2",
+    "motion.wake": "MIO_WAKE",
+    "motion.focus": "MIO_FOCUS",
+    "motion.settle": "MIO_SETTLE",
+    "motion.secret_1": "MIO_SECRET_1",
+    "motion.secret_2": "MIO_SECRET_2",
+    "motion.secret_3": "MIO_SECRET_3"
+  }
+}

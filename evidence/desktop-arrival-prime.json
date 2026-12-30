@@ -1,0 +1,14 @@
+{
+  "mode": "arrival-prime",
+  "dpi": 1,
+  "seconds": 2.158,
+  "passed": true,
+  "runs": [
+    {
+      "id": "helio",
+      "geometries": 255,
+      "textures": 2
+    }
+  ],
+  "names": []
+}

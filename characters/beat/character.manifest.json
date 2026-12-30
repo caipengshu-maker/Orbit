@@ -1,0 +1,714 @@
+{
+  "schema_version": "pet.character.v3",
+  "asset_version": "3.1.0",
+  "id": "beat",
+  "display_name": "节拍",
+  "role": "耳机舞者",
+  "description": "走路要踩拍子，等你时也一样。",
+  "materials": {
+    "slots": [
+      "primary",
+      "secondary",
+      "accent",
+      "eye"
+    ],
+    "presets": [
+      {
+        "name": "电音蓝",
+        "colors": [
+          "#2454ef",
+          "#f3f1e4",
+          "#d7f332",
+          "#42ecff"
+        ]
+      },
+      {
+        "name": "西柚",
+        "colors": [
+          "#ff6043",
+          "#f9eade",
+          "#303457",
+          "#ffb24e"
+        ]
+      },
+      {
+        "name": "紫电",
+        "colors": [
+          "#8d43da",
+          "#fdefff",
+          "#3de0ba",
+          "#3cfbdf"
+        ]
+      },
+      {
+        "name": "酸橙",
+        "colors": [
+          "#bfe62e",
+          "#354052",
+          "#f6f3e3",
+          "#d5ff7c"
+        ]
+      },
+      {
+        "name": "长夜",
+        "colors": [
+          "#232230",
+          "#b2c2d5",
+          "#f94480",
+          "#ff8cb6"
+        ]
+      }
+    ]
+  },
+  "personality": {
+    "activity": 0.97,
+    "curiosity": 0.71,
+    "affinity": 0.92,
+    "calm": 0.29
+  },
+  "stage": {
+    "framing": [
+      0.31,
+      0.215,
+      1.53,
+      1.24,
+      0.018
+    ],
+    "reaction": [
+      0.27,
+      0.12,
+      0.26,
+      0.15
+    ],
+    "zones": [
+      0.43,
+      0.24
+    ],
+    "shadow": [
+      1.19,
+      1.1,
+      0.94
+    ],
+    "secondary": [
+      "Monitor -1",
+      "Monitor 1"
+    ],
+    "eyes": [
+      "Pixel -1",
+      "Pixel 1"
+    ],
+    "expression": {
+      "style": "sync",
+      "travel": [
+        0.045,
+        0.028,
+        0.08
+      ],
+      "gain": [
+        0.132,
+        1.19,
+        1.24
+      ],
+      "nodes": {
+        "brows": [],
+        "smiles": [
+          "Smile -1",
+          "Smile 1"
+        ],
+        "cheeks": [],
+        "detail": [
+          "Uh-oh -1",
+          "Uh-oh 1"
+        ]
+      },
+      "authoredEyes": [
+        "idle",
+        "working",
+        "thinking",
+        "tool_running",
+        "waiting",
+        "approval_enter",
+        "approval_hold",
+        "approved",
+        "success",
+        "failed",
+        "offline",
+        "sleep",
+        "working_1",
+        "working_2",
+        "working_3",
+        "thinking_1",
+        "thinking_2",
+        "thinking_3",
+        "tool_running_1",
+        "tool_running_2",
+        "tool_running_3",
+        "life_1",
+        "life_2",
+        "life_3",
+        "life_4",
+        "life_5",
+        "life_6",
+        "life_7",
+        "life_8",
+        "touch_head",
+        "touch_body",
+        "touch_side",
+        "touch_repeat",
+        "drag",
+        "land",
+        "success_1",
+        "success_2",
+        "failed_1",
+        "failed_2",
+        "wake",
+        "focus",
+        "settle",
+        "secret_1",
+        "secret_2",
+        "secret_3"
+      ]
+    },
+    "finish": {
+      "contacts": [
+        {
+          "node": "Kick L",
+          "offset": [
+            0,
+            -0.3145,
+            0.079
+          ],
+          "size": [
+            0.97,
+            1.28
+          ]
+        },
+        {
+          "node": "Kick R",
+          "offset": [
+            0,
+            -0.3145,
+            0.079
+          ],
+          "size": [
+            0.97,
+            1.28
+          ]
+        }
+      ],
+      "hover": false
+    }
+  },
+  "motions": {
+    "idle": {
+      "label": "跟着心跳",
+      "seconds": 5.8,
+      "loop": true,
+      "group": "core",
+      "frame": 1,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "working": {
+      "label": "四拍踏步",
+      "seconds": 2.8,
+      "loop": true,
+      "group": "core",
+      "frame": 176,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "thinking": {
+      "label": "单耳听音",
+      "seconds": 3.6,
+      "loop": true,
+      "group": "core",
+      "frame": 261,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "tool_running": {
+      "label": "左右搓碟",
+      "seconds": 2,
+      "loop": true,
+      "group": "core",
+      "frame": 370,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "waiting": {
+      "label": "摊手等你",
+      "seconds": 3.2,
+      "loop": true,
+      "group": "core",
+      "frame": 431,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "approval_enter": {
+      "label": "举手停拍",
+      "seconds": 0.7,
+      "loop": false,
+      "group": "core",
+      "frame": 528,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "approval_hold": {
+      "label": "安静候场",
+      "seconds": 2.4,
+      "loop": true,
+      "group": "core",
+      "frame": 550,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "approved": {
+      "label": "点头接拍",
+      "seconds": 1.2,
+      "loop": false,
+      "group": "core",
+      "frame": 623,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "success": {
+      "label": "两步腾空",
+      "seconds": 1.8,
+      "loop": false,
+      "group": "core",
+      "frame": 660,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "failed": {
+      "label": "丢了节奏",
+      "seconds": 1.9,
+      "loop": false,
+      "group": "core",
+      "frame": 715,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "offline": {
+      "label": "寻找电波",
+      "seconds": 4.8,
+      "loop": true,
+      "group": "core",
+      "frame": 773,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "sleep": {
+      "label": "抱臂打盹",
+      "seconds": 6,
+      "loop": true,
+      "group": "core",
+      "frame": 918,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "working_1": {
+      "label": "横移滑步",
+      "seconds": 3.9,
+      "loop": false,
+      "group": "work",
+      "frame": 1099,
+      "weight": 1,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "working_2": {
+      "label": "双手指挥",
+      "seconds": 4.4,
+      "loop": false,
+      "group": "work",
+      "frame": 1217,
+      "weight": 0.82,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "working_3": {
+      "label": "拳脚切分",
+      "seconds": 3.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1350,
+      "weight": 0.68,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "thinking_1": {
+      "label": "低头数拍",
+      "seconds": 4.1,
+      "loop": false,
+      "group": "work",
+      "frame": 1447,
+      "weight": 1,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "thinking_2": {
+      "label": "左右校音",
+      "seconds": 4.6,
+      "loop": false,
+      "group": "work",
+      "frame": 1571,
+      "weight": 0.82,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "thinking_3": {
+      "label": "试探回声",
+      "seconds": 3.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1710,
+      "weight": 0.68,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "tool_running_1": {
+      "label": "压盘回拉",
+      "seconds": 3.9,
+      "loop": false,
+      "group": "work",
+      "frame": 1807,
+      "weight": 1,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "tool_running_2": {
+      "label": "推开混音台",
+      "seconds": 4.4,
+      "loop": false,
+      "group": "work",
+      "frame": 1925,
+      "weight": 0.82,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "tool_running_3": {
+      "label": "低音测试",
+      "seconds": 3.2,
+      "loop": false,
+      "group": "work",
+      "frame": 2058,
+      "weight": 0.68,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "life_1": {
+      "label": "整理耳罩",
+      "seconds": 3.6,
+      "loop": false,
+      "group": "life",
+      "frame": 2155,
+      "weight": 1,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_2": {
+      "label": "踢掉鞋尘",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2264,
+      "weight": 0.82,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_3": {
+      "label": "肩膀画弧",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2385,
+      "weight": 0.68,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_4": {
+      "label": "摆臂热身",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2506,
+      "weight": 1,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_5": {
+      "label": "歪头小憩",
+      "seconds": 5.6,
+      "loop": false,
+      "group": "life",
+      "frame": 2627,
+      "weight": 0.82,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_6": {
+      "label": "原地慢跑",
+      "seconds": 3.8,
+      "loop": false,
+      "group": "life",
+      "frame": 2796,
+      "weight": 0.68,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_7": {
+      "label": "手臂波浪",
+      "seconds": 4.4,
+      "loop": false,
+      "group": "life",
+      "frame": 2911,
+      "weight": 1,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_8": {
+      "label": "节奏问好",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 3044,
+      "weight": 0.82,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "touch_head": {
+      "label": "头梁弹跳",
+      "seconds": 1.6,
+      "loop": false,
+      "group": "touch",
+      "frame": 3165,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "touch_body": {
+      "label": "音箱共振",
+      "seconds": 1.6,
+      "loop": false,
+      "group": "touch",
+      "frame": 3214,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "touch_side": {
+      "label": "侧身借听",
+      "seconds": 1.6,
+      "loop": false,
+      "group": "touch",
+      "frame": 3263,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "touch_repeat": {
+      "label": "笑着躲开",
+      "seconds": 1.8,
+      "loop": false,
+      "group": "touch",
+      "frame": 3312,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "drag": {
+      "label": "提起蹬腿",
+      "seconds": 2.4,
+      "loop": false,
+      "group": "touch",
+      "frame": 3367,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "land": {
+      "label": "屈膝消力",
+      "seconds": 1.4,
+      "loop": false,
+      "group": "touch",
+      "frame": 3440,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "success_1": {
+      "label": "胜利定格",
+      "seconds": 2.6,
+      "loop": false,
+      "group": "result",
+      "frame": 3483,
+      "weight": 0.68,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "success_2": {
+      "label": "谢幕飞吻",
+      "seconds": 2.3,
+      "loop": false,
+      "group": "result",
+      "frame": 3562,
+      "weight": 1,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "failed_1": {
+      "label": "错步找平衡",
+      "seconds": 2.3,
+      "loop": false,
+      "group": "result",
+      "frame": 3632,
+      "weight": 0.82,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "failed_2": {
+      "label": "唱片卡住",
+      "seconds": 2.3,
+      "loop": false,
+      "group": "result",
+      "frame": 3702,
+      "weight": 0.68,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "wake": {
+      "label": "伸懒腰",
+      "seconds": 1.3,
+      "loop": false,
+      "group": "transition",
+      "frame": 3772,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.42
+    },
+    "focus": {
+      "label": "拉开架势",
+      "seconds": 1.3,
+      "loop": false,
+      "group": "transition",
+      "frame": 3812,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.42
+    },
+    "settle": {
+      "label": "松肩收势",
+      "seconds": 1.3,
+      "loop": false,
+      "group": "transition",
+      "frame": 3852,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.42
+    },
+    "secret_1": {
+      "label": "月球漫步",
+      "seconds": 5.8,
+      "loop": false,
+      "group": "secret",
+      "frame": 3892,
+      "weight": 1,
+      "cooldown": 1200,
+      "interrupt": 0.72
+    },
+    "secret_2": {
+      "label": "霓虹独奏",
+      "seconds": 6.4,
+      "loop": false,
+      "group": "secret",
+      "frame": 4067,
+      "weight": 0.82,
+      "cooldown": 1200,
+      "interrupt": 0.72
+    },
+    "secret_3": {
+      "label": "机械人慢扭",
+      "seconds": 5.2,
+      "loop": false,
+      "group": "secret",
+      "frame": 4260,
+      "weight": 0.68,
+      "cooldown": 1200,
+      "interrupt": 0.72
+    }
+  },
+  "runtime": {
+    "model": "beat.glb",
+    "preview": "preview.png",
+    "sha256": "3475f95058d79dcd274c87bbedd79735a97f82351cbcb795cdcb811a54dbae48",
+    "preview_sha256": "4398d9f4e874ab89a63297cacbc3435f4ed765f5ffb3008165378d14595d78b1"
+  },
+  "anchors": {
+    "gaze": "anchor_gaze",
+    "fx_head": "anchor_fx_head",
+    "fx_body": "anchor_fx_body",
+    "shadow": "anchor_shadow",
+    "status": "anchor_status"
+  },
+  "clips": {
+    "motion.idle": "BEAT_IDLE",
+    "motion.working": "BEAT_WORKING",
+    "motion.thinking": "BEAT_THINKING",
+    "motion.tool_running": "BEAT_TOOL_RUNNING",
+    "motion.waiting": "BEAT_WAITING",
+    "motion.approval_enter": "BEAT_APPROVAL_ENTER",
+    "motion.approval_hold": "BEAT_APPROVAL_HOLD",
+    "motion.approved": "BEAT_APPROVED",
+    "motion.success": "BEAT_SUCCESS",
+    "motion.failed": "BEAT_FAILED",
+    "motion.offline": "BEAT_OFFLINE",
+    "motion.sleep": "BEAT_SLEEP",
+    "motion.working_1": "BEAT_WORKING_1",
+    "motion.working_2": "BEAT_WORKING_2",
+    "motion.working_3": "BEAT_WORKING_3",
+    "motion.thinking_1": "BEAT_THINKING_1",
+    "motion.thinking_2": "BEAT_THINKING_2",
+    "motion.thinking_3": "BEAT_THINKING_3",
+    "motion.tool_running_1": "BEAT_TOOL_RUNNING_1",
+    "motion.tool_running_2": "BEAT_TOOL_RUNNING_2",
+    "motion.tool_running_3": "BEAT_TOOL_RUNNING_3",
+    "motion.life_1": "BEAT_LIFE_1",
+    "motion.life_2": "BEAT_LIFE_2",
+    "motion.life_3": "BEAT_LIFE_3",
+    "motion.life_4": "BEAT_LIFE_4",
+    "motion.life_5": "BEAT_LIFE_5",
+    "motion.life_6": "BEAT_LIFE_6",
+    "motion.life_7": "BEAT_LIFE_7",
+    "motion.life_8": "BEAT_LIFE_8",
+    "motion.touch_head": "BEAT_TOUCH_HEAD",
+    "motion.touch_body": "BEAT_TOUCH_BODY",
+    "motion.touch_side": "BEAT_TOUCH_SIDE",
+    "motion.touch_repeat": "BEAT_TOUCH_REPEAT",
+    "motion.drag": "BEAT_DRAG",
+    "motion.land": "BEAT_LAND",
+    "motion.success_1": "BEAT_SUCCESS_1",
+    "motion.success_2": "BEAT_SUCCESS_2",
+    "motion.failed_1": "BEAT_FAILED_1",
+    "motion.failed_2": "BEAT_FAILED_2",
+    "motion.wake": "BEAT_WAKE",
+    "motion.focus": "BEAT_FOCUS",
+    "motion.settle": "BEAT_SETTLE",
+    "motion.secret_1": "BEAT_SECRET_1",
+    "motion.secret_2": "BEAT_SECRET_2",
+    "motion.secret_3": "BEAT_SECRET_3"
+  }
+}

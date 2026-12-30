@@ -1,0 +1,14 @@
+{
+  "mode": "eclipse",
+  "dpi": 1,
+  "seconds": 11.088,
+  "passed": true,
+  "runs": [
+    {
+      "id": "helio",
+      "geometries": 255,
+      "textures": 2
+    }
+  ],
+  "names": []
+}

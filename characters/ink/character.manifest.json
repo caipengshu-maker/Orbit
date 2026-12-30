@@ -1,0 +1,790 @@
+{
+  "schema_version": "pet.character.v3",
+  "asset_version": "3.1.0",
+  "id": "ink",
+  "display_name": "墨团",
+  "role": "八腕解谜师",
+  "description": "八只手忙完，偶尔还要解个结。",
+  "materials": {
+    "slots": [
+      "primary",
+      "secondary",
+      "accent",
+      "eye"
+    ],
+    "presets": [
+      {
+        "name": "桑葚紫",
+        "colors": [
+          "#6442ae",
+          "#e5d6fe",
+          "#ff8f64",
+          "#80fcff"
+        ]
+      },
+      {
+        "name": "梅子",
+        "colors": [
+          "#a3316e",
+          "#ffcecd",
+          "#572057",
+          "#ffb676"
+        ]
+      },
+      {
+        "name": "潮池",
+        "colors": [
+          "#18747e",
+          "#b9ffe9",
+          "#194064",
+          "#6dffdb"
+        ]
+      },
+      {
+        "name": "雾霾蓝",
+        "colors": [
+          "#5373ac",
+          "#e2e7fe",
+          "#25304e",
+          "#99f5ff"
+        ]
+      },
+      {
+        "name": "墨水",
+        "colors": [
+          "#282337",
+          "#9889d5",
+          "#ff9059",
+          "#f5c68e"
+        ]
+      }
+    ]
+  },
+  "personality": {
+    "activity": 0.79,
+    "curiosity": 0.98,
+    "affinity": 0.69,
+    "calm": 0.41
+  },
+  "stage": {
+    "framing": [
+      0.31,
+      0.25,
+      1.285,
+      1.46,
+      0.048
+    ],
+    "reaction": [
+      0.2,
+      0.12,
+      0.17,
+      0.13
+    ],
+    "zones": [
+      0.51,
+      0.26
+    ],
+    "shadow": [
+      1.19,
+      1.1,
+      0.94
+    ],
+    "secondary": [
+      "Ink_Tuft",
+      "Ink_Drop"
+    ],
+    "eyes": [
+      "Ink_Eye-1",
+      "Ink_Eye1"
+    ],
+    "expression": {
+      "style": "sneak",
+      "travel": [
+        0.068,
+        0.041,
+        0.105
+      ],
+      "gain": [
+        0.128,
+        1.21,
+        1.15
+      ],
+      "nodes": {
+        "brows": [
+          "Ink_Brow-1",
+          "Ink_Brow1"
+        ],
+        "smiles": [],
+        "cheeks": [],
+        "detail": [
+          "Ink_Arm-1_3",
+          "Ink_Arm-1_4",
+          "Ink_Arm-1_5",
+          "Ink_Arm1_3",
+          "Ink_Arm1_4",
+          "Ink_Arm1_5"
+        ]
+      },
+      "authoredEyes": [
+        "idle",
+        "working",
+        "thinking",
+        "tool_running",
+        "waiting",
+        "approval_enter",
+        "approval_hold",
+        "approved",
+        "success",
+        "failed",
+        "offline",
+        "sleep",
+        "working_1",
+        "working_2",
+        "working_3",
+        "thinking_1",
+        "thinking_2",
+        "thinking_3",
+        "tool_running_1",
+        "tool_running_2",
+        "tool_running_3",
+        "life_1",
+        "life_2",
+        "life_3",
+        "life_4",
+        "life_5",
+        "life_6",
+        "life_7",
+        "life_8",
+        "touch_head",
+        "touch_body",
+        "touch_side",
+        "touch_repeat",
+        "drag",
+        "land",
+        "success_1",
+        "success_2",
+        "failed_1",
+        "failed_2",
+        "wake",
+        "focus",
+        "settle",
+        "secret_1",
+        "secret_2",
+        "secret_3"
+      ]
+    },
+    "finish": {
+      "contacts": [
+        {
+          "node": "Ink_Arm-1_4",
+          "offset": [
+            0,
+            -0.129,
+            0.112
+          ],
+          "size": [
+            0.66,
+            0.83
+          ]
+        },
+        {
+          "node": "Ink_Arm-2_4",
+          "offset": [
+            0,
+            -0.129,
+            0.112
+          ],
+          "size": [
+            0.66,
+            0.83
+          ]
+        },
+        {
+          "node": "Ink_Arm-3_4",
+          "offset": [
+            0,
+            -0.129,
+            0.112
+          ],
+          "size": [
+            0.66,
+            0.83
+          ]
+        },
+        {
+          "node": "Ink_Arm-4_4",
+          "offset": [
+            0,
+            -0.129,
+            0.112
+          ],
+          "size": [
+            0.66,
+            0.83
+          ]
+        },
+        {
+          "node": "Ink_Arm1_4",
+          "offset": [
+            0,
+            -0.129,
+            0.112
+          ],
+          "size": [
+            0.66,
+            0.83
+          ]
+        },
+        {
+          "node": "Ink_Arm2_4",
+          "offset": [
+            0,
+            -0.129,
+            0.112
+          ],
+          "size": [
+            0.66,
+            0.83
+          ]
+        },
+        {
+          "node": "Ink_Arm3_4",
+          "offset": [
+            0,
+            -0.129,
+            0.112
+          ],
+          "size": [
+            0.66,
+            0.83
+          ]
+        },
+        {
+          "node": "Ink_Arm4_4",
+          "offset": [
+            0,
+            -0.129,
+            0.112
+          ],
+          "size": [
+            0.66,
+            0.83
+          ]
+        }
+      ],
+      "hover": false
+    }
+  },
+  "motions": {
+    "idle": {
+      "label": "触须听潮",
+      "seconds": 5.8,
+      "loop": true,
+      "group": "core",
+      "frame": 1,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "working": {
+      "label": "四腕传递",
+      "seconds": 2.8,
+      "loop": true,
+      "group": "core",
+      "frame": 176,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "thinking": {
+      "label": "托腮解谜",
+      "seconds": 3.6,
+      "loop": true,
+      "group": "core",
+      "frame": 261,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "tool_running": {
+      "label": "交错压键",
+      "seconds": 2,
+      "loop": true,
+      "group": "core",
+      "frame": 370,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "waiting": {
+      "label": "摊开双腕",
+      "seconds": 3.2,
+      "loop": true,
+      "group": "core",
+      "frame": 431,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "approval_enter": {
+      "label": "举腕招呼",
+      "seconds": 0.7,
+      "loop": false,
+      "group": "core",
+      "frame": 528,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "approval_hold": {
+      "label": "掌心静候",
+      "seconds": 2.4,
+      "loop": true,
+      "group": "core",
+      "frame": 550,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "approved": {
+      "label": "收掌应答",
+      "seconds": 1.2,
+      "loop": false,
+      "group": "core",
+      "frame": 623,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "success": {
+      "label": "八腕齐放",
+      "seconds": 1.8,
+      "loop": false,
+      "group": "core",
+      "frame": 660,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "failed": {
+      "label": "抱头犯愁",
+      "seconds": 1.9,
+      "loop": false,
+      "group": "core",
+      "frame": 715,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "offline": {
+      "label": "伸腕探信",
+      "seconds": 4.8,
+      "loop": true,
+      "group": "core",
+      "frame": 773,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "sleep": {
+      "label": "垂首团眠",
+      "seconds": 6,
+      "loop": true,
+      "group": "core",
+      "frame": 918,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "working_1": {
+      "label": "两列清点",
+      "seconds": 3.6,
+      "loop": false,
+      "group": "work",
+      "frame": 1099,
+      "weight": 1,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "working_2": {
+      "label": "压纸翻页",
+      "seconds": 4.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1208,
+      "weight": 0.82,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "working_3": {
+      "label": "夹持对齐",
+      "seconds": 3.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1335,
+      "weight": 0.68,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "thinking_1": {
+      "label": "旋腕记数",
+      "seconds": 3.6,
+      "loop": false,
+      "group": "work",
+      "frame": 1432,
+      "weight": 1,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "thinking_2": {
+      "label": "沿边描摹",
+      "seconds": 4.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1541,
+      "weight": 0.82,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "thinking_3": {
+      "label": "绕线推演",
+      "seconds": 3.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1668,
+      "weight": 0.68,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "tool_running_1": {
+      "label": "四角夹紧",
+      "seconds": 3.6,
+      "loop": false,
+      "group": "work",
+      "frame": 1765,
+      "weight": 1,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "tool_running_2": {
+      "label": "挤压小泵",
+      "seconds": 4.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1874,
+      "weight": 0.82,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "tool_running_3": {
+      "label": "转动阀门",
+      "seconds": 3.2,
+      "loop": false,
+      "group": "work",
+      "frame": 2001,
+      "weight": 0.68,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "life_1": {
+      "label": "揉眼睛",
+      "seconds": 3.2,
+      "loop": false,
+      "group": "life",
+      "frame": 2098,
+      "weight": 1,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_2": {
+      "label": "理顺吸盘",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2195,
+      "weight": 0.82,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_3": {
+      "label": "试吹虹吸管",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2316,
+      "weight": 0.68,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_4": {
+      "label": "朝后偷看",
+      "seconds": 4.5,
+      "loop": false,
+      "group": "life",
+      "frame": 2437,
+      "weight": 1,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_5": {
+      "label": "腕尖伸懒腰",
+      "seconds": 5.6,
+      "loop": false,
+      "group": "life",
+      "frame": 2573,
+      "weight": 0.82,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_6": {
+      "label": "拍去水滴",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2742,
+      "weight": 0.68,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_7": {
+      "label": "捡起小东西",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2863,
+      "weight": 1,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_8": {
+      "label": "听桌面回音",
+      "seconds": 4.8,
+      "loop": false,
+      "group": "life",
+      "frame": 2984,
+      "weight": 0.82,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "touch_head": {
+      "label": "小冠缩回",
+      "seconds": 1.6,
+      "loop": false,
+      "group": "touch",
+      "frame": 3129,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "touch_body": {
+      "label": "八脚一缩",
+      "seconds": 1.3,
+      "loop": false,
+      "group": "touch",
+      "frame": 3178,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "touch_side": {
+      "label": "腕尖挠痒",
+      "seconds": 1.6,
+      "loop": false,
+      "group": "touch",
+      "frame": 3218,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "touch_repeat": {
+      "label": "挥腕求饶",
+      "seconds": 2.1,
+      "loop": false,
+      "group": "touch",
+      "frame": 3267,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "drag": {
+      "label": "八爪垂落",
+      "seconds": 2.4,
+      "loop": false,
+      "group": "touch",
+      "frame": 3331,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "land": {
+      "label": "吸盘缓冲",
+      "seconds": 1.6,
+      "loop": false,
+      "group": "touch",
+      "frame": 3404,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "success_1": {
+      "label": "腕尖谢幕",
+      "seconds": 2.3,
+      "loop": false,
+      "group": "result",
+      "frame": 3453,
+      "weight": 0.68,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "success_2": {
+      "label": "触手接力",
+      "seconds": 2.3,
+      "loop": false,
+      "group": "result",
+      "frame": 3523,
+      "weight": 1,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "failed_1": {
+      "label": "夹空了",
+      "seconds": 2.3,
+      "loop": false,
+      "group": "result",
+      "frame": 3593,
+      "weight": 0.82,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "failed_2": {
+      "label": "侧倒撑起",
+      "seconds": 2.3,
+      "loop": false,
+      "group": "result",
+      "frame": 3663,
+      "weight": 0.68,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "wake": {
+      "label": "伸腕睁眼",
+      "seconds": 1.3,
+      "loop": false,
+      "group": "transition",
+      "frame": 3733,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.42
+    },
+    "focus": {
+      "label": "吸牢桌面",
+      "seconds": 1.3,
+      "loop": false,
+      "group": "transition",
+      "frame": 3773,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.42
+    },
+    "settle": {
+      "label": "松开吸盘",
+      "seconds": 1.3,
+      "loop": false,
+      "group": "transition",
+      "frame": 3813,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.42
+    },
+    "secret_1": {
+      "label": "打结再解开",
+      "seconds": 6.5,
+      "loop": false,
+      "group": "secret",
+      "frame": 3853,
+      "weight": 1,
+      "cooldown": 1200,
+      "interrupt": 0.72
+    },
+    "secret_2": {
+      "label": "八腕依次击掌",
+      "seconds": 5.7,
+      "loop": false,
+      "group": "secret",
+      "frame": 4049,
+      "weight": 0.82,
+      "cooldown": 1200,
+      "interrupt": 0.72
+    },
+    "secret_3": {
+      "label": "水母伞舞",
+      "seconds": 5.2,
+      "loop": false,
+      "group": "secret",
+      "frame": 4221,
+      "weight": 0.68,
+      "cooldown": 1200,
+      "interrupt": 0.72
+    }
+  },
+  "runtime": {
+    "model": "ink.glb",
+    "preview": "preview.png",
+    "sha256": "3f961451ba49aa95fe55af2e3e62cd1c140331a7894f6e6b2a056f425c012608",
+    "preview_sha256": "b256851ada210a7420e227d590756efc0a15159f82de6b7334c2cc0b39fff682"
+  },
+  "anchors": {
+    "gaze": "anchor_gaze",
+    "fx_head": "anchor_fx_head",
+    "fx_body": "anchor_fx_body",
+    "shadow": "anchor_shadow",
+    "status": "anchor_status"
+  },
+  "clips": {
+    "motion.idle": "INK_IDLE",
+    "motion.working": "INK_WORKING",
+    "motion.thinking": "INK_THINKING",
+    "motion.tool_running": "INK_TOOL_RUNNING",
+    "motion.waiting": "INK_WAITING",
+    "motion.approval_enter": "INK_APPROVAL_ENTER",
+    "motion.approval_hold": "INK_APPROVAL_HOLD",
+    "motion.approved": "INK_APPROVED",
+    "motion.success": "INK_SUCCESS",
+    "motion.failed": "INK_FAILED",
+    "motion.offline": "INK_OFFLINE",
+    "motion.sleep": "INK_SLEEP",
+    "motion.working_1": "INK_WORKING_1",
+    "motion.working_2": "INK_WORKING_2",
+    "motion.working_3": "INK_WORKING_3",
+    "motion.thinking_1": "INK_THINKING_1",
+    "motion.thinking_2": "INK_THINKING_2",
+    "motion.thinking_3": "INK_THINKING_3",
+    "motion.tool_running_1": "INK_TOOL_RUNNING_1",
+    "motion.tool_running_2": "INK_TOOL_RUNNING_2",
+    "motion.tool_running_3": "INK_TOOL_RUNNING_3",
+    "motion.life_1": "INK_LIFE_1",
+    "motion.life_2": "INK_LIFE_2",
+    "motion.life_3": "INK_LIFE_3",
+    "motion.life_4": "INK_LIFE_4",
+    "motion.life_5": "INK_LIFE_5",
+    "motion.life_6": "INK_LIFE_6",
+    "motion.life_7": "INK_LIFE_7",
+    "motion.life_8": "INK_LIFE_8",
+    "motion.touch_head": "INK_TOUCH_HEAD",
+    "motion.touch_body": "INK_TOUCH_BODY",
+    "motion.touch_side": "INK_TOUCH_SIDE",
+    "motion.touch_repeat": "INK_TOUCH_REPEAT",
+    "motion.drag": "INK_DRAG",
+    "motion.land": "INK_LAND",
+    "motion.success_1": "INK_SUCCESS_1",
+    "motion.success_2": "INK_SUCCESS_2",
+    "motion.failed_1": "INK_FAILED_1",
+    "motion.failed_2": "INK_FAILED_2",
+    "motion.wake": "INK_WAKE",
+    "motion.focus": "INK_FOCUS",
+    "motion.settle": "INK_SETTLE",
+    "motion.secret_1": "INK_SECRET_1",
+    "motion.secret_2": "INK_SECRET_2",
+    "motion.secret_3": "INK_SECRET_3"
+  }
+}

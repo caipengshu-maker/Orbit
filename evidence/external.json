@@ -1,0 +1,12 @@
+{
+  "verifiedAt": "2026-12-27T10:51:44.745Z",
+  "method": "desktop library import into an empty temporary directory; new library instance; re-read both assets; then duplicate against all built-in IDs",
+  "importedId": "helio",
+  "reopened": true,
+  "skipped": 0,
+  "modelBytes": 7172204,
+  "modelSHA256": "da5ac767aeb74902a8b4ba3efd98559ae93994582a9ed643dcad03bc39ba624a",
+  "previewBytes": 470874,
+  "previewSHA256": "ca9135ded4aa5bdf877bfd5e6d1241e154d79085f967a20f33b3b71c8dd1ffb7",
+  "duplicateBuiltInIdRejected": true
+}

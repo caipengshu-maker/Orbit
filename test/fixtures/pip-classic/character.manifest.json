@@ -1,0 +1,88 @@
+{
+  "schema_version": "pet.character.v1",
+  "id": "pip-classic",
+  "display_name": "巡风初代",
+  "role": "仿生巡游兽",
+  "asset_version": "1.0.0",
+  "runtime": {
+    "model": "pip.glb",
+    "preview": "preview.png",
+    "sha256": "fa1c8330bc44fc57363822e5f45896ead1099e1b674be532a39bd176c365bd4a"
+  },
+  "materials": {
+    "slots": [
+      "primary",
+      "secondary",
+      "accent",
+      "eye"
+    ],
+    "presets": [
+      {
+        "name": "雪线橙",
+        "colors": [
+          "#ff6a22",
+          "#fff1d9",
+          "#375778",
+          "#5efbff"
+        ]
+      },
+      {
+        "name": "深海铜",
+        "colors": [
+          "#1e3c60",
+          "#f2dfbd",
+          "#f18451",
+          "#8bf7ff"
+        ]
+      },
+      {
+        "name": "青柠冰",
+        "colors": [
+          "#83ddc8",
+          "#f6fff3",
+          "#174756",
+          "#afffce"
+        ]
+      },
+      {
+        "name": "莓果乳霜",
+        "colors": [
+          "#f29bb1",
+          "#fff1dc",
+          "#742c52",
+          "#ffd089"
+        ]
+      },
+      {
+        "name": "曜石金",
+        "colors": [
+          "#32343e",
+          "#b8c7dc",
+          "#ffbb48",
+          "#ffdb70"
+        ]
+      }
+    ]
+  },
+  "anchors": {
+    "gaze": "anchor_gaze",
+    "fx_head": "anchor_fx_head",
+    "fx_body": "anchor_fx_body",
+    "shadow": "anchor_shadow",
+    "status": "anchor_status"
+  },
+  "clips": {
+    "motion.idle": "PIP_IDLE",
+    "motion.working": "PIP_WORKING",
+    "motion.thinking": "PIP_THINKING",
+    "motion.tool_running": "PIP_TOOL_RUNNING",
+    "motion.waiting": "PIP_WAITING",
+    "motion.approval_enter": "PIP_APPROVAL_ENTER",
+    "motion.approval_hold": "PIP_APPROVAL_HOLD",
+    "motion.approved": "PIP_APPROVED",
+    "motion.success": "PIP_SUCCESS",
+    "motion.failed": "PIP_FAILED",
+    "motion.offline": "PIP_OFFLINE",
+    "motion.sleep": "PIP_SLEEP"
+  }
+}

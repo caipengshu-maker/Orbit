@@ -1,0 +1,50 @@
+{
+  "schema_version": "pet.character.registry.v1",
+  "default_character": "pip",
+  "characters": [
+    {
+      "id": "pip",
+      "manifest": "pip/character.manifest.json"
+    },
+    {
+      "id": "forge",
+      "manifest": "forge/character.manifest.json"
+    },
+    {
+      "id": "luma",
+      "manifest": "luma/character.manifest.json"
+    },
+    {
+      "id": "beat",
+      "manifest": "beat/character.manifest.json"
+    },
+    {
+      "id": "ink",
+      "manifest": "ink/character.manifest.json"
+    },
+    {
+      "id": "fold",
+      "manifest": "fold/character.manifest.json"
+    },
+    {
+      "id": "mochi",
+      "manifest": "mochi/character.manifest.json"
+    },
+    {
+      "id": "nova",
+      "manifest": "nova/character.manifest.json"
+    },
+    {
+      "id": "mio",
+      "manifest": "mio/character.manifest.json"
+    },
+    {
+      "id": "zip",
+      "manifest": "zip/character.manifest.json"
+    },
+    {
+      "id": "helio",
+      "manifest": "helio/character.manifest.json"
+    }
+  ]
+}

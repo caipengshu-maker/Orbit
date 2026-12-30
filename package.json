@@ -1,0 +1,20 @@
+{
+  "name": "orbit-dsh",
+  "version": "3.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "demo": "node src/demo.mjs",
+    "test": "node --test test/*.test.mjs plugin/test/*.test.mjs",
+    "validate": "node scripts/validate_character_packages.mjs --all",
+    "build": "npm --prefix companion run build",
+    "test:desktop": "node scripts/check-desktop.mjs",
+    "test:release": "node scripts/release-check.mjs",
+    "package:source": "python scripts/source.py",
+    "package": "node scripts/package-win.mjs",
+    "release": "npm test && npm run validate && npm run build && npm --prefix companion run prepare:runtime && npm run test:desktop && npm run package"
+  },
+  "devDependencies": {
+    "resedit": "3.1.1"
+  }
+}

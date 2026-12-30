@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; media-src 'self' file:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'">
+<title>Orbit 3.1 · 动作手册</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3f2ef;color:#212229;font:15px/1.55 "Segoe UI","Microsoft YaHei UI",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1140px,93%);margin:auto;padding:20px 0 40px}
+header,nav,.line,.tools,.info,.caption{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.line,.caption{justify-content:space-between}
+header{border-bottom:1px solid #d8d7d3;padding-bottom:16px}
+h1,h2,p,figure{margin:0}
+h1{font-size:32px;letter-spacing:-1.45px;line-height:1.15}
+h1 small{font-size:14px;color:#666770;letter-spacing:0}
+h2{font-size:25px;letter-spacing:-.5px}
+button,select,a{font:inherit;color:inherit;cursor:pointer}
+button,select{border:1px solid #d8d7d3;border-radius:11px;background:white;padding:8px 13px;min-height:40px;font-weight:600}
+button:hover,select:hover{border-color:#939398}
+button[aria-pressed=true]{background:#24252b;border-color:#24252b;color:white}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #2b72c6;outline-offset:3px}
+nav{background:#e5e4e0;border-radius:13px;padding:4px;gap:2px}
+nav button{min-height:32px;padding:5px 17px;background:transparent;border-color:transparent;border-radius:9px;font-size:14px}
+a{color:#3f536b;text-underline-offset:4px}
+.muted,.info,footer,.caption{color:#63646c;font-size:14px}
+#cast{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;margin:19px 0 23px}
+#cast button{flex:0 0 max(70px,calc((100% + 7px)/var(--total) - 7px));display:grid;place-items:center;gap:4px;padding:6px 0 7px;background:transparent;border:2px solid transparent;border-radius:16px;font-size:14px}
+#cast button:hover{background:#fff8}
+#cast button[aria-pressed=true]{background:#fff;border-color:#df6226;color:#222}
+#cast img{display:block;width:min(100%,84px);aspect-ratio:1;object-fit:contain}
+.line{margin:16px 0}
+.tools{gap:7px}
+#select{max-width:100%;min-width:200px}
+#prev,#next{font-size:20px;line-height:1;padding:8px 12px}
+.info{gap:8px 16px;margin:6px 0 0}
+.label{font-size:18px;font-weight:650}
+.number{color:#ae4011;font-size:14px;letter-spacing:1px;font-weight:700;margin-right:12px}
+#reels{display:grid;gap:14px}
+figure{background:white;border:1px solid #e1e0dd;border-radius:22px;padding:20px 28px}
+.strip{position:relative;overflow:hidden;aspect-ratio:540/116;margin:5px 0}
+.strip img{position:absolute;width:100%;height:auto;left:0}
+.compare .strip img{width:322.2222222%}
+.ticks{display:grid;grid-template-columns:repeat(5,1fr);text-align:center;font:12px "Segoe UI",sans-serif;color:#696b72}
+.compare{grid-template-columns:repeat(2,minmax(0,1fr))}
+.compare figure{padding:16px 17px}
+.compare .label{font-size:16px}
+.compare .ticks,.compare .info{display:none}
+.compare .strip{margin:12px 0 0}
+.caption{margin:15px 0 0;border-top:1px solid #e8e7e4;padding-top:12px}
+#film{margin:22px auto 0;max-width:1000px}
+video{display:block;width:100%;aspect-ratio:16/9;max-height:70vh;border-radius:18px;background:#15161a}
+#film p,footer{margin-top:14px}
+footer{border-top:1px solid #dad9d5;padding-top:14px}
+@media(max-width:920px){
+  .compare{grid-template-columns:1fr}
+  #cast{gap:3px}
+  #cast button{flex-basis:max(54px,calc((100% + 3px)/var(--total) - 3px))}
+  .tools{width:100%}
+  #select{flex:1}
+}
+@media(max-width:640px){
+  main{padding-top:14px}
+  h1{font-size:26px}
+  header{gap:6px;padding-bottom:12px}
+  nav button{padding:4px 10px;font-size:13px}
+  #cast{margin:9px 0}
+  #cast button{flex-basis:max(44px,calc((100% + 3px)/min(var(--total),6) - 3px));font-size:13px;gap:1px;padding:2px 0 3px;border-radius:12px}
+  #cast img{width:min(100%,62px)}
+  h2{font-size:21px}
+  #select{min-width:0;width:100%;flex:auto;order:-1}
+  #compare{flex:1}
+  button,select{font-size:14px}
+  figure,.compare figure{padding:14px 10px;border-radius:16px}
+  .info,.caption,.muted,footer{font-size:13px}
+  .info{gap:4px 10px}
+  .strip{margin:14px 0 9px}
+}
+</style>
+<main>
+  <header>
+    <h1>Orbit <small>3.1</small></h1>
+    <nav aria-label="浏览方式">
+      <button id="read" aria-pressed="true">动作手册</button>
+      <button id="watch" aria-pressed="false">影片与实录</button>
+    </nav>
+  </header>
+  <section id="book" aria-label="动作手册">
+    <div id="cast" role="group" aria-label="选择伙伴"></div>
+    <div class="line">
+      <div><h2 id="name"></h2><p id="intro" class="muted"></p></div>
+      <div class="tools">
+        <select id="select" aria-label="按组选择动作"></select>
+        <button id="prev" aria-label="上一段" title="上一段">←</button>
+        <button id="next" aria-label="下一段" title="下一段">→</button>
+        <button id="compare" aria-pressed="false">多角色对比</button>
+      </div>
+    </div>
+    <div id="reels" aria-live="polite"></div>
+    <footer id="note"></footer>
+  </section>
+  <section id="film" hidden aria-label="影片与实录">
+    <div class="line">
+      <nav aria-label="影片">
+        <button id="castFilm" aria-pressed="false">同场演出</button>
+        <button id="liveFilm" aria-pressed="false">桌面实录</button>
+        <button id="arrivalFilm" aria-pressed="false">衔曦 · 破界</button>
+        <button id="eclipseFilm" aria-pressed="false">日食归环</button>
+        <button id="driveFilm" aria-pressed="false">机械传动</button>
+      </nav>
+      <a href="Orbit-desktop.png" target="_blank" rel="noopener">查看实机截图 ↗</a>
+    </div>
+    <video id="video" controls playsinline preload="metadata"></video>
+    <div class="caption"><span id="about"></span><a id="raw" target="_blank" rel="noopener">打开原片 ↗</a></div>
+    <footer id="plates" class="info" aria-label="衔曦结构图">
+      <strong>衔曦 · 结构图</strong>
+      <a href="helio/silhouette.png" target="_blank" rel="noopener">三视剪影 ↗</a>
+      <a href="helio/colors.png" target="_blank" rel="noopener">六套配色 ↗</a>
+      <a href="helio/portrait.png" target="_blank" rel="noopener">眉眼与虹膜 ↗</a>
+      <a href="helio/exploded.png" target="_blank" rel="noopener">曦核拆解 ↗</a>
+      <a href="helio/assembly.png" target="_blank" rel="noopener">头甲、脊节与前爪 ↗</a>
+    </footer>
+  </section>
+</main>
+<script type="application/json" id="data"><!--CATALOG--></script>
+<script>
+const $=id=>document.getElementById(id)
+const cast=JSON.parse($('data').textContent)
+const hash=new URLSearchParams(location.hash.slice(1))
+let active=cast.find(c=>c.id===hash.get('id'))||cast[0]
+let key=hash.get('clip')||'secret_1', comparison=hash.has('compare')
+const num=i=>String(i+1).padStart(2,'0')
+function add(parent,tag,text,cls){
+  const e=document.createElement(tag)
+  if(text)e.textContent=text
+  if(cls)e.className=cls
+  parent.append(e)
+  return e
+}
+function link(parent,url,text){
+  const e=add(parent,'a',text+' ↗')
+  e.href=url;e.target='_blank';e.rel='noopener'
+}
+function press(button,val){button.setAttribute('aria-pressed',String(val))}
+function mark(value){history.replaceState(null,'','#'+new URLSearchParams(value))}
+$('cast').style.setProperty('--total',cast.length)
+for(const c of cast){
+  const button=add($('cast'),'button')
+  const img=add(button,'img')
+  img.src=`blender/${c.id}.png`;img.alt=''
+  add(button,'span',c.name)
+  button.title=c.role
+  button.onclick=()=>{active=c;draw()}
+}
+function choices(){
+  const select=$('select')
+  select.replaceChildren()
+  let group
+  active.motions.forEach((m,i)=>{
+    if(group?.label!==m.group){
+      group=add(select,'optgroup')
+      group.label=m.group
+    }
+    add(group,'option',`${num(i)}　${m.group} · ${m.label}`).value=m.key
+  })
+  if(!active.motions.some(m=>m.key===key))key=active.motions[0].key
+  select.value=key
+}
+function reel(c){
+  const i=c.motions.findIndex(m=>m.key===key)
+  if(i<0)return
+  const m=c.motions[i],index=i%15,page=1+Math.floor(i/15)
+  const url=`motions/${c.id}-${page}.jpg`
+  const f=add($('reels'),'figure'),row=add(f,'figcaption',null,'line')
+  row.style.margin='0'
+  const title=add(row,'div',null,'label')
+  add(title,'span',comparison?c.name:num(i),'number')
+  add(title,'span',m.label)
+  add(row,'span',`${m.seconds.toFixed(2)} 秒　·　${m.loop?'循环':'单次'}`,'muted')
+  const info=add(f,'div',null,'info')
+  add(info,'span',m.cue)
+  add(info,'span',m.key)
+  const strip=add(f,'div',null,'strip'), image=add(strip,'img')
+  image.alt=`${c.name} · ${m.label}，从左至右五帧`
+  if(comparison){
+    // The compact 3 × 5 boards in studio.js also serve as the comparison view.
+    image.src=url
+    image.style.left=-(30+(index%3)*570)/540*100+'%'
+    image.style.top=-(188+Math.floor(index/3)*315)/116*100+'%'
+  }else{
+    image.src=`detail/${c.id}-${page}.jpg`
+    image.style.top=-index*100+'%'
+  }
+  const ticks=add(f,'div',null,'ticks')
+  for(const percent of [10,30,50,70,90])add(ticks,'span',percent+'%')
+  const caption=add(f,'div',null,'caption')
+  add(caption,'span',`工程帧 ${m.range}`)
+  link(caption,url,`图板 ${page} · 第 ${num(i)} 段`)
+}
+function draw(){
+  $('video').pause()
+  $('film').hidden=true;$('book').hidden=false
+  press($('watch'),false);press($('read'),true)
+  choices()
+  const m=active.motions.find(m=>m.key===key)
+  Array.from($('cast').children).forEach((b,i)=>press(b,cast[i]===active))
+  $('name').textContent=comparison?`${m.group} · ${m.cue}`:`${active.name}　${active.role}`
+  $('intro').textContent=comparison?`按 ${m.key} 对比，动作菜单以${active.name}为准。`:active.description
+  press($('compare'),comparison)
+  $('compare').textContent=comparison?'返回单只':'多角色对比'
+  $('reels').classList.toggle('compare',comparison)
+  $('reels').replaceChildren()
+  if(comparison)cast.forEach(reel)
+  else reel(active)
+  $('note').textContent=comparison?'每行动作从左至右为片段的 10%、30%、50%、70%、90%，各自时长见右上角。':
+    `共 ${cast.length} 位伙伴，${cast.reduce((n,c)=>n+c.motions.length,0)} 段表演。每段抽取五帧。连续试演请打开 Orbit 控制台，选择「${active.name} → 动作库」。`
+  mark({id:active.id,clip:key,...(comparison?{compare:1}:{})})
+}
+function step(dir){
+  const list=active.motions
+  key=list[(list.findIndex(m=>m.key===key)+dir+list.length)%list.length].key
+  draw()
+}
+$('prev').onclick=()=>step(-1)
+$('next').onclick=()=>step(1)
+$('select').onchange=e=>{key=e.target.value;draw()}
+$('compare').onclick=()=>{comparison=!comparison;draw()}
+$('read').onclick=draw
+const films={
+  cast:{source:'Orbit-motion.mp4',about:`${cast.length} 位伙伴同场 · 逐只展示代表动作，片尾一起收工。`,poster:'Orbit-motion.jpg'},
+  live:{source:'Orbit-live.mp4',about:'透明窗口 · 申请、提交、回执与完成。演示使用本地模拟请求。'},
+  arrival:{source:'Orbit-arrival.mp4',about:'衔曦「破界」· 裂隙、扣爪、露眼探首，逐节穿出后尾刃合缝。'},
+  eclipse:{source:'Orbit-eclipse.mp4',about:'衔曦「日食归环」· 实机连续镜头，从盘身到闭环，再回到原位。'},
+  drive:{source:'helio/transmission.mp4',about:'衔曦 · 离屏三机位同步，观察轮系反转、光闸开合与甲片传动。',poster:'helio/transmission.jpg'}
+}
+let currentFilm='cast'
+function caption(){
+  const video=$('video'),film=films[currentFilm]
+  const duration=video.readyState>=1&&Number.isFinite(video.duration)?`${+video.duration.toFixed(2)} 秒　·　`:''
+  $('about').textContent=duration+film.about
+}
+$('video').addEventListener('loadedmetadata',caption)
+function film(mode){
+  const video=$('video'),film=films[mode]
+  if(!film)throw Error(`Unknown film ${mode}`)
+  currentFilm=mode
+  $('film').hidden=false;$('book').hidden=true
+  press($('watch'),true);press($('read'),false)
+  for(const name of Object.keys(films))press($(name+'Film'),name===mode)
+  if(video.getAttribute('src')!==film.source){
+    video.pause()
+    if(film.poster)video.poster=film.poster
+    else video.removeAttribute('poster')
+    video.src=film.source
+    $('about').textContent=film.about
+  }else caption()
+  $('raw').href=film.source
+  mark({film:mode})
+}
+$('watch').onclick=()=>film(currentFilm)
+for(const mode of Object.keys(films))$(mode+'Film').onclick=()=>film(mode)
+if(hash.has('film'))film(Object.hasOwn(films,hash.get('film'))?hash.get('film'):'cast')
+else draw()
+</script>
+</html>

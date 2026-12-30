@@ -1,0 +1,736 @@
+{
+  "schema_version": "pet.character.v3",
+  "asset_version": "3.1.0",
+  "id": "mochi",
+  "display_name": "团子",
+  "role": "陶瓷穿山甲",
+  "description": "慢热，喜欢从盔甲的缝隙里偷看。",
+  "materials": {
+    "slots": [
+      "primary",
+      "secondary",
+      "accent",
+      "eye"
+    ],
+    "presets": [
+      {
+        "name": "米糖釉",
+        "colors": [
+          "#f6d8a3",
+          "#fff5de",
+          "#c57344",
+          "#9cfff4"
+        ]
+      },
+      {
+        "name": "青瓷",
+        "colors": [
+          "#8ac8af",
+          "#fff4dc",
+          "#457669",
+          "#c4ffd6"
+        ]
+      },
+      {
+        "name": "豆沙",
+        "colors": [
+          "#d28f91",
+          "#fbe6d3",
+          "#a34347",
+          "#ffd8a5"
+        ]
+      },
+      {
+        "name": "炭烧",
+        "colors": [
+          "#5b4d4c",
+          "#dbba9d",
+          "#f2933d",
+          "#ffb972"
+        ]
+      },
+      {
+        "name": "奶芋",
+        "colors": [
+          "#b99ad4",
+          "#fff0ed",
+          "#645287",
+          "#ffecbd"
+        ]
+      }
+    ]
+  },
+  "personality": {
+    "activity": 0.28,
+    "curiosity": 0.46,
+    "affinity": 0.74,
+    "calm": 0.89
+  },
+  "stage": {
+    "framing": [
+      0.4,
+      0.22,
+      1.63,
+      1.34,
+      0.007
+    ],
+    "reaction": [
+      0.18,
+      0.12,
+      0.21,
+      0.11
+    ],
+    "zones": [
+      0.55,
+      0.27
+    ],
+    "shadow": [
+      1.19,
+      1.1,
+      0.94
+    ],
+    "secondary": [
+      "CupL",
+      "CupR"
+    ],
+    "eyes": [
+      "BeanEyeL",
+      "BeanEyeR"
+    ],
+    "expression": {
+      "style": "shell",
+      "travel": [
+        0.049,
+        0.028,
+        0.214
+      ],
+      "gain": [
+        0.128,
+        1.16,
+        1.14
+      ],
+      "nodes": {
+        "brows": [],
+        "smiles": [],
+        "cheeks": [
+          "PeachL",
+          "PeachR"
+        ],
+        "detail": [
+          "Sniff",
+          "DigL",
+          "DigR"
+        ]
+      },
+      "authoredEyes": [
+        "idle",
+        "working",
+        "thinking",
+        "tool_running",
+        "waiting",
+        "approval_enter",
+        "approval_hold",
+        "approved",
+        "success",
+        "failed",
+        "offline",
+        "sleep",
+        "working_2",
+        "working_3",
+        "thinking_1",
+        "thinking_2",
+        "thinking_3",
+        "tool_running_1",
+        "tool_running_2",
+        "tool_running_3",
+        "life_1",
+        "life_2",
+        "life_3",
+        "life_4",
+        "life_5",
+        "life_6",
+        "life_7",
+        "life_8",
+        "touch_head",
+        "touch_body",
+        "touch_side",
+        "touch_repeat",
+        "land",
+        "success_1",
+        "success_2",
+        "failed_1",
+        "failed_2",
+        "wake",
+        "settle",
+        "secret_1",
+        "secret_2",
+        "secret_3"
+      ]
+    },
+    "finish": {
+      "contacts": [
+        {
+          "node": "DigL",
+          "offset": [
+            0,
+            -0.213,
+            0.039
+          ],
+          "size": [
+            0.99,
+            1.15
+          ]
+        },
+        {
+          "node": "DigR",
+          "offset": [
+            0,
+            -0.213,
+            0.039
+          ],
+          "size": [
+            0.99,
+            1.15
+          ]
+        },
+        {
+          "node": "HeelL",
+          "offset": [
+            0,
+            -0.213,
+            0.039
+          ],
+          "size": [
+            0.99,
+            1.15
+          ]
+        },
+        {
+          "node": "HeelR",
+          "offset": [
+            0,
+            -0.213,
+            0.039
+          ],
+          "size": [
+            0.99,
+            1.15
+          ]
+        }
+      ],
+      "hover": false
+    }
+  },
+  "motions": {
+    "idle": {
+      "label": "鼻尖问风",
+      "seconds": 5.8,
+      "loop": true,
+      "group": "core",
+      "frame": 1,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "working": {
+      "label": "覆甲巡读",
+      "seconds": 2.8,
+      "loop": true,
+      "group": "core",
+      "frame": 176,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "thinking": {
+      "label": "单眼数鳞",
+      "seconds": 3.6,
+      "loop": true,
+      "group": "core",
+      "frame": 261,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "tool_running": {
+      "label": "刨土找线",
+      "seconds": 2,
+      "loop": true,
+      "group": "core",
+      "frame": 370,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "waiting": {
+      "label": "侧盖微开",
+      "seconds": 3.2,
+      "loop": true,
+      "group": "core",
+      "frame": 431,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "approval_enter": {
+      "label": "拱起示意",
+      "seconds": 0.7,
+      "loop": false,
+      "group": "core",
+      "frame": 528,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "approval_hold": {
+      "label": "抬鼻静候",
+      "seconds": 2.4,
+      "loop": true,
+      "group": "core",
+      "frame": 550,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "approved": {
+      "label": "额甲轻碰",
+      "seconds": 1.2,
+      "loop": false,
+      "group": "core",
+      "frame": 623,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "success": {
+      "label": "成球弹起",
+      "seconds": 1.8,
+      "loop": false,
+      "group": "core",
+      "frame": 660,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "failed": {
+      "label": "缩脸护鼻",
+      "seconds": 1.9,
+      "loop": false,
+      "group": "core",
+      "frame": 715,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "offline": {
+      "label": "尾椎探测",
+      "seconds": 4.8,
+      "loop": true,
+      "group": "core",
+      "frame": 773,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "sleep": {
+      "label": "背甲合眠",
+      "seconds": 6,
+      "loop": true,
+      "group": "core",
+      "frame": 918,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0
+    },
+    "working_1": {
+      "label": "收拢散页",
+      "seconds": 3.6,
+      "loop": false,
+      "group": "work",
+      "frame": 1099,
+      "weight": 1,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "working_2": {
+      "label": "匍匐查缝",
+      "seconds": 4.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1208,
+      "weight": 0.82,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "working_3": {
+      "label": "小步搬运",
+      "seconds": 3.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1335,
+      "weight": 0.68,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "thinking_1": {
+      "label": "侧压听针",
+      "seconds": 3.6,
+      "loop": false,
+      "group": "work",
+      "frame": 1432,
+      "weight": 1,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "thinking_2": {
+      "label": "顺次量角",
+      "seconds": 4.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1541,
+      "weight": 0.82,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "thinking_3": {
+      "label": "立甲凝望",
+      "seconds": 3.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1668,
+      "weight": 0.68,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "tool_running_1": {
+      "label": "交爪筛砂",
+      "seconds": 3.6,
+      "loop": false,
+      "group": "work",
+      "frame": 1765,
+      "weight": 1,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "tool_running_2": {
+      "label": "尾锤落印",
+      "seconds": 4.2,
+      "loop": false,
+      "group": "work",
+      "frame": 1874,
+      "weight": 0.82,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "tool_running_3": {
+      "label": "压爪绞盘",
+      "seconds": 3.2,
+      "loop": false,
+      "group": "work",
+      "frame": 2001,
+      "weight": 0.68,
+      "cooldown": 18,
+      "interrupt": 0.55
+    },
+    "life_1": {
+      "label": "开甲晒背",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2098,
+      "weight": 1,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_2": {
+      "label": "前爪擦鼻",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2219,
+      "weight": 0.82,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_3": {
+      "label": "倚壳打盹",
+      "seconds": 5.2,
+      "loop": false,
+      "group": "life",
+      "frame": 2340,
+      "weight": 0.68,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_4": {
+      "label": "伸腰撑盖",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2497,
+      "weight": 1,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_5": {
+      "label": "卷尾挠痒",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2618,
+      "weight": 0.82,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_6": {
+      "label": "闻到糖了",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2739,
+      "weight": 0.68,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_7": {
+      "label": "单爪试温",
+      "seconds": 4.0,
+      "loop": false,
+      "group": "life",
+      "frame": 2860,
+      "weight": 1,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "life_8": {
+      "label": "抱鼻摇摆",
+      "seconds": 4.6,
+      "loop": false,
+      "group": "life",
+      "frame": 2981,
+      "weight": 0.82,
+      "cooldown": 100,
+      "interrupt": 0.6
+    },
+    "touch_head": {
+      "label": "缩颈眯眼",
+      "seconds": 1.6,
+      "loop": false,
+      "group": "touch",
+      "frame": 3120,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "touch_body": {
+      "label": "开合护盖",
+      "seconds": 1.6,
+      "loop": false,
+      "group": "touch",
+      "frame": 3169,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "touch_side": {
+      "label": "尾梢挡手",
+      "seconds": 1.6,
+      "loop": false,
+      "group": "touch",
+      "frame": 3218,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "touch_repeat": {
+      "label": "害羞抱成球",
+      "seconds": 1.6,
+      "loop": false,
+      "group": "touch",
+      "frame": 3267,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "drag": {
+      "label": "四爪内收",
+      "seconds": 2.4,
+      "loop": false,
+      "group": "touch",
+      "frame": 3316,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "land": {
+      "label": "滚晃立稳",
+      "seconds": 1.6,
+      "loop": false,
+      "group": "touch",
+      "frame": 3389,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.4
+    },
+    "success_1": {
+      "label": "开甲露笑",
+      "seconds": 2.3,
+      "loop": false,
+      "group": "result",
+      "frame": 3438,
+      "weight": 0.68,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "success_2": {
+      "label": "转盖庆功",
+      "seconds": 2.3,
+      "loop": false,
+      "group": "result",
+      "frame": 3508,
+      "weight": 1,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "failed_1": {
+      "label": "伏地埋脸",
+      "seconds": 2.3,
+      "loop": false,
+      "group": "result",
+      "frame": 3578,
+      "weight": 0.82,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "failed_2": {
+      "label": "尾巴打滑",
+      "seconds": 2.3,
+      "loop": false,
+      "group": "result",
+      "frame": 3648,
+      "weight": 0.68,
+      "cooldown": 8,
+      "interrupt": 0.88
+    },
+    "wake": {
+      "label": "先露鼻尖",
+      "seconds": 1.3,
+      "loop": false,
+      "group": "transition",
+      "frame": 3718,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.42
+    },
+    "focus": {
+      "label": "撑爪前倾",
+      "seconds": 1.3,
+      "loop": false,
+      "group": "transition",
+      "frame": 3758,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.42
+    },
+    "settle": {
+      "label": "收拢肩甲",
+      "seconds": 1.3,
+      "loop": false,
+      "group": "transition",
+      "frame": 3798,
+      "weight": 1,
+      "cooldown": 0,
+      "interrupt": 0.42
+    },
+    "secret_1": {
+      "label": "合甲滚一圈",
+      "seconds": 5.6,
+      "loop": false,
+      "group": "secret",
+      "frame": 3838,
+      "weight": 1,
+      "cooldown": 1200,
+      "interrupt": 0.72
+    },
+    "secret_2": {
+      "label": "开缝偷看",
+      "seconds": 6.0,
+      "loop": false,
+      "group": "secret",
+      "frame": 4007,
+      "weight": 0.82,
+      "cooldown": 1200,
+      "interrupt": 0.72
+    },
+    "secret_3": {
+      "label": "不倒翁起身",
+      "seconds": 5.3,
+      "loop": false,
+      "group": "secret",
+      "frame": 4188,
+      "weight": 0.68,
+      "cooldown": 1200,
+      "interrupt": 0.72
+    }
+  },
+  "runtime": {
+    "model": "mochi.glb",
+    "preview": "preview.png",
+    "sha256": "3cbf4887d5cf0c926b00c42065c9afcf9089d4589edd1e42c1d973f9848302bd",
+    "preview_sha256": "b1aac6df26503c7eb512828e13269795e2d337bde8921264255fc98225c935b6"
+  },
+  "anchors": {
+    "gaze": "anchor_gaze",
+    "fx_head": "anchor_fx_head",
+    "fx_body": "anchor_fx_body",
+    "shadow": "anchor_shadow",
+    "status": "anchor_status"
+  },
+  "clips": {
+    "motion.idle": "MOCHI_IDLE",
+    "motion.working": "MOCHI_WORKING",
+    "motion.thinking": "MOCHI_THINKING",
+    "motion.tool_running": "MOCHI_TOOL_RUNNING",
+    "motion.waiting": "MOCHI_WAITING",
+    "motion.approval_enter": "MOCHI_APPROVAL_ENTER",
+    "motion.approval_hold": "MOCHI_APPROVAL_HOLD",
+    "motion.approved": "MOCHI_APPROVED",
+    "motion.success": "MOCHI_SUCCESS",
+    "motion.failed": "MOCHI_FAILED",
+    "motion.offline": "MOCHI_OFFLINE",
+    "motion.sleep": "MOCHI_SLEEP",
+    "motion.working_1": "MOCHI_WORKING_1",
+    "motion.working_2": "MOCHI_WORKING_2",
+    "motion.working_3": "MOCHI_WORKING_3",
+    "motion.thinking_1": "MOCHI_THINKING_1",
+    "motion.thinking_2": "MOCHI_THINKING_2",
+    "motion.thinking_3": "MOCHI_THINKING_3",
+    "motion.tool_running_1": "MOCHI_TOOL_RUNNING_1",
+    "motion.tool_running_2": "MOCHI_TOOL_RUNNING_2",
+    "motion.tool_running_3": "MOCHI_TOOL_RUNNING_3",
+    "motion.life_1": "MOCHI_LIFE_1",
+    "motion.life_2": "MOCHI_LIFE_2",
+    "motion.life_3": "MOCHI_LIFE_3",
+    "motion.life_4": "MOCHI_LIFE_4",
+    "motion.life_5": "MOCHI_LIFE_5",
+    "motion.life_6": "MOCHI_LIFE_6",
+    "motion.life_7": "MOCHI_LIFE_7",
+    "motion.life_8": "MOCHI_LIFE_8",
+    "motion.touch_head": "MOCHI_TOUCH_HEAD",
+    "motion.touch_body": "MOCHI_TOUCH_BODY",
+    "motion.touch_side": "MOCHI_TOUCH_SIDE",
+    "motion.touch_repeat": "MOCHI_TOUCH_REPEAT",
+    "motion.drag": "MOCHI_DRAG",
+    "motion.land": "MOCHI_LAND",
+    "motion.success_1": "MOCHI_SUCCESS_1",
+    "motion.success_2": "MOCHI_SUCCESS_2",
+    "motion.failed_1": "MOCHI_FAILED_1",
+    "motion.failed_2": "MOCHI_FAILED_2",
+    "motion.wake": "MOCHI_WAKE",
+    "motion.focus": "MOCHI_FOCUS",
+    "motion.settle": "MOCHI_SETTLE",
+    "motion.secret_1": "MOCHI_SECRET_1",
+    "motion.secret_2": "MOCHI_SECRET_2",
+    "motion.secret_3": "MOCHI_SECRET_3"
+  }
+}

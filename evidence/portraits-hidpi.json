@@ -1,0 +1,291 @@
+{
+  "dpi": 1.5,
+  "results": [
+    {
+      "file": "pip-day.png",
+      "size": {
+        "width": 384,
+        "height": 372
+      },
+      "boundsDIP": [
+        257,
+        248
+      ],
+      "solid": 36394,
+      "clear": 94939
+    },
+    {
+      "file": "pip-night.png",
+      "size": {
+        "width": 384,
+        "height": 372
+      },
+      "boundsDIP": [
+        257,
+        248
+      ],
+      "solid": 27249,
+      "clear": 96762
+    },
+    {
+      "file": "forge-day.png",
+      "size": {
+        "width": 384,
+        "height": 372
+      },
+      "boundsDIP": [
+        257,
+        248
+      ],
+      "solid": 57775,
+      "clear": 70237
+    },
+    {
+      "file": "forge-night.png",
+      "size": {
+        "width": 384,
+        "height": 372
+      },
+      "boundsDIP": [
+        257,
+        248
+      ],
+      "solid": 50140,
+      "clear": 70412
+    },
+    {
+      "file": "luma-day.png",
+      "size": {
+        "width": 384,
+        "height": 372
+      },
+      "boundsDIP": [
+        257,
+        248
+      ],
+      "solid": 32239,
+      "clear": 99128
+    },
+    {
+      "file": "luma-night.png",
+      "size": {
+        "width": 384,
+        "height": 372
+      },
+      "boundsDIP": [
+        257,
+        248
+      ],
+      "solid": 24607,
+      "clear": 99219
+    },
+    {
+      "file": "beat-day.png",
+      "size": {
+        "width": 384,
+        "height": 372
+      },
+      "boundsDIP": [
+        257,
+        248
+      ],
+      "solid": 36304,
+      "clear": 97817
+    },
+    {
+      "file": "beat-night.png",
+      "size": {
+        "width": 384,
+        "height": 372
+      },
+      "boundsDIP": [
+        257,
+        248
+      ],
+      "solid": 28941,
+      "clear": 97700
+    },
+    {
+      "file": "ink-day.png",
+      "size": {
+        "width": 384,
+        "height": 372
+      },
+      "boundsDIP": [
+        257,
+        248
+      ],
+      "solid": 40600,
+      "clear": 82400
+    },
+    {
+      "file": "ink-night.png",
+      "size": {
+        "width": 384,
+        "height": 372
+      },
+      "boundsDIP": [
+        257,
+        248
+      ],
+      "solid": 32952,
+      "clear": 82743
+    },
+    {
+      "file": "fold-day.png",
+      "size": {
+        "width": 384,
+        "height": 372
+      },
+      "boundsDIP": [
+        257,
+        248
+      ],
+      "solid": 24971,
+      "clear": 107132
+    },
+    {
+      "file": "fold-night.png",
+      "size": {
+        "width": 384,
+        "height": 372
+      },
+      "boundsDIP": [
+        257,
+        248
+      ],
+      "solid": 17782,
+      "clear": 106914
+    },
+    {
+      "file": "mochi-day.png",
+      "size": {
+        "width": 384,
+        "height": 372
+      },
+      "boundsDIP": [
+        257,
+        248
+      ],
+      "solid": 54272,
+      "clear": 67715
+    },
+    {
+      "file": "mochi-night.png",
+      "size": {
+        "width": 384,
+        "height": 372
+      },
+      "boundsDIP": [
+        257,
+        248
+      ],
+      "solid": 47098,
+      "clear": 67414
+    },
+    {
+      "file": "nova-day.png",
+      "size": {
+        "width": 384,
+        "height": 372
+      },
+      "boundsDIP": [
+        257,
+        248
+      ],
+      "solid": 31232,
+      "clear": 103835
+    },
+    {
+      "file": "nova-night.png",
+      "size": {
+        "width": 384,
+        "height": 372
+      },
+      "boundsDIP": [
+        257,
+        248
+      ],
+      "solid": 23910,
+      "clear": 103799
+    },
+    {
+      "file": "mio-day.png",
+      "size": {
+        "width": 384,
+        "height": 372
+      },
+      "boundsDIP": [
+        257,
+        248
+      ],
+      "solid": 32387,
+      "clear": 94564
+    },
+    {
+      "file": "mio-night.png",
+      "size": {
+        "width": 384,
+        "height": 372
+      },
+      "boundsDIP": [
+        257,
+        248
+      ],
+      "solid": 25741,
+      "clear": 93669
+    },
+    {
+      "file": "zip-day.png",
+      "size": {
+        "width": 384,
+        "height": 372
+      },
+      "boundsDIP": [
+        257,
+        248
+      ],
+      "solid": 39317,
+      "clear": 90201
+    },
+    {
+      "file": "zip-night.png",
+      "size": {
+        "width": 384,
+        "height": 372
+      },
+      "boundsDIP": [
+        257,
+        248
+      ],
+      "solid": 32040,
+      "clear": 90081
+    },
+    {
+      "file": "helio-day.png",
+      "size": {
+        "width": 384,
+        "height": 372
+      },
+      "boundsDIP": [
+        257,
+        248
+      ],
+      "solid": 34742,
+      "clear": 95339
+    },
+    {
+      "file": "helio-night.png",
+      "size": {
+        "width": 384,
+        "height": 372
+      },
+      "boundsDIP": [
+        257,
+        248
+      ],
+      "solid": 27342,
+      "clear": 95328
+    }
+  ]
+}

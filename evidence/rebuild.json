@@ -1,0 +1,33 @@
+{
+  "verifiedAt": "2026-12-27T10:50:03.668820+00:00",
+  "version": "3.1.0",
+  "sourceCandidateSHA256": "a089ba8f42f7d1ac11e9d9384ec7fe106e48a66f79dd17ac7790c99a30923f95",
+  "method": "New directory under the project; npm ci --offline in root and companion using delivered npm and Electron caches; npm run release and isolated installer validation. No OS network isolation. Final source will additionally contain reviewed documents and this evidence.",
+  "kit": {
+    "archive": "Orbit-3.1.0-build-kit-win-x64.zip",
+    "sha256": "cadd133b0bb476380b86388b40959bae21b1e4149f4a1c43f377696849ee200d",
+    "npmArchives": 32,
+    "runtime": "electron-v45.8.2-win32-x64.zip",
+    "runtimeSHA256": "995589212d0daceb6e37e828dcc565765c343aba9bf2b7acbc4f912c8b1be3b3"
+  },
+  "tests": {
+    "passed": 37,
+    "failed": 0,
+    "skipped": 0,
+    "windows": [
+      "studio",
+      "restart",
+      "recover",
+      "hidpi",
+      "arrival-qa"
+    ],
+    "installer": "passed with registry redirected"
+  },
+  "portable": {
+    "official": "0de36b395b197dcdb0d4dc0fdf279b4947139191d6dce5253e2ea0f8cc5771e7",
+    "rebuilt": "0762404403edb84e90d725172a5c9f0b9d97558fa8c570a147e48b4c2f103924",
+    "equalMemberCount": 130,
+    "mismatched": [],
+    "manifestSHA256": "fe7e91aa5a91753cb933d39cd75a9bab2b60a542016bce4a973e111860069548"
+  }
+}

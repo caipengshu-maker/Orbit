@@ -1,0 +1,9 @@
+# The portable manifest hashes source bytes, including the PowerShell files.
+# Keep the checkout byte-identical on Windows and on other platforms.
+* -text
+*.blend binary
+*.glb binary
+*.png binary
+*.ico binary
+*.jpg binary
+*.mp4 binary

@@ -1,0 +1,14 @@
+{
+  "mode": "arrival-hidpi",
+  "dpi": 1.5,
+  "seconds": 8.716,
+  "passed": true,
+  "runs": [
+    {
+      "id": "helio",
+      "geometries": 255,
+      "textures": 2
+    }
+  ],
+  "names": []
+}

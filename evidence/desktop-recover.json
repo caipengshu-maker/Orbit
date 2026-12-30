@@ -1,0 +1,14 @@
+{
+  "mode": "recover",
+  "dpi": 1,
+  "seconds": 1.624,
+  "passed": true,
+  "runs": [],
+  "names": [
+    {
+      "name": "recovery",
+      "width": 1180,
+      "height": 835
+    }
+  ]
+}

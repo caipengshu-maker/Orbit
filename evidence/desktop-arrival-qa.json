@@ -1,0 +1,24 @@
+{
+  "mode": "arrival-qa",
+  "dpi": 1,
+  "seconds": 27.21,
+  "passed": true,
+  "runs": [
+    {
+      "id": "helio",
+      "geometries": 255,
+      "textures": 2
+    },
+    {
+      "id": "pip",
+      "geometries": 93,
+      "textures": 2
+    },
+    {
+      "id": "helio",
+      "geometries": 255,
+      "textures": 2
+    }
+  ],
+  "names": []
+}

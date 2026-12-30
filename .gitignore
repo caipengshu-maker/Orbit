@@ -1,0 +1,25 @@
+# Personal build, runtime, host and test data
+/.work/
+/delivery/
+/release/
+/companion/dist/
+node_modules/
+__pycache__/
+*.pyc
+*.blend[0-9]*
+*.log
+.env
+.env.*
+.npmrc
+.DS_Store
+Thumbs.db
+
+# Prototypes and measurements outside the registered release
+/characters/bd1/
+/characters/bender/
+/characters/eve/
+/characters/walle/
+/blender/motion_lab.py
+/blender/pet_motion_lab*
+/evidence/gallery-mochi.png
+/evidence/resident-90.json
