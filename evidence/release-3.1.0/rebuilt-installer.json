@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-30T00:50:39.252Z",
+  "zip": "Orbit-3.1.0-win-x64.zip",
+  "zipSHA256": "836f32d94f38e9668ccafdd9700fed0f6b6d9e9e6cbdc1745f860cf8b08e44d0",
+  "installerSHA256": "8191b993d9ec60b2f7415bc70080779a9632e3ddad8e563065a7afe166972938",
+  "version": "3.1.0",
+  "files": 129,
+  "registry": "redirected",
+  "log": "2026-12-30T08:50:25 3.1.0 install OK\r\n2026-12-30T08:50:27 3.1.0 install ERROR 请先移走自行添加的文件：<test-root>\\Local\\Programs\\Orbit\\自定义文件.txt\r\n2026-12-30T08:50:28 3.1.0 remove ERROR 已修改的文件请先另存并还原：<test-root>\\Local\\Programs\\Orbit\\Uninstall.exe\r\n2026-12-30T08:50:28 3.1.0 remove ERROR 对路径“<test-root>\\uninstall.json”的访问被拒绝。\r\n2026-12-30T08:50:33 3.1.0 install OK\r\n2026-12-30T08:50:34 3.1.0 remove OK\r\n2026-12-30T08:50:38 3.1.0 install OK\r\n2026-12-30T08:50:39 3.1.0 remove OK\r\n"
+}

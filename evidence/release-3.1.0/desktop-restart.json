@@ -1,0 +1,19 @@
+{
+  "mode": "restart",
+  "dpi": 1,
+  "seconds": 0.891,
+  "passed": true,
+  "runs": [
+    {
+      "id": "pip",
+      "geometries": 93,
+      "textures": 2
+    },
+    {
+      "id": "pip-classic",
+      "geometries": 132,
+      "textures": 2
+    }
+  ],
+  "names": []
+}

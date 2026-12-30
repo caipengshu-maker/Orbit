@@ -1,0 +1,24 @@
+{
+  "mode": "hidpi",
+  "dpi": 1.5,
+  "seconds": 6.861,
+  "passed": true,
+  "runs": [],
+  "names": [
+    {
+      "name": "hidpi",
+      "width": 1773,
+      "height": 1257
+    },
+    {
+      "name": "edge",
+      "width": 384,
+      "height": 372
+    },
+    {
+      "name": "topCard",
+      "width": 516,
+      "height": 651
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "verifiedAt": "2026-12-30T00:52:05.337Z",
+  "sha256": "0de36b395b197dcdb0d4dc0fdf279b4947139191d6dce5253e2ea0f8cc5771e7",
+  "archiveFiles": 130,
+  "checksums": 129,
+  "versions": {
+    "orbit": "3.1.0",
+    "platform": "win32-x64",
+    "electron": "45.8.2",
+    "three": "0.188.0",
+    "protocol": "pet.events.v1",
+    "characters": [
+      "pip",
+      "forge",
+      "luma",
+      "beat",
+      "ink",
+      "fold",
+      "mochi",
+      "nova",
+      "mio",
+      "zip",
+      "helio"
+    ]
+  },
+  "dsh": "0.3.0-rc.5",
+  "node": "v24.24.0",
+  "isolatedDSHHome": true,
+  "offlineInstall": true,
+  "tests": [
+    "inventory",
+    "WhatIf",
+    "local link",
+    "backup",
+    "reinstall",
+    "configuration overlay",
+    "roundtrip.mjs",
+    "boot.mjs",
+    "uninstall",
+    "removal from merged configuration"
+  ],
+  "fixture": "public dsh, synthetic requests only",
+  "passed": true
+}

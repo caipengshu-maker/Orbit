@@ -1,5 +1,7 @@
 # Orbit 3.1.0 · Windows x64 制作与验收
 
+2026-12-30 · [GitHub 公仓](https://github.com/caipengshu-maker/Orbit) 的 `v3.1.0` 固定在 `ee68e0d`。本机匿名浅克隆后，正式源码包的 352 个文件全部按路径和 SHA-256 匹配，另有两份 Git 配置。[发布页](https://github.com/caipengshu-maker/Orbit/releases/tag/v3.1.0)提供正式四件和离线总包。[本轮复验与实窗截图](evidence/release-3.1.0/README.md)：独立离线安装依赖，37/37 项通过，重建便携包 130/130 项一致；正式 ZIP 在公开 dsh rc.4 和 rc.5 以虚构请求复验通过。目标内网的 GitHub 通路、公司改版及下列企业项目仍待现场确认。
+
 2026-12-27 · 正式四件已生成并各有整包 SHA-256。在全新临时目录以最终源码和交付 build-kit 做了 npm 离线安装、全套发行和安装器实测；重建便携包 130 项逐名逐摘要一致。源码包包含 11 个 Blender 工程，依赖包 35 项。以下 3.1 数据仅代表本开发机；[企业目标](DELIVERY-QUALITY-GATES.md)中的公司分支、真实工具及策略审计、签名、真实 HKCU 注册与分发、目标设备多屏和长时驻留仍需现场验证。
 
 **体验入口：** [安装与回退](docs/installation.md) · [宿主接入](plugin/README.md) · [离线动作手册](previews/index.html) · [全员同场](previews/Orbit-motion.mp4) · [衔曦破界](previews/Orbit-arrival.mp4) · [日食归环](previews/Orbit-eclipse.mp4) · [控制台和实窗](previews/Orbit-desktop.png) · [美术审片](docs/art-review.md)。直接运行程序是本地预览；选「衔曦」再放到桌面，或在控制台「重播登场」。需要真实事件时按插件说明由同用户交互桌面的 dsh 启动。
